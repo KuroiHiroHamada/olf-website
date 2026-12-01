@@ -262,12 +262,15 @@ const CONTENT = {
    "n": "Cultural & Thermal Turkey",
    "e": "🏛️",
    "c": "#e3d9f7",
-   "img": "",
-   "d": "Ankara, Bursa, Pamukkale, Mardin, Antakya and Trabzon"
+   "img": "img/1796158801251.jpg",
+   "d": "Ankara, Bursa, Pamukkale, Mardin, Antakya and Trabzon",
+   "thumbs": {
+    "img/1796158801251.jpg": "img/1796158801251-t.jpg"
+   }
   }
  ],
  "meta": {
-  "at": "2026-12-01T20:42:10.104Z",
-  "by": "a phone"
+  "at": "2026-12-01T21:01:47.323Z",
+  "by": "a computer"
  }
 };
