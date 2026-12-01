@@ -17,7 +17,7 @@ Object.assign(CONTENT, {
   },
   {
    "id": "p4",
-   "n": "Ladies Elegant Dress",
+   "n": "Ladies Elegant Dresses",
    "cat": "ladies",
    "e": "👗",
    "c": "#f9d5ec",
