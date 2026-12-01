@@ -169,18 +169,32 @@ Object.assign(CONTENT, {
   },
   {
    "id": "b4",
-   "n": "Hotel room furniture set",
+   "n": "Furniture set",
    "cat": "contract-furniture",
    "e": "🛏️",
    "c": "#f0dcc4",
-   "img": "img/1795470882194-0.jpg",
+   "img": "img/1796155174357-0.jpg",
    "price": 0,
    "sizes": [],
    "d": "Comfy sofas, dinning tables and chairs. ",
    "specs": ["Includes: Bed, wardrobe and bedside tables", "Use: Hotel and guest rooms", "Options: Finish, size and quantity"],
    "more": "Comfy sofas, dinning tables and chairs for your living rooms and dinning halls. Send us your quantity and delivery location and we will quote you.",
-   "imgs": ["img/1795470882194-0.jpg", "img/1795470887653-1.jpg", "img/1795470890565-2.jpg", "img/1795470893913-3.jpg"],
-   "videos": []
+   "imgs": ["img/1796155174357-0.jpg", "img/1796155180165-1.jpg", "img/1796155185763-2.jpg", "img/1796155190482-3.jpg", "img/1796155195415-4.jpg", "img/1796155200337-5.jpg", "img/1796155204852-6.jpg", "img/1796155209350-7.jpg", "img/1796155215173-8.jpg", "img/1796155220292-9.jpg", "img/1796155225063-10.jpg", "img/1796155229930-11.jpg"],
+   "videos": [],
+   "thumbs": {
+    "img/1796155174357-0.jpg": "img/1796155174357-0-t.jpg",
+    "img/1796155180165-1.jpg": "img/1796155180165-1-t.jpg",
+    "img/1796155185763-2.jpg": "img/1796155185763-2-t.jpg",
+    "img/1796155190482-3.jpg": "img/1796155190482-3-t.jpg",
+    "img/1796155195415-4.jpg": "img/1796155195415-4-t.jpg",
+    "img/1796155200337-5.jpg": "img/1796155200337-5-t.jpg",
+    "img/1796155204852-6.jpg": "img/1796155204852-6-t.jpg",
+    "img/1796155209350-7.jpg": "img/1796155209350-7-t.jpg",
+    "img/1796155215173-8.jpg": "img/1796155215173-8-t.jpg",
+    "img/1796155220292-9.jpg": "img/1796155220292-9-t.jpg",
+    "img/1796155225063-10.jpg": "img/1796155225063-10-t.jpg",
+    "img/1796155229930-11.jpg": "img/1796155229930-11-t.jpg"
+   }
   },
   {
    "id": "b5",
