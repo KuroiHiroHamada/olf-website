@@ -266,11 +266,12 @@ const CONTENT = {
    "d": "Ankara, Bursa, Pamukkale, Mardin, Antakya and Trabzon",
    "thumbs": {
     "img/1796158801251.jpg": "img/1796158801251-t.jpg"
-   }
+   },
+   "off": true
   }
  ],
  "meta": {
-  "at": "2026-12-01T21:01:47.323Z",
+  "at": "2026-12-01T21:05:26.681Z",
   "by": "a computer"
  }
 };
