@@ -142,7 +142,7 @@ Object.assign(CONTENT, {
    "d": "Reinforced door for homes and apartments.",
    "specs": ["Material: Steel", "Use: Homes and apartments", "Options: Colour, handle and lock type"],
    "more": "Reinforced door for homes and apartments. Send us your quantity and delivery location and we will quote you.",
-   "imgs": ["img/1796148894285-0.jpg", "img/1796153873639-0.jpg", "img/1796153878480-1.jpg", "img/1796153883166-2.jpg", "img/1796153888034-3.jpg", "img/1796153892580-4.jpg", "img/1796153896931-5.jpg", "img/1796153901228-6.jpg", "img/1796153905801-7.jpg", "img/1796153910523-8.jpg", "img/1796153915152-9.jpg", "img/1796153919843-10.jpg", "img/1796153924094-11.jpg", "img/1796153928406-12.jpg", "img/1796153932614-13.jpg", "img/1796153937612-14.jpg", "img/1796153948557-15.jpg", "img/1796153953099-16.jpg", "img/1796153958076-17.jpg", "img/1796153962557-18.jpg", "img/1796153971439-19.jpg"],
+   "imgs": ["img/1796148894285-0.jpg", "img/1796153873639-0.jpg", "img/1796153878480-1.jpg", "img/1796153883166-2.jpg", "img/1796153888034-3.jpg", "img/1796153892580-4.jpg", "img/1796153896931-5.jpg", "img/1796153901228-6.jpg", "img/1796153905801-7.jpg", "img/1796153910523-8.jpg", "img/1796153915152-9.jpg", "img/1796153919843-10.jpg", "img/1796153924094-11.jpg", "img/1796153928406-12.jpg", "img/1796153932614-13.jpg", "img/1796153937612-14.jpg", "img/1796153948557-15.jpg", "img/1796153953099-16.jpg", "img/1796153958076-17.jpg", "img/1796153971439-19.jpg"],
    "videos": [],
    "thumbs": {
     "img/1796148894285-0.jpg": "img/1796148894285-0-t.jpg",
@@ -164,7 +164,6 @@ Object.assign(CONTENT, {
     "img/1796153948557-15.jpg": "img/1796153948557-15-t.jpg",
     "img/1796153953099-16.jpg": "img/1796153953099-16-t.jpg",
     "img/1796153958076-17.jpg": "img/1796153958076-17-t.jpg",
-    "img/1796153962557-18.jpg": "img/1796153962557-18-t.jpg",
     "img/1796153971439-19.jpg": "img/1796153971439-19-t.jpg"
    }
   },
