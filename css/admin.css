@@ -15,3 +15,8 @@ body.adm{padding-top:0;background:#f4f1ea}
 .tbn{position:absolute;top:4px;right:4px;display:flex;gap:3px}.tbn button{width:25px;height:25px;border:0;border-radius:6px;background:rgba(255,255,255,.94);cursor:pointer;font-size:12px}
 .tb:first-child::after{content:"Main";position:absolute;left:4px;bottom:4px;background:var(--lime);color:var(--navy);font-size:10px;font-weight:700;padding:1px 6px;border-radius:6px}
 .imgsf .us{display:block;font-size:13px;margin-top:6px}
+.ver{font-size:12px;color:#cfd6e6}.udot{color:#d9822b;font-size:12px}
+.ban{background:#fff3cd;border-bottom:1px solid #f0d77a;padding:10px 16px;font-size:14px;text-align:center;color:#6b5200}
+.vlist{margin:6px 0}.vrow{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#f4f1ea;border-radius:8px;padding:6px 10px;margin:4px 0;font-size:13px}.vrow button{border:0;background:none;cursor:pointer;font-size:14px}
+.vadd{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.vadd input{flex:1 1 220px;padding:9px;border:2px solid var(--lime);border-radius:8px;font:inherit}.vidsf .us{display:block;font-size:13px;margin-top:6px}
+.ah a.b{color:var(--navy);text-decoration:none}
