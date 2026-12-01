@@ -14,7 +14,7 @@ const CONTENT = {
   "ctaTitle": "Ready to get started?",
   "ctaText": "Tell us what you need and we will reply on WhatsApp.",
   "partnersTitle": "Brands and partners",
-  "showQr": true
+  "showQr": false
  },
  "config": {
   "whatsapp": "905312784676",
@@ -271,7 +271,7 @@ const CONTENT = {
   }
  ],
  "meta": {
-  "at": "2026-12-01T21:14:33.392Z",
-  "by": "a computer"
+  "at": "2026-12-01T21:15:09.152Z",
+  "by": "a phone"
  }
 };
