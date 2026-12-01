@@ -1,20 +1,6 @@
 Object.assign(CONTENT, {
  "products": [
   {
-   "id": "p1",
-   "n": "Men's Leather Oxford",
-   "cat": "shoes",
-   "e": "👞",
-   "c": "#e8d5c0",
-   "price": 0,
-   "sizes": ["40", "41", "42", "43", "44", "45"],
-   "d": "Handcrafted leather dress shoe.",
-   "specs": ["Material: Leather", "Sole: Leather", "Style: Oxford, lace-up", "Colour: Brown"],
-   "more": "Handcrafted leather dress shoe. Choose your size where shown, add it to the cart and send your order on WhatsApp.",
-   "imgs": [],
-   "videos": []
-  },
-  {
    "id": "p2",
    "n": "Women's Block Heels",
    "cat": "shoes",
@@ -27,20 +13,6 @@ Object.assign(CONTENT, {
    "more": "Comfortable heels for events and office. Choose your size where shown, add it to the cart and send your order on WhatsApp.",
    "imgs": ["img/1795854858938-0.jpg", "img/1795854862069-1.jpg", "img/1795854864822-2.jpg", "img/1795854867276-3.jpg", "img/1795854870210-4.jpg", "img/1795854873002-5.jpg", "img/1795854875723-6.jpg", "img/1795854878836-7.jpg"],
    "img": "img/1795854858938-0.jpg",
-   "videos": []
-  },
-  {
-   "id": "p3",
-   "n": "Men's Sneakers",
-   "cat": "shoes",
-   "e": "👟",
-   "c": "#d6e4f7",
-   "price": 0,
-   "sizes": ["40", "41", "42", "43", "44", "45"],
-   "d": "Everyday casual sneakers.",
-   "specs": ["Style: Casual sneaker", "Colour: White", "Closure: Laces"],
-   "more": "Everyday casual sneakers. Choose your size where shown, add it to the cart and send your order on WhatsApp.",
-   "imgs": [],
    "videos": []
   },
   {
@@ -88,6 +60,34 @@ Object.assign(CONTENT, {
    "videos": []
   },
   {
+   "id": "p3",
+   "n": "Men's Sneakers",
+   "cat": "shoes",
+   "e": "👟",
+   "c": "#d6e4f7",
+   "price": 0,
+   "sizes": ["40", "41", "42", "43", "44", "45"],
+   "d": "Everyday casual sneakers.",
+   "specs": ["Style: Casual sneaker", "Colour: White", "Closure: Laces"],
+   "more": "Everyday casual sneakers. Choose your size where shown, add it to the cart and send your order on WhatsApp.",
+   "imgs": [],
+   "videos": []
+  },
+  {
+   "id": "p1",
+   "n": "Men's Leather Oxford",
+   "cat": "shoes",
+   "e": "👞",
+   "c": "#e8d5c0",
+   "price": 0,
+   "sizes": ["40", "41", "42", "43", "44", "45"],
+   "d": "Handcrafted leather dress shoe.",
+   "specs": ["Material: Leather", "Sole: Leather", "Style: Oxford, lace-up", "Colour: Brown"],
+   "more": "Handcrafted leather dress shoe. Choose your size where shown, add it to the cart and send your order on WhatsApp.",
+   "imgs": [],
+   "videos": []
+  },
+  {
    "id": "p8",
    "n": "Leather Belt",
    "cat": "accessories",
@@ -97,36 +97,6 @@ Object.assign(CONTENT, {
    "d": "Genuine leather belt.",
    "specs": ["Material: Genuine leather", "Colour: Brown", "Style: Classic buckle"],
    "more": "Genuine leather belt. Choose your size where shown, add it to the cart and send your order on WhatsApp.",
-   "imgs": [],
-   "videos": []
-  },
-  {
-   "id": "b1",
-   "n": "Electronic hotel door lock",
-   "cat": "hotel-locks",
-   "e": "🔐",
-   "c": "#d6e4f7",
-   "img": "",
-   "price": 0,
-   "sizes": [],
-   "d": "Key card lock for hotel guest rooms.",
-   "specs": ["Opens with: RFID key card", "Use: Hotel guest rooms", "Power: Batteries", "Supplied with: Lock body and handle (confirm in quote)"],
-   "more": "Key card lock for hotel guest rooms. Send us your quantity and delivery location and we will quote you.",
-   "imgs": [],
-   "videos": []
-  },
-  {
-   "id": "b2",
-   "n": "Key card encoder and software",
-   "cat": "hotel-locks",
-   "e": "💳",
-   "c": "#d6e4f7",
-   "img": "",
-   "price": 0,
-   "sizes": [],
-   "d": "Programs key cards and manages room access.",
-   "specs": ["Function: Issues and cancels guest key cards", "Works with: Hotel card lock systems", "Supplied as: Encoder and software"],
-   "more": "Programs key cards and manages room access. Send us your quantity and delivery location and we will quote you.",
    "imgs": [],
    "videos": []
   },
@@ -197,21 +167,6 @@ Object.assign(CONTENT, {
    }
   },
   {
-   "id": "b5",
-   "n": "Home appliance package",
-   "cat": "home-appliances",
-   "e": "🧊",
-   "c": "#e3d9f7",
-   "img": "",
-   "price": 0,
-   "sizes": [],
-   "d": "Kitchen and household appliances, supplied as a package.",
-   "specs": ["Includes: Kitchen and household appliances (list agreed with you)", "Use: Homes and hotels", "Price: Depends on the selection"],
-   "more": "Kitchen and household appliances, supplied as a package. Send us your quantity and delivery location and we will quote you.",
-   "imgs": [],
-   "videos": []
-  },
-  {
    "id": "b6",
    "n": "Bathroom sanitaryware set",
    "cat": "sanitaryware",
@@ -232,6 +187,51 @@ Object.assign(CONTENT, {
     "img/1796154100842-3.jpg": "img/1796154100842-3-t.jpg",
     "img/1796154105160-4.jpg": "img/1796154105160-4-t.jpg"
    }
+  },
+  {
+   "id": "b1",
+   "n": "Electronic hotel door lock",
+   "cat": "hotel-locks",
+   "e": "🔐",
+   "c": "#d6e4f7",
+   "img": "",
+   "price": 0,
+   "sizes": [],
+   "d": "Key card lock for hotel guest rooms.",
+   "specs": ["Opens with: RFID key card", "Use: Hotel guest rooms", "Power: Batteries", "Supplied with: Lock body and handle (confirm in quote)"],
+   "more": "Key card lock for hotel guest rooms. Send us your quantity and delivery location and we will quote you.",
+   "imgs": [],
+   "videos": []
+  },
+  {
+   "id": "b2",
+   "n": "Key card encoder and software",
+   "cat": "hotel-locks",
+   "e": "💳",
+   "c": "#d6e4f7",
+   "img": "",
+   "price": 0,
+   "sizes": [],
+   "d": "Programs key cards and manages room access.",
+   "specs": ["Function: Issues and cancels guest key cards", "Works with: Hotel card lock systems", "Supplied as: Encoder and software"],
+   "more": "Programs key cards and manages room access. Send us your quantity and delivery location and we will quote you.",
+   "imgs": [],
+   "videos": []
+  },
+  {
+   "id": "b5",
+   "n": "Home appliance package",
+   "cat": "home-appliances",
+   "e": "🧊",
+   "c": "#e3d9f7",
+   "img": "",
+   "price": 0,
+   "sizes": [],
+   "d": "Kitchen and household appliances, supplied as a package.",
+   "specs": ["Includes: Kitchen and household appliances (list agreed with you)", "Use: Homes and hotels", "Price: Depends on the selection"],
+   "more": "Kitchen and household appliances, supplied as a package. Send us your quantity and delivery location and we will quote you.",
+   "imgs": [],
+   "videos": []
   },
   {
    "id": "b7",
