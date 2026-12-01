@@ -9,7 +9,7 @@ Object.assign(CONTENT, {
    "price": 0,
    "sizes": ["36", "37", "38", "39", "40"],
    "d": "Comfortable heels for events and office.",
-   "specs": ["Heel type: Block", "Style: Closed toe", "Colour: Black"],
+   "specs": ["Heel type: Block", "Style: Closed toe"],
    "more": "Comfortable heels for events and office. Choose your size where shown, add it to the cart and send your order on WhatsApp.",
    "imgs": ["img/1795854858938-0.jpg", "img/1795854862069-1.jpg", "img/1795854864822-2.jpg", "img/1795854867276-3.jpg", "img/1795854870210-4.jpg", "img/1795854873002-5.jpg", "img/1795854875723-6.jpg", "img/1795854878836-7.jpg"],
    "img": "img/1795854858938-0.jpg",
@@ -17,18 +17,22 @@ Object.assign(CONTENT, {
   },
   {
    "id": "p4",
-   "n": "Elegant Pink Dress",
+   "n": "Ladies Elegant Dress",
    "cat": "ladies",
    "e": "👗",
    "c": "#f9d5ec",
    "price": 0,
    "sizes": ["S", "M", "L", "XL", "XXL"],
    "d": "Flowing dress in sizes up to plus size.",
-   "specs": ["Style: Flowing dress", "Colour: Pink", "Sizes: S to XXL", "Care: Hand wash or gentle machine wash"],
+   "specs": ["Style: Flowing dress", "Sizes: S to XXL", "Care: Hand wash or gentle machine wash"],
    "more": "Flowing dress in sizes up to plus size. Choose your size where shown, add it to the cart and send your order on WhatsApp.",
-   "imgs": ["img/1795854900518-0.jpg", "img/1795854904447-1.jpg", "img/1795854907178-2.jpg", "img/1795854910092-3.jpg", "img/1795854912790-4.jpg", "img/1795854915919-5.jpg", "img/1795854919272-6.jpg", "img/1795854922104-7.jpg", "img/1795854925012-8.jpg", "img/1795854927772-9.jpg", "img/1795854931204-10.jpg", "img/1795854935006-11.jpg", "img/1795854937615-12.jpg", "img/1795854940933-13.jpg", "img/1795854944670-14.jpg", "img/1795854947483-15.jpg", "img/1795854950493-16.jpg", "img/1795854953409-17.jpg", "img/1795854956012-18.jpg", "img/1795854958751-19.jpg", "img/1795854961658-20.jpg"],
+   "imgs": ["img/1795854900518-0.jpg", "img/1795854904447-1.jpg", "img/1795854907178-2.jpg", "img/1795854910092-3.jpg", "img/1795854912790-4.jpg", "img/1795854915919-5.jpg", "img/1795854919272-6.jpg", "img/1795854922104-7.jpg", "img/1795854925012-8.jpg", "img/1795854927772-9.jpg", "img/1795854931204-10.jpg", "img/1795854935006-11.jpg", "img/1795854937615-12.jpg", "img/1795854940933-13.jpg", "img/1795854944670-14.jpg", "img/1795854947483-15.jpg", "img/1795854950493-16.jpg", "img/1795854953409-17.jpg", "img/1795854956012-18.jpg", "img/1795854958751-19.jpg", "img/1795854961658-20.jpg", "img/1796159288670-0.jpg", "img/1796159294242-1.jpg"],
    "img": "img/1795854900518-0.jpg",
-   "videos": []
+   "videos": [],
+   "thumbs": {
+    "img/1796159288670-0.jpg": "img/1796159288670-0-t.jpg",
+    "img/1796159294242-1.jpg": "img/1796159294242-1-t.jpg"
+   }
   },
   {
    "id": "p6",
@@ -39,7 +43,7 @@ Object.assign(CONTENT, {
    "price": 0,
    "sizes": ["48", "50", "52", "54", "56"],
    "d": "Tailored fit suit.",
-   "specs": ["Pieces: Jacket and trousers", "Fit: Tailored", "Colour: Navy", "Sizes: 48 to 56"],
+   "specs": ["Pieces: Jacket and trousers", "Fit: Tailored", "Sizes: 48 to 56"],
    "more": "Tailored fit suit. Choose your size where shown, add it to the cart and send your order on WhatsApp.",
    "imgs": ["img/1795470335902-0.jpg", "img/1795470340137-0.jpg", "img/1795470341491-1.jpg", "img/1795470352194-2.jpg", "img/1795470355475-3.jpg", "img/1795470358506-4.jpg", "img/1795470361599-5.jpg", "img/1795470364624-6.jpg", "img/1795470367999-7.jpg", "img/1795470371122-8.jpg", "img/1795470374244-9.jpg", "img/1795470377229-10.jpg", "img/1795470380447-11.jpg", "img/1795470383496-12.jpg", "img/1795470386761-13.jpg", "img/1795470389683-14.jpg", "img/1795470392635-15.jpg"],
    "img": "img/1795470335902-0.jpg",
@@ -53,7 +57,7 @@ Object.assign(CONTENT, {
    "c": "#f0dcc4",
    "price": 0,
    "d": "Spacious everyday bag.",
-   "specs": ["Material: Leather", "Closure: Zip", "Colour: Tan"],
+   "specs": ["Material: Leather", "Closure: Zip"],
    "more": "Spacious everyday bag. Choose your size where shown, add it to the cart and send your order on WhatsApp.",
    "imgs": ["img/1795854980611-0.jpg", "img/1795854983274-1.jpg", "img/1795854986272-2.jpg", "img/1795854989094-3.jpg", "img/1795854991755-4.jpg", "img/1795854994519-5.jpg", "img/1795854997201-6.jpg", "img/1795855000157-7.jpg", "img/1795855003178-8.jpg", "img/1795855005832-9.jpg", "img/1795855008705-10.jpg", "img/1795855011427-11.jpg", "img/1795855014263-12.jpg", "img/1795855016876-13.jpg", "img/1795855019828-14.jpg", "img/1795855022535-15.jpg", "img/1795855025455-16.jpg", "img/1795855028419-17.jpg", "img/1795855031157-18.jpg"],
    "img": "img/1795854980611-0.jpg",
@@ -68,7 +72,7 @@ Object.assign(CONTENT, {
    "price": 0,
    "sizes": ["40", "41", "42", "43", "44", "45"],
    "d": "Everyday casual sneakers.",
-   "specs": ["Style: Casual sneaker", "Colour: White", "Closure: Laces"],
+   "specs": ["Style: Casual sneaker", "Closure: Laces"],
    "more": "Everyday casual sneakers. Choose your size where shown, add it to the cart and send your order on WhatsApp.",
    "imgs": [],
    "videos": []
@@ -82,7 +86,7 @@ Object.assign(CONTENT, {
    "price": 0,
    "sizes": ["40", "41", "42", "43", "44", "45"],
    "d": "Handcrafted leather dress shoe.",
-   "specs": ["Material: Leather", "Sole: Leather", "Style: Oxford, lace-up", "Colour: Brown"],
+   "specs": ["Material: Leather", "Sole: Leather", "Style: Oxford, lace-up"],
    "more": "Handcrafted leather dress shoe. Choose your size where shown, add it to the cart and send your order on WhatsApp.",
    "imgs": [],
    "videos": []
@@ -95,7 +99,7 @@ Object.assign(CONTENT, {
    "c": "#e6dccd",
    "price": 0,
    "d": "Genuine leather belt.",
-   "specs": ["Material: Genuine leather", "Colour: Brown", "Style: Classic buckle"],
+   "specs": ["Material: Genuine leather", "Style: Classic buckle"],
    "more": "Genuine leather belt. Choose your size where shown, add it to the cart and send your order on WhatsApp.",
    "imgs": [],
    "videos": []
