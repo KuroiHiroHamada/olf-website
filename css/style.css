@@ -155,3 +155,5 @@ details.faq{background:#fff;border:1px solid var(--line);border-radius:12px;marg
 .play{position:absolute;width:68px;height:68px;border-radius:50%;background:rgba(255,255,255,.92);display:grid;place-items:center;font-size:28px;color:var(--navy);padding-left:5px;pointer-events:none}
 .vslide:has(iframe) .play,.vslide:has(video) .play{display:none}
 .vth{flex:none;width:66px;height:66px;border-radius:9px;background:#111;color:#fff;display:grid;place-items:center;cursor:pointer;border:3px solid transparent;font-size:20px}.vth.on{border-color:var(--lime)}
+
+.pbtn{margin-top:8px;padding:8px 14px;font-size:13px;border:0;cursor:pointer}

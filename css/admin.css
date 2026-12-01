@@ -20,3 +20,19 @@ body.adm{padding-top:0;background:#f4f1ea}
 .vlist{margin:6px 0}.vrow{display:flex;justify-content:space-between;align-items:center;gap:8px;background:#f4f1ea;border-radius:8px;padding:6px 10px;margin:4px 0;font-size:13px}.vrow button{border:0;background:none;cursor:pointer;font-size:14px}
 .vadd{display:flex;gap:8px;flex-wrap:wrap;align-items:center}.vadd input{flex:1 1 220px;padding:9px;border:2px solid var(--lime);border-radius:8px;font:inherit}.vidsf .us{display:block;font-size:13px;margin-top:6px}
 .ah a.b{color:var(--navy);text-decoration:none}
+
+.it.off{opacity:.6;border-color:#bbb;background:#f4f4f4}.it .hid{display:none;margin-left:8px;font-style:normal;font-size:11px;background:#999;color:#fff;border-radius:8px;padding:2px 8px}.it.off .hid{display:inline-block}.it.off .nm{text-decoration:line-through}.ac .sw{font-size:18px}.offc{font-size:13px;color:#a05a00;margin:4px 0;font-weight:600}.hint{font-size:12px;color:#667;margin:2px 0 8px}
+
+@media(max-width:700px){
+.ah{padding:8px 12px;gap:6px 8px}.ah>b{font-size:17px}
+#st{order:5;flex:1 1 100%;font-size:11px;margin:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+#ver{order:6;flex:1 1 100%;font-size:11px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.pubb{order:2;margin-left:auto;padding:8px 20px}
+.bt{order:3;flex:1 1 100%;display:flex;gap:6px;overflow-x:auto;white-space:nowrap;-webkit-overflow-scrolling:touch;scrollbar-width:none;padding-bottom:2px}.bt::-webkit-scrollbar{display:none}
+.bt .b{flex:0 0 auto;padding:6px 11px;font-size:13px;border-width:1.5px;margin:0}
+.aw{margin:8px auto;padding:0 10px;gap:8px}
+#tabs{flex-direction:row;flex-wrap:nowrap;overflow-x:auto;gap:6px;-webkit-overflow-scrolling:touch;scrollbar-width:none;position:sticky;top:var(--ahh,92px);z-index:15;background:#f4f1ea;padding:6px 0;margin:0 -10px;padding-left:10px;padding-right:10px;border-bottom:1px solid #e1dccd}#tabs::-webkit-scrollbar{display:none}
+#tabs button{flex:0 0 auto;white-space:nowrap;padding:7px 12px;font-size:14px;border-width:1.5px;border-radius:18px}
+#ed h2{font-size:20px;margin:8px 0}.it{padding:8px;margin:8px 0}.it summary{font-size:15px}.f{margin:8px 0}
+}
+@media(max-width:700px){.ac{display:flex;align-items:center;flex:0 0 auto}.ac button{min-width:34px;height:34px;padding:0;font-size:17px}.it summary>span:first-child{min-width:0;overflow-wrap:anywhere}}
