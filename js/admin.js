@@ -1,6 +1,7 @@
 const LS="olf_admin",DR="olf_draft",$=i=>document.getElementById(i);
 let D=JSON.parse(JSON.stringify(CONTENT)),tab="site",dirty=false,G={};
 try{G=JSON.parse(localStorage.getItem(LS))||{};const d=localStorage.getItem(DR);if(d){D=JSON.parse(d);dirty=true}}catch(e){}
+const BS="olf_base";let BASE=null,SHA={},LASTC=null,lastCheck=0;try{const b=localStorage.getItem(BS);BASE=b?JSON.parse(b):null}catch(e){}if(!BASE)BASE=JSON.parse(JSON.stringify(CONTENT));
 function norm(){const cl=x=>JSON.parse(JSON.stringify(x)),S=CONTENT;
  ["categories","destinations","travel","hotels","partners","lanes","calc","shopInfo","hotelInfo"].forEach(k=>{if(!D[k]&&S[k])D[k]=cl(S[k])});D.faq=D.faq||[];
  if(D.site)Object.keys(S.site).forEach(k=>{if(D.site[k]===undefined)D.site[k]=S.site[k]});
@@ -11,7 +12,7 @@ function norm(){const cl=x=>JSON.parse(JSON.stringify(x)),S=CONTENT;
  if(S.services&&D.services&&!D.services.some(s=>s.id=="building")&&!D.sections.some(s=>s.id=="building")){const b=S.services.find(s=>s.id=="building");
   if(b){D.services.push(cl(b));const sec=(S.sections||[]).find(s=>s.id=="building");if(sec)D.sections.push(cl(sec));S.categories.filter(c=>c.sec=="building").forEach(c=>D.categories.push(cl(c)));S.products.filter(p=>S.categories.some(c=>c.id==p.cat&&c.sec=="building")).forEach(p=>(D.products=D.products||[]).push(cl(p)))}}
  (D.services||[]).forEach(s=>{delete s.shop});
- (D.products||[]).forEach(p=>{const c=(D.categories||[]).find(c=>c.n==p.cat);if(c)p.cat=c.id;if(!p.imgs)p.imgs=p.img?[p.img]:[]});
+ (D.products||[]).forEach(p=>{const c=(D.categories||[]).find(c=>c.n==p.cat);if(c)p.cat=c.id;if(!p.imgs)p.imgs=p.img?[p.img]:[];if(!p.videos)p.videos=[]});
  (D.hotels||[]).forEach(h=>{if(!h.imgs)h.imgs=h.img?[h.img]:[];if(h.credit===undefined)h.credit=""});
  (D.tours||[]).forEach(t=>{const d=(D.destinations||[]).find(d=>d.n==t.region);if(d)t.region=d.id})}
 const F={
@@ -32,15 +33,15 @@ const F={
  shopInfo:{t:"Shop page",one:1,f:[["title","Page title"],["intro","Intro text","area"]]},
  sections:{t:"Shop sections",f:[["n","Section name"],["e","Emoji"],["c","Tile colour","bg"],["img","Photo","img"],["d","Short description"],["svc","Linked service (adds a Browse link on that service card)","sel:services"],["allN","Name of the 'all items' tile (optional)"],["allImg","Photo for the 'all items' tile","img"],["allD","Text for the 'all items' tile"]]},
  categories:{t:"Shop categories",f:[["n","Category name"],["sec","Belongs to shop section","sel:sections"],["e","Emoji"],["c","Tile colour","bg"],["img","Photo","img"],["d","Short description"]]},
- products:{t:"Shop products",f:[["n","Name"],["cat","Category","sel:categories"],["e","Emoji"],["c","Card colour","bg"],["imgs","Photos (the first one is the main photo)","imgs"],["price","Price in USD (number)","num"],["sizes","Sizes, comma separated (blank if none)","csv"],["d","Short description (shown on the card)"],["more","Full description (shown when the product is opened)","area"],["specs","Specifications, one per line, written Label: value","lines"]]}};
-const T={sections:{n:"New section",e:"🛍️",c:"#e3d9f7",img:"",d:"",svc:"",allN:"",allImg:"",allD:""},lanes:{route:"",mode:"air",rate:0,min:0,days:""},partners:{n:"New partner",img:""},travel:{n:"New section",e:"📍",c:"#d6e4f7",img:"",d:"",link:""},hotels:{n:"New hotel",stars:4,e:"🏨",c:"#a6c1ee",img:"",imgs:[],credit:"",price:0,d:"",amen:[],rooms:[]},destinations:{n:"New destination",e:"📍",c:"#d6e4f7",img:"",d:""},categories:{n:"New category",e:"🧥",c:"#d6e4f7",img:"",d:""},faq:{n:"New question",a:""},services:{ic:"⭐",n:"New service",img:"",d:"",more:"",pts:[],shop:false,link:"",act:""},reasons:{ic:"⭐",n:"New reason",img:"",d:"",more:"",pts:[]},houses:{n:"New house",e:"🏠",c:"#cfe8ff",type:"",size:"",price:"Request a quote",wall:"#f0dc82",roof:"#c0272d"},tours:{n:"New tour",region:"Istanbul",e:"🏞️",c:"#d6e4f7",days:"",price:"",d:"",hl:[]},products:{n:"New product",e:"🛍️",c:"#e8d5c0",img:"",price:0,sizes:[],d:"",more:"",specs:[],imgs:[]}};
+ products:{t:"Shop products",f:[["n","Name"],["cat","Category","sel:categories"],["e","Emoji"],["c","Card colour","bg"],["imgs","Photos (the first one is the main photo)","imgs"],["videos","Videos (a YouTube or Vimeo link, or a short MP4 under 20 MB)","vids"],["price","Price in USD (number)","num"],["sizes","Sizes, comma separated (blank if none)","csv"],["d","Short description (shown on the card)"],["more","Full description (shown when the product is opened)","area"],["specs","Specifications, one per line, written Label: value","lines"]]}};
+const T={sections:{n:"New section",e:"🛍️",c:"#e3d9f7",img:"",d:"",svc:"",allN:"",allImg:"",allD:""},lanes:{route:"",mode:"air",rate:0,min:0,days:""},partners:{n:"New partner",img:""},travel:{n:"New section",e:"📍",c:"#d6e4f7",img:"",d:"",link:""},hotels:{n:"New hotel",stars:4,e:"🏨",c:"#a6c1ee",img:"",imgs:[],credit:"",price:0,d:"",amen:[],rooms:[]},destinations:{n:"New destination",e:"📍",c:"#d6e4f7",img:"",d:""},categories:{n:"New category",e:"🧥",c:"#d6e4f7",img:"",d:""},faq:{n:"New question",a:""},services:{ic:"⭐",n:"New service",img:"",d:"",more:"",pts:[],shop:false,link:"",act:""},reasons:{ic:"⭐",n:"New reason",img:"",d:"",more:"",pts:[]},houses:{n:"New house",e:"🏠",c:"#cfe8ff",type:"",size:"",price:"Request a quote",wall:"#f0dc82",roof:"#c0272d"},tours:{n:"New tour",region:"Istanbul",e:"🏞️",c:"#d6e4f7",days:"",price:"",d:"",hl:[]},products:{n:"New product",e:"🛍️",c:"#e8d5c0",img:"",price:0,sizes:[],d:"",more:"",specs:[],imgs:[],videos:[]}};
 norm();
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const msg=t=>$("st").textContent=t;
 const st=()=>msg(dirty?"● Unpublished changes (saved in this browser)":"All changes published");
 const target=(c,i)=>i<0?D[c]:D[c][i];
 function save(){dirty=true;try{localStorage.setItem(DR,JSON.stringify(D))}catch(e){}st()}
-function set(c,i,k,el,t){let v=el.value;if(t=="lines")v=v.split("\n").map(x=>x.trim()).filter(Boolean);else if(t=="csv")v=v.split(",").map(x=>x.trim()).filter(Boolean);else if(t=="num")v=+v||0;target(c,i)[k]=v;save()}
+function set(c,i,k,el,t){let v=el.value;if(t=="lines")v=v.split("\n").map(x=>x.trim()).filter(Boolean);else if(t=="csv")v=v.split(",").map(x=>x.trim()).filter(Boolean);else if(t=="num")v=+v||0;target(c,i)[k]=v;save();const o=target(c,i);if(i>=0&&el.closest){const d=el.closest("details"),s=d&&d.querySelector("summary > span:first-child");if(s)s.innerHTML=esc(o.ic||o.e||"")+" "+esc(o.n)+dot(c,o)}const tb=document.querySelector(`#tabs button[data-k="${c}"]`);if(tb)tb.innerHTML=F[c].t+tabDot(c)}
 const lbl=(col,x)=>col=="categories"?(((D.sections||[]).find(s=>s.id==x.sec)||{}).n||"?")+" › "+x.n:x.n;
 const opts=(col,val)=>(D[col]||[]).map(x=>`<option value="${esc(x.id)}" ${x.id==val?"selected":""}>${esc(lbl(col,x))}</option>`).join("");
 function fld(c,i,[k,l,t],o){const v=o[k];let val=t=="lines"?(v||[]).join("\n"):t=="csv"?(v||[]).join(", "):v??"";
@@ -52,19 +53,19 @@ function fld(c,i,[k,l,t],o){const v=o[k];let val=t=="lines"?(v||[]).join("\n"):t
  :(t||"").startsWith("sel:")?`<select onchange="set('${c}',${i},'${k}',this,'')"><option value="">Choose...</option>${opts(t.slice(4),val)}</select>`
  :t=="bool"?`<input type="checkbox" ${val?"checked":""} onchange="set('${c}',${i},'${k}',{value:this.checked},'bool')">`
  :t=="imgs"?`<div class="imgsf">${thumbs(o[k]||[],c,i,k)}</div>`
+ :t=="vids"?`<div class="vidsf">${vthumbs(o[k]||[],c,i,k)}</div>`
  :t=="img"?`<div class="imgf"><input value="${esc(val)}" placeholder="img/photo.jpg (or choose a photo)" ${a}><label class="b upl">📷 Choose photo<input type="file" accept="image/*" hidden onchange="up('${c}',${i},'${k}',this)"></label>${val?`<img class="th" src="${esc(val)}" alt="" onerror="this.style.display='none'">`:""}<span class="us"></span></div>`
  :`<input value="${esc(val)}" ${a}>`;
- const g=t=="img"||t=="imgs"?"div":"label";return `<${g} class="f"><span>${l}</span>${inp}</${g}>`}
-function draw(){$("tabs").innerHTML=Object.entries(F).map(([k,v])=>`<button class="${k==tab?"on":""}" onclick="tab='${k}';draw()">${v.t}</button>`).join("");
+ const g=t=="img"||t=="imgs"||t=="vids"?"div":"label";return `<${g} class="f"><span>${l}</span>${inp}</${g}>`}
+function draw(){$("tabs").innerHTML=Object.entries(F).map(([k,v])=>`<button data-k="${k}" class="${k==tab?"on":""}" onclick="tab='${k}';draw()">${v.t}${tabDot(k)}</button>`).join("");
  const s=F[tab];if(!s.one)D[tab]=D[tab]||[];let h=`<h2>${s.t}</h2>`;
  if(s.one)h+=s.f.map(f=>fld(tab,-1,f,D[tab])).join("");
- else h+=D[tab].map((o,i)=>`<details class="it"><summary><span>${esc(o.ic||o.e||"")} ${esc(o.n)}</span><span class="ac"><button onclick="mv(event,${i},-1)">↑</button><button onclick="mv(event,${i},1)">↓</button><button onclick="rm(event,${i})">🗑</button></span></summary>${s.f.map(f=>fld(tab,i,f,o)).join("")}</details>`).join("")+`<button class="b p" onclick="add()">+ Add new</button>`;
- if(tab=="hotels")h=h.replace("</h2>","</h2>"+importBox());$("ed").innerHTML=h;st()}
+ else h+=D[tab].map((o,i)=>`<details class="it"><summary><span>${esc(o.ic||o.e||"")} ${esc(o.n)}${dot(tab,o)}</span><span class="ac"><button onclick="mv(event,${i},-1)">↑</button><button onclick="mv(event,${i},1)">↓</button><button onclick="rm(event,${i})">🗑</button></span></summary>${s.f.map(f=>fld(tab,i,f,o)).join("")}</details>`).join("")+`<button class="b p" onclick="add()">+ Add new</button>`;
+ if(tab=="hotels")h=h.replace("</h2>","</h2>"+importBox());$("ed").innerHTML=h;st();ver()}
 function mv(e,i,d){e.preventDefault();const a=D[tab],j=i+d;if(j<0||j>=a.length)return;[a[i],a[j]]=[a[j],a[i]];save();draw()}
 function rm(e,i){e.preventDefault();if(confirm("Delete this item?")){D[tab].splice(i,1);save();draw()}}
 function add(){const o={...T[tab],id:"x"+Date.now().toString(36)};F[tab].f.forEach(([k,,t])=>{if((t||"").startsWith("sel:")){const L=D[t.slice(4)]||[];o[k]=(L.find(x=>x.shop)||L[0]||{}).id||""}});D[tab].push(o);save();draw();const l=[...document.querySelectorAll("details")].pop();l.open=true;l.scrollIntoView()}
 // ---- publishing ----
-const out=()=>{let s=JSON.stringify(D,null,1);for(let i=0;i<3;i++)s=s.replace(/\[\s*([^\[\]{}]*?)\s*\]/g,(m,x)=>"["+x.replace(/\s*\n\s*/g," ")+"]");return "const CONTENT = "+s+";\n"};
 const API=()=>`https://api.github.com/repos/${G.o}/${G.r}/contents/`;
 const H=()=>({Authorization:"Bearer "+G.t,Accept:"application/vnd.github+json"});
 const b64=s=>btoa(unescape(encodeURIComponent(s)));
@@ -73,15 +74,77 @@ const cl=()=>$("dlg").innerHTML="";
 function gh(){$("dlg").innerHTML=`<div class="im open"><div class="imb"><button class="x" onclick="cl()">×</button><h2>GitHub connection</h2><p style="font-size:13px">Publishing saves your changes to your GitHub repository, and your free host updates itself. The token stays in this browser only. Use a fine-grained token limited to this one repository with Contents: Read and write.</p>
 <label class="f"><span>GitHub username</span><input id="go" value="${esc(G.o)}"></label><label class="f"><span>Repository name</span><input id="gr" value="${esc(G.r)}"></label><label class="f"><span>Branch</span><input id="gb" value="${esc(G.b||"main")}"></label><label class="f"><span>Token</span><input id="gt" type="password" value="${esc(G.t)}"></label><button class="b p" onclick="gsave()">Save</button></div></div>`}
 async function gsave(){G={o:$("go").value.trim(),r:$("gr").value.trim(),b:$("gb").value.trim()||"main",t:$("gt").value.trim()};await saveG();cl();msg("GitHub details saved")}
+// ---- sync and publishing: the site data is kept in a few small files ----
+const PARTS={core:{f:"js/content.js",k:["site","config","services","reasons","faq","partners","travel","sections","destinations","meta"]},shop:{f:"js/content-shop.js",k:["products","categories","shopInfo"]},tours:{f:"js/content-tours.js",k:["tours"]},hotels:{f:"js/content-hotels.js",k:["hotels","hotelInfo"]},houses:{f:"js/content-houses.js",k:["houses"]},freight:{f:"js/content-freight.js",k:["lanes","calc"]}};
+function clone(x){return JSON.parse(JSON.stringify(x))}
+function canon(o){return JSON.stringify(o,(k,v)=>v&&typeof v=="object"&&!Array.isArray(v)?Object.keys(v).sort().reduce((a,x)=>(a[x]=v[x],a),{}):v)}
+const eq=(a,b)=>canon(a)===canon(b),isArr=Array.isArray,isObj=x=>x&&typeof x=="object"&&!isArr(x);
+const kf=o=>o&&typeof o=="object"?(o.id??o.n??canon(o)):String(o);
+const pickPart=(p,o)=>{const r={};PARTS[p].k.forEach(k=>{if(o[k]!==undefined)r[k]=o[k]});return r};
+const pack=o=>{let s=JSON.stringify(o,null,1);for(let i=0;i<3;i++)s=s.replace(/\[\s*([^\[\]{}]*?)\s*\]/g,(m,x)=>"["+x.replace(/\s*\n\s*/g," ")+"]");return s};
+const partText=(p,o)=>(p=="core"?"const CONTENT = ":"Object.assign(CONTENT, ")+pack(pickPart(p,o))+(p=="core"?";\n":");\n");
+const parsePart=t=>JSON.parse(t.slice(t.indexOf("{"),t.lastIndexOf("}")+1));
+const normed=o=>{const k=D;D=clone(o);norm();const r=D;D=k;return r};
+const dot=(c,o)=>{const b=(BASE&&BASE[c]||[]).find(x=>kf(x)===kf(o));return !b||!eq(o,b)?'<b class="udot" title="Not published yet"> ●</b>':""};
+const tabDot=k=>BASE&&!eq(D[k],BASE[k])?' <b class="udot" title="Not published yet">●</b>':"";
+const devName=()=>/Android|iPhone|iPad|Mobile/i.test(navigator.userAgent)?"a phone":"a computer";
+function ver(){const e=$("ver");if(e)e.textContent=D.meta&&D.meta.at?"Last published "+new Date(D.meta.at).toLocaleString()+" from "+D.meta.by:""}
+const saveBase=()=>{try{localStorage.setItem(BS,JSON.stringify(BASE))}catch(e){}};
+// three-way merge: what changed here and what changed on the other device are both kept
+function mergeVal(b,m,t,pref,C,label){if(eq(m,b))return t;if(eq(t,b)||eq(m,t))return m;
+ if(isArr(m)&&isArr(t)&&[...m,...t].every(x=>x&&typeof x=="object"))return mergeArr(isArr(b)?b:[],m,t,pref,C,label);
+ if(isObj(m)&&isObj(t))return mergeObj(isObj(b)?b:{},m,t,pref,C,label);
+ C.push(label);return pref=="mine"?m:t}
+function mergeObj(b,m,t,pref,C,label){const o={};for(const k of new Set([...Object.keys(m),...Object.keys(t),...Object.keys(b)])){const v=mergeVal(b[k],m[k],t[k],pref,C,label+(label?" › ":"")+k);if(v!==undefined)o[k]=v}return o}
+function mergeArr(b,m,t,pref,C,label){const mp=a=>new Map(a.map(o=>[kf(o),o])),B=mp(b),M=mp(m),T=mp(t),res=[],nm=o=>String(o.n||o.id||label);
+ for(const [k,o] of T){if(M.has(k)){const mm=M.get(k),bb=B.get(k);res.push(bb?mergeVal(bb,mm,o,pref,C,nm(o)):(eq(mm,o)?o:(C.push(nm(o)),pref=="mine"?mm:o)))}
+  else if(B.has(k)){if(!eq(o,B.get(k))){C.push(nm(o)+" (deleted on one device)");if(pref!="mine")res.push(o)}}
+  else res.push(o)}
+ for(const [k,mm] of M){if(!T.has(k)){if(B.has(k)){if(!eq(mm,B.get(k))){C.push(nm(mm)+" (deleted on one device)");if(pref=="mine")res.push(mm)}}else res.push(mm)}}
+ if(b.map(kf).join("|")===t.map(kf).join("|")){const mo=m.map(kf);res.sort((x,y)=>{const p=mo.indexOf(kf(x)),q=mo.indexOf(kf(y));return(p<0?1e9:p)-(q<0?1e9:q)})}
+ return res}
+function merge3(B,M,T,pref){const C=[],o={};for(const k of new Set([...Object.keys(M),...Object.keys(T),...Object.keys(B)])){const v=mergeVal(B[k],M[k],T[k],pref,C,k);if(v!==undefined)o[k]=v}return{out:o,conflicts:[...new Set(C)]}}
+async function ghGet(path){for(let n=0;n<2;n++){const r=await fetch(API()+path+"?ref="+G.b+"&_="+Date.now()+n,{headers:H(),cache:"no-store"});if(r.status==404)return null;
+  if(!r.ok){let j={};try{j=await r.json()}catch(e){}throw new Error(j.message||"GitHub error "+r.status)}
+  let j;try{j=await r.json()}catch(e){if(n)throw new Error("GitHub sent an unexpected reply. Reload this page with Ctrl+Shift+R and try again.");continue}
+  let t;if(j.content&&j.encoding=="base64")t=new TextDecoder().decode(Uint8Array.from(atob(j.content.replace(/\n/g,"")),c=>c.charCodeAt(0)));
+  else t=await(await fetch(API()+path+"?ref="+G.b+"&_="+Date.now(),{headers:{...H(),Accept:"application/vnd.github.raw"},cache:"no-store"})).text();
+  return{sha:j.sha,text:t}}}
+async function fetchRemote(){const out={},sh={};await Promise.all(Object.keys(PARTS).map(async p=>{const g=await ghGet(PARTS[p].f);if(g){sh[p]=g.sha;Object.assign(out,parsePart(g.text))}}));SHA=sh;return out}
+async function ghCommit(){try{const r=await fetch(`https://api.github.com/repos/${G.o}/${G.r}/commits/${G.b}?_=${Date.now()}`,{headers:H(),cache:"no-store"});return r.ok?(await r.json()).sha:null}catch(e){return null}}
+async function sync(quiet){if(!(G.o&&G.r&&G.t))return false;const R=await fetchRemote();LASTC=await ghCommit();if(!Object.keys(R).length)return false;
+ const T=normed(R),B=BASE?normed(BASE):T;
+ if(!dirty){D=clone(T);BASE=clone(T);saveBase();$("ban").hidden=true;draw();if(!quiet)msg("Up to date with the published site");return true}
+ let r=merge3(B,D,T,"mine");
+ if(r.conflicts.length&&!confirm("These were changed on this device and also on another device:\n\n• "+r.conflicts.slice(0,8).join("\n• ")+(r.conflicts.length>8?"\n• and "+(r.conflicts.length-8)+" more":"")+"\n\nOK = keep THIS device's version.\nCancel = use the other device's version."))r=merge3(B,D,T,"theirs");
+ D=normed(r.out);BASE=clone(T);save();saveBase();$("ban").hidden=true;draw();if(!quiet)msg("Merged with changes from the other device");return true}
+async function checkNewer(){if(!(G.o&&G.r&&G.t)||document.hidden||!LASTC||Date.now()-lastCheck<20000)return;lastCheck=Date.now();const c=await ghCommit();
+ if(c&&c!==LASTC){const b=$("ban");b.hidden=false;b.innerHTML='A newer version was published from another device. <button class="b p" onclick="updateNow()">Update now</button>'}}
+async function updateNow(){try{await sync()}catch(e){alert("Could not update: "+explain(e.message))}}
+setInterval(checkNewer,45000);addEventListener("focus",checkNewer);document.addEventListener("visibilitychange",checkNewer);
+async function putPart(p){const w=await fetch(API()+PARTS[p].f,{method:"PUT",headers:H(),cache:"no-store",body:JSON.stringify({message:"Update "+p+" content from admin",content:b64(partText(p,D)),sha:SHA[p],branch:G.b})});
+ if(!w.ok){let j={};try{j=await w.json()}catch(e){}throw new Error((w.status==409||w.status==422?"conflict: ":"")+(j.message||"GitHub refused the upload (error "+w.status+")"))}
+ const j=await w.json();if(j.content)SHA[p]=j.content.sha;if(j.commit)LASTC=j.commit.sha}
+async function pub(retry){if(!ready())return;try{msg("Checking for changes from other devices...");await sync(true);
+ D.meta={at:new Date().toISOString(),by:devName()};
+ const ch=Object.keys(PARTS).filter(p=>p=="core"||!eq(pickPart(p,D),pickPart(p,BASE)));
+ for(let n=0;n<ch.length;n++){msg(`Publishing file ${n+1} of ${ch.length}...`);await putPart(ch[n])}
+ BASE=clone(D);saveBase();dirty=false;try{localStorage.removeItem(DR)}catch(e){}draw();msg("Published. Waiting for the live site to update...");watchLive(D.meta.at)}
+ catch(e){if(!retry&&/conflict|does not match/i.test(e.message))return pub(true);msg("Publish failed");alert("Publish failed: "+explain(e.message))}}
+async function watchLive(at){for(let n=0;n<40;n++){await new Promise(r=>setTimeout(r,6000));try{const r=await fetch("js/content.js?_="+Date.now(),{cache:"no-store"});if(!r.ok)return;if((await r.text()).includes(at)){msg("Published and live ✓ "+new Date().toLocaleTimeString());return}}catch(e){return}}msg("Published. The live site is still updating, check again in a minute.")}
+async function pull(){if(!ready())return;if(dirty&&!confirm("This throws away your unpublished changes on this device and loads the published version. Continue?"))return;
+ try{const T=normed(await fetchRemote());D=clone(T);BASE=clone(T);dirty=false;try{localStorage.removeItem(DR)}catch(e){}saveBase();LASTC=await ghCommit();draw();msg("Loaded the published version")}catch(e){alert("Could not load: "+explain(e.message))}}
+function dl(){Object.keys(PARTS).forEach((p,i)=>setTimeout(()=>{const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([partText(p,D)],{type:"text/javascript"}));a.download=PARTS[p].f.split("/").pop();a.click()},i*400))}
+async function putNew(path,c64,m){const w=await fetch(API()+path,{method:"PUT",headers:H(),cache:"no-store",body:JSON.stringify({message:m,content:c64,branch:G.b})});if(w.ok)return;let j={};try{j=await w.json()}catch(e){}if(w.status==422)return put(path,c64,m);throw new Error(j.message||"GitHub refused the upload (error "+w.status+")")}
+async function optimizeAll(){if(!ready())return;const todo=[];
+ Object.keys(F).forEach(k=>{if(F[k].one)return;(D[k]||[]).forEach(o=>{[o.img,...(o.imgs||[])].filter((u,i,a)=>u&&a.indexOf(u)==i&&!/^https?:/i.test(u)&&!(o.thumbs&&o.thumbs[u])).forEach(u=>todo.push([o,u]))})});
+ if(!todo.length){msg("All photos already have small copies");return}
+ let done=0,bad=0;for(const [o,u] of todo){try{msg(`Making small copies of photos: ${done+bad+1} of ${todo.length}...`);const r=await fetch(u+"?_="+Date.now(),{cache:"no-store"});if(!r.ok)throw 0;const tp=u.replace(/\.(jpe?g|png|webp)$/i,"")+"-t.jpg";await putNew(tp,await shrink(await r.blob(),480,.72),"Add small photo copy");(o.thumbs=o.thumbs||{})[u]=tp;save();done++}catch(e){bad++}}
+ msg(`Small copies made for ${done} photo${done==1?"":"s"}${bad?`, ${bad} could not be read`:""}. Click Publish to put them on the site.`)}
 async function put(path,c64,m){let sha;
  for(let n=0;n<3;n++){const r=await fetch(API()+path+"?ref="+G.b+"&_="+Date.now()+n,{headers:H(),cache:"no-store"});if(!r.ok){sha=undefined;break}
   try{sha=JSON.parse(await r.text()).sha;break}catch(e){if(n==2)throw new Error("GitHub sent an unexpected reply. Reload this page with Ctrl+Shift+R and try again.")}}
  const w=await fetch(API()+path,{method:"PUT",headers:H(),cache:"no-store",body:JSON.stringify({message:m,content:c64,sha,branch:G.b})});if(!w.ok){let j={};try{j=await w.json()}catch(e){}throw new Error(j.message||"GitHub refused the upload (error "+w.status+")")}}
-async function pub(){if(!ready())return;try{msg("Publishing...");await put("js/content.js",b64(out()),"Update site content from admin");dirty=false;try{localStorage.removeItem(DR)}catch(e){}msg("Published. The live site updates in about a minute.")}catch(e){msg("Publish failed");alert("Publish failed: "+explain(e.message))}}
-async function pull(){if(!ready())return;if(dirty&&!confirm("This replaces your unpublished changes. Continue?"))return;
- try{const r=await fetch(API()+"js/content.js?ref="+G.b+"&_="+Date.now(),{headers:{...H(),Accept:"application/vnd.github.raw"},cache:"no-store"});if(!r.ok)throw new Error("Not found");
- D=JSON.parse((await r.text()).replace(/^[^{]*/,"").replace(/;\s*$/,""));norm();dirty=false;try{localStorage.removeItem(DR)}catch(e){}draw();msg("Loaded latest published version")}catch(e){alert("Could not load: "+explain(e.message))}}
-function dl(){const a=document.createElement("a");a.href=URL.createObjectURL(new Blob([out()],{type:"text/javascript"}));a.download="content.js";a.click()}
 const explain=m=>/bad credentials/i.test(m)?"GitHub rejected the token. Click ⚙ GitHub and enter the token again.":/not valid json|unexpected token/i.test(m)?"GitHub sent an unexpected reply (a saved copy from your browser). Reload this page with Ctrl+Shift+R and try again.":/not found/i.test(m)?"GitHub could not find the repository, or the token has no access to it. Check the username, repository name and that the token has Contents: Read and write.":/not accessible|forbidden|permission/i.test(m)?"The token does not have permission. Create it for this repository with Contents: Read and write.":m;
 async function shrink(f,mx=1000,q=.8){let im;try{im=await createImageBitmap(f)}catch(e){im=await new Promise((ok,no)=>{const i=new Image();i.onload=()=>ok(i);i.onerror=()=>no(new Error("This photo format is not supported. Please use a JPG or PNG photo."));i.src=URL.createObjectURL(f)})}
  const w=im.width||im.naturalWidth,h=im.height||im.naturalHeight,s=Math.min(1,mx/Math.max(w,h)),cv=document.createElement("canvas");cv.width=Math.round(w*s);cv.height=Math.round(h*s);cv.getContext("2d").drawImage(im,0,0,cv.width,cv.height);return cv.toDataURL("image/jpeg",q).split(",")[1]}
@@ -98,20 +161,32 @@ async function importHotels(el){const f=el.files[0];el.value="";if(!f)return;let
   save();note=`Imported ${added} hotel${added==1?"":"s"}${dup?`, skipped ${dup} already in the list`:""}${newD?`, created ${newD} new destination${newD==1?"":"s"}`:""}. Click Publish to put them on the site.`}
  catch(e){note="Could not import: "+e.message}
  draw();const m=document.getElementById("impmsg");if(m){m.textContent=note;m.style.color=/Could not/.test(note)?"#901b3a":"#2a6b2a"}}
+const vidLabel=u=>{const m=String(u).match(/(?:youtu\.be\/|v=|shorts\/|embed\/)([\w-]{11})/);return /vimeo/.test(u)?"Vimeo video":m?"YouTube video "+m[1]:/\.(mp4|webm|mov)/i.test(u)?"Video file "+String(u).split("/").pop():String(u)};
+const vthumbs=(a,c,i,k)=>`<div class="vlist">${a.map((u,j)=>`<div class="vrow"><span>▶ ${esc(vidLabel(u))}</span><button type="button" title="Remove this video" onclick="delVid('${c}',${i},'${k}',${j},this)">✕</button></div>`).join("")}</div><div class="vadd"><input placeholder="Paste a YouTube or Vimeo link" onkeydown="if(event.key=='Enter'){event.preventDefault();addVid('${c}',${i},'${k}',this)}"><button type="button" class="b" onclick="addVid('${c}',${i},'${k}',this)">Add link</button><label class="b upl">🎬 Upload MP4<input type="file" accept="video/mp4,video/webm" hidden onchange="upVid('${c}',${i},'${k}',this)"></label></div><span class="us"></span>`;
+const redrawV=(box,c,i,k)=>{box.innerHTML=vthumbs(target(c,i)[k]||[],c,i,k)},vsay=(box,t,bad)=>{const s=box.querySelector(".us");if(s){s.textContent=t;s.style.color=bad?"#901b3a":"#2a6b2a"}};
+function addVid(c,i,k,el){const box=el.closest(".vidsf"),inp=box.querySelector(".vadd input:not([type=file])"),u=inp.value.trim();
+ if(!(/(youtu\.be\/|youtube\.com\/(watch|shorts|embed|live))/.test(u)||/vimeo\.com\/(video\/)?\d+/.test(u)||/^https?:\/\/.+\.(mp4|webm|mov)(\?.*)?$/i.test(u))){vsay(box,"Please paste a YouTube or Vimeo link, or a direct link to an MP4 file.",1);return}
+ const o=target(c,i);(o[k]=o[k]||[]).push(u);save();redrawV(box,c,i,k);vsay(box,"Video added. Click Publish to put it on the site.")}
+function delVid(c,i,k,j,b){const box=b.closest(".vidsf");target(c,i)[k].splice(j,1);save();redrawV(box,c,i,k)}
+async function upVid(c,i,k,el){const box=el.closest(".vidsf"),f=el.files[0];el.value="";if(!f)return;
+ if(!(G.o&&G.r&&G.t)){vsay(box,"Connect GitHub first: click the ⚙ GitHub button at the top, then add the video again.",1);gh();return}
+ if(f.size>20*1024*1024){vsay(box,"That video is "+Math.round(f.size/1048576)+" MB. Please use a clip under 20 MB, or paste a YouTube link instead.",1);return}
+ try{vsay(box,"Uploading video, please wait...");const b=new Uint8Array(await f.arrayBuffer());let s="";for(let n=0;n<b.length;n+=0x8000)s+=String.fromCharCode.apply(null,b.subarray(n,n+0x8000));
+  const p="video/"+Date.now()+"."+(/webm/i.test(f.type)?"webm":"mp4");await putNew(p,btoa(s),"Add product video from admin");const o=target(c,i);(o[k]=o[k]||[]).push(p);save();redrawV(box,c,i,k);vsay(box,"Video uploaded. Click Publish to put it on the site.")}
+ catch(e){vsay(box,"Upload failed: "+explain(e.message||String(e)),1)}}
 const thumbs=(a,c,i,k)=>`<div class="thumbs">${a.map((u,j)=>`<div class="tb"><img src="${esc(u)}" alt=""><span class="tbn"><button type="button" title="Make this the main photo" onclick="mainImg('${c}',${i},'${k}',${j},this)">★</button><button type="button" title="Remove this photo" onclick="delImg('${c}',${i},'${k}',${j},this)">✕</button></span></div>`).join("")}</div><label class="b upl">📷 Add photos<input type="file" accept="image/*" multiple hidden onchange="upMany('${c}',${i},'${k}',this)"></label><span class="us"></span>`;
 const redraw=(box,c,i,k)=>{box.innerHTML=thumbs(target(c,i)[k]||[],c,i,k)},syncMain=o=>{o.img=(o.imgs&&o.imgs[0])||""};
 function mainImg(c,i,k,j,b){const o=target(c,i),a=o[k];a.unshift(a.splice(j,1)[0]);syncMain(o);save();redraw(b.closest(".imgsf"),c,i,k)}
-function delImg(c,i,k,j,b){const o=target(c,i);o[k].splice(j,1);syncMain(o);save();redraw(b.closest(".imgsf"),c,i,k)}
+function delImg(c,i,k,j,b){const o=target(c,i),u=o[k][j];o[k].splice(j,1);if(o.thumbs)delete o.thumbs[u];syncMain(o);save();redraw(b.closest(".imgsf"),c,i,k)}
 async function upMany(c,i,k,el){const box=el.closest(".imgsf"),files=[...el.files];el.value="";if(!files.length)return;
  const say=(t,bad)=>{const s=box.querySelector(".us");if(s){s.textContent=t;s.style.color=bad?"#901b3a":"#2a6b2a"}};
  if(!(G.o&&G.r&&G.t)){say("Connect GitHub first: click the ⚙ GitHub button at the top, save your details, then add the photos again.",1);gh();return}
- let ok=0;for(let n=0;n<files.length;n++){try{say(`Uploading photo ${n+1} of ${files.length}, please wait...`);const data=await shrink(files[n],1400,.85),p="img/"+Date.now()+"-"+n+".jpg";await put(p,data,"Add product photo from admin");const o=target(c,i);(o[k]=o[k]||[]).push(p);syncMain(o);save();ok++;redraw(box,c,i,k)}catch(e){say("Upload failed: "+explain(e.message||String(e)),1);return}}
+ let ok=0;for(let n=0;n<files.length;n++){try{say(`Uploading photo ${n+1} of ${files.length}, please wait...`);const data=await shrink(files[n],1400,.85),tdata=await shrink(files[n],480,.72),p="img/"+Date.now()+"-"+n+".jpg",tp=p.replace(".jpg","-t.jpg");await putNew(p,data,"Add photo from admin");await putNew(tp,tdata,"Add small photo copy");const o=target(c,i);(o[k]=o[k]||[]).push(p);(o.thumbs=o.thumbs||{})[p]=tp;syncMain(o);save();ok++;redraw(box,c,i,k)}catch(e){say("Upload failed: "+explain(e.message||String(e)),1);return}}
  say(ok+" photo"+(ok>1?"s":"")+" uploaded. Click Publish at the top to put them on the site.")}
 async function up(c,i,k,el){const f=el.files[0],box=el.closest(".f"),us=box.querySelector(".us"),say=(t,bad)=>{us.textContent=t;us.style.color=bad?"#901b3a":"#2a6b2a"};
  if(!f)return;
  if(!(G.o&&G.r&&G.t)){say("Connect GitHub first: click the ⚙ GitHub button at the top, save your details, then choose the photo again.",1);el.value="";gh();return}
- try{say("Uploading, please wait...");const data=await shrink(f),p="img/"+Date.now()+".jpg";await put(p,data,"Add photo from admin");
-  target(c,i)[k]=p;const t=box.querySelector("input:not([type=file])");t.value=p;let im=box.querySelector(".th");if(!im){im=document.createElement("img");im.className="th";t.parentNode.insertBefore(im,us)}im.style.display="";im.src=p;save();say("Photo uploaded. Now click Publish at the top to put it on the site.")}
+ try{say("Uploading, please wait...");const data=await shrink(f,1400,.85),tdata=await shrink(f,480,.72),p="img/"+Date.now()+".jpg",tp=p.replace(".jpg","-t.jpg");await putNew(p,data,"Add photo from admin");await putNew(tp,tdata,"Add small photo copy");const o2=target(c,i);o2[k]=p;(o2.thumbs=o2.thumbs||{})[p]=tp;const t=box.querySelector("input:not([type=file])");t.value=p;let im=box.querySelector(".th");if(!im){im=document.createElement("img");im.className="th";t.parentNode.insertBefore(im,us)}im.style.display="";im.src=p;save();say("Photo uploaded. Now click Publish at the top to put it on the site.")}
  catch(e){say("Upload failed: "+explain(e.message||String(e)),1)}
  el.value=""}
 // ---- passcode lock: protects the GitHub token stored in this browser ----
@@ -126,7 +201,7 @@ async function lock(){let L=null;try{L=JSON.parse(localStorage.getItem("olf_lock
  const go=async()=>{const pw=$("pw").value;if(pw.length<6){$("pe").textContent="Use at least 6 characters.";return}
   try{if(has){KEY=await mk(pw,s2b(L.salt));if(await unseal(L.check)!=="ok")throw 0}else{const salt=crypto.getRandomValues(new Uint8Array(16));KEY=await mk(pw,salt);localStorage.setItem("olf_lock",JSON.stringify({salt:b2s(salt),check:await seal("ok")}))}
    if(G.tk)G.t=await unseal(G.tk);else if(G.t)await saveG();
-   cl();draw()}catch(e){$("pe").textContent="Wrong passcode."}};
+   cl();draw();if(G.o&&G.r&&G.t)sync(true).then(ok=>{if(ok)msg("Checked for changes from other devices")}).catch(e=>msg("Could not check GitHub: "+explain(e.message)))}catch(e){$("pe").textContent="Wrong passcode."}};
  $("pb").onclick=go;$("pw").onkeydown=e=>{if(e.key=="Enter")go()};$("pw").focus();
  if(has)$("pr").onclick=()=>{if(confirm("This removes the passcode and the saved GitHub token from this browser. Unpublished drafts are kept. Continue?")){localStorage.removeItem("olf_lock");localStorage.removeItem(LS);G={};lock()}}}
 lock();

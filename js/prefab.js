@@ -105,7 +105,8 @@ function init(){const el=$("view");R=new THREE.WebGLRenderer({antialias:true});e
    if(!hit(nx,P.z))P.x=nx;if(!hit(P.x,nz))P.z=nz;C.position.set(P.x,fl*FH+1.6,P.z);C.rotation.set(rx,ry,0,"YXZ")}
   else{if(!drag)az+=.003;C.position.set(ctr.x+Math.sin(az)*Math.cos(oe)*dist,topH*.5+Math.sin(oe)*dist,ctr.z+Math.cos(az)*Math.cos(oe)*dist);C.lookAt(ctr.x,topH*.4,ctr.z)}
   R.render(S,C)})()}
-function openHouse(i){if(!R)init();cur=i;H0=HOUSES[i];build(H0);fl=0;az=.8;oe=.45;
+function openHouse(i){if(typeof THREE=="undefined"){$("modal").classList.add("open");$("rn").textContent="Loading the 3D viewer...";const s=document.createElement("script");s.src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js";s.onload=()=>openHouse(i);s.onerror=()=>{$("rn").textContent="The 3D viewer could not load. Please check your internet connection and try again."};document.head.appendChild(s);return}
+ if(!R)init();cur=i;H0=HOUSES[i];build(H0);fl=0;az=.8;oe=.45;
  $("rn").textContent=`${H0.n}${H0.size?" · "+H0.size:""}${H0.type?" · "+H0.type:""}`;
  $("info").textContent=H0.price||"";$("book").href="book.html?s=prefab&note="+encodeURIComponent(`Interested in ${H0.n}${H0.size?" ("+H0.size+")":""}`);
  $("modal").classList.add("open");setMode("out")}

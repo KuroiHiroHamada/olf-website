@@ -1,6 +1,6 @@
 const TOURS=CONTENT.tours,DESTS=CONTENT.destinations||[];
 const $=i=>document.getElementById(i),esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const pic=o=>o.img?`<img src="${esc(o.img)}" alt="${esc(o.n)}">`:esc(o.e||"");
+const pic=o=>o.img?`<img src="${esc(thumbOf(o,o.img))}" alt="${esc(o.n)}" loading="lazy" decoding="async">`:esc(o.e||"");
 const dn=id=>(DESTS.find(d=>d.id==id)||{}).n||"";
 const tile=(href,bg,icon,name,desc,n)=>`<a class="house" href="${href}"><div class="pic" style="background:${esc(bg)}">${icon}</div><div class="in"><h3 style="text-align:left;margin:0">${esc(name)}</h3><p style="margin-top:6px">${esc(desc||"")}</p><span class="tag">${n} tour${n==1?"":"s"}</span><p style="color:var(--blue);margin-top:6px">Browse →</p></div></a>`;
 function route(){const h=decodeURIComponent(location.hash.slice(1)),d=DESTS.find(x=>x.id==h);

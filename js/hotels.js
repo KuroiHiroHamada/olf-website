@@ -1,7 +1,7 @@
 const HOTELS=CONTENT.hotels||[],DESTS=CONTENT.destinations||[],INFO=CONTENT.hotelInfo||{};
 const $=i=>document.getElementById(i),esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const photos=o=>o.imgs&&o.imgs.length?o.imgs:(o.img?[o.img]:[]);
-const pic=o=>{const u=photos(o)[0];return u?`<img src="${esc(u)}" alt="${esc(o.n)}">`:esc(o.e||"")};
+const pic=o=>{const u=photos(o)[0];return u?`<img src="${esc(thumbOf(o,u))}" alt="${esc(o.n)}" loading="lazy" decoding="async">`:esc(o.e||"")};
 const dn=id=>(DESTS.find(d=>d.id==id)||{}).n||"",stars=n=>"★".repeat(Math.max(0,Math.min(5,+n||0)));
 const rooms=h=>{const r=(h.rooms||[]).map(x=>{const[n,p]=x.split("|").map(s=>s.trim());return{n,p:+p||+h.price||0}});return r.length?r:[{n:"Standard room",p:+h.price||0}]};
 const tile=(href,bg,icon,name,desc,n)=>`<a class="house" href="${href}"><div class="pic" style="background:${esc(bg)}">${icon}</div><div class="in"><h3 style="text-align:left;margin:0">${esc(name)}</h3><p style="margin-top:6px">${esc(desc||"")}</p><span class="tag">${n} hotel${n==1?"":"s"}</span><p style="color:var(--blue);margin-top:6px">Browse →</p></div></a>`;
@@ -19,8 +19,8 @@ function drawHotels(){const k=q.toLowerCase().trim(),list=HOTELS.filter(t=>(!cur
  $("hc").textContent=list.length+" hotel"+(list.length==1?"":"s")+(k||minS?" match your search":"");
  $("hotels").innerHTML=list.map(t=>`<div class="house" onclick="hotel('${t.id}')"><div class="pic" style="background:${esc(t.c)}">${pic(t)}${photos(t).length>1?`<span class="pcnt">📷 ${photos(t).length}</span>`:""}</div><div class="in"><h3 style="text-align:left;margin:0">${esc(t.n)}</h3><span class="tag">${esc(dn(t.dest))}</span>${t.stars?`<span class="tag">${stars(t.stars)}</span>`:""}<p style="margin-top:8px">${esc(t.d)}</p><p class="price">${+t.price>0?"From $"+t.price+" / night":"Price on request"}</p><p style="color:var(--blue);margin-top:6px">View and book →</p></div></div>`).join("")+reqTile}
 const today=()=>new Date().toISOString().slice(0,10);
-function hotel(id){const t=HOTELS.find(x=>x.id==id),ph=photos(t);
- document.getElementById("imc").innerHTML=`<div class="pwrap"><div>${galleryHTML(ph,t.n,`<div class="gph" style="background:${esc(t.c)}">${esc(t.e||"")}</div>`)}${t.credit?`<p class="ghint">Photos: ${esc(t.credit)}</p>`:""}</div>
+function hotel(id){const t=HOTELS.find(x=>x.id==id);
+ document.getElementById("imc").innerHTML=`<div class="pwrap"><div>${galleryHTML(mediaItems(t),t.n,`<div class="gph" style="background:${esc(t.c)}">${esc(t.e||"")}</div>`)}${t.credit?`<p class="ghint">Photos: ${esc(t.credit)}</p>`:""}</div>
  <div class="pinfo"><h2>${esc(t.n)}</h2><p>${stars(t.stars)} ${esc(dn(t.dest))}</p><p>${esc(t.d)}</p>${(t.amen||[]).length?`<ul>${t.amen.map(a=>`<li>${esc(a)}</li>`).join("")}</ul>`:""}
  <form class="hform" onsubmit="bookHotel(event,'${t.id}')"><h3 style="margin:8px 0;text-align:left">Send a booking request</h3>
  <input name="name" placeholder="Full name" required><input name="phone" placeholder="Phone / WhatsApp" required>
