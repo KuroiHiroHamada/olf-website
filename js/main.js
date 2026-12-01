@@ -1,3 +1,8 @@
+// ===== items switched off in the admin are hidden here (with whatever sits under them) =====
+(function(C){const ok=x=>!(x&&x.off),ids=k=>new Set((C[k]||[]).map(x=>x.id));
+for(const k in C)if(Array.isArray(C[k])&&C[k].length&&typeof C[k][0]=="object")C[k]=C[k].filter(ok);
+const cut=(k,f,pk)=>{if(C[k]&&C[pk]){const s=ids(pk);C[k]=C[k].filter(x=>!x[f]||s.has(x[f]))}};
+cut("sections","svc","services");cut("categories","sec","sections");cut("products","cat","categories");cut("tours","region","destinations");cut("hotels","dest","destinations")})(CONTENT);
 // ===== EDIT THESE (verify against your flyer) =====
 const CONFIG=CONTENT.config,SITE=CONTENT.site;
 for(const k of["blue","lime","navy","cream"])document.documentElement.style.setProperty("--"+k,SITE[k]);

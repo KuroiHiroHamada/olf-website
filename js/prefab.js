@@ -3,7 +3,7 @@ const DEF=[[["l",0,0,5,4],["h",5,0,1.5,7.5],["k",6.5,0,3,3.5],["t",6.5,3.5,3,1.5
 const pl=h=>h.plan&&h.plan.length?h.plan:DEF;
 const NAMES={l:"Living room",k:"Kitchen",b:"Bedroom",t:"Bathroom",h:"Hall",s:"Stairs",o:"Terrace",n:"Balcony"};
 const FC={b:"#b78b5a",l:"#c19a6b",k:"#e6e2d8",t:"#cfe0e6",h:"#c19a6b",s:"#c19a6b",o:"#b8b8b4",n:"#b8b8b4"};
-$("houses").innerHTML=HOUSES.map((h,i)=>`<div class="house" onclick="openHouse(${i})"><div class="pic" style="background:${h.c}">${h.img?`<img src="${h.img}" alt="">`:h.e}</div><div class="in"><h3 style="text-align:left;margin:0">${h.n}</h3><span class="tag">${h.size||""}</span>${h.type?`<span class="tag">${h.type}</span>`:""}<span class="tag">${pl(h).length} floor${pl(h).length>1?"s":""}</span><p style="margin-topH:8px">${h.price||""}</p><p style="color:var(--blue);margin-topH:6px">Click to explore in 3D →</p></div></div>`).join("");
+$("houses").innerHTML=HOUSES.map((h,i)=>`<div class="house" onclick="openHouse(${i})"><div class="pic" style="background:${h.c}">${h.img?`<img src="${h.img}" alt="">`:h.e}</div><div class="in"><h3 style="text-align:left;margin:0">${h.n}</h3><span class="tag">${h.size||""}</span>${h.type?`<span class="tag">${h.type}</span>`:""}<span class="tag">${pl(h).length} floor${pl(h).length>1?"s":""}</span><p style="margin-top:8px">${h.price||""}</p><p style="color:var(--blue);margin-top:6px">Click to explore in 3D →</p><button class="btn pbtn" onclick="event.stopPropagation();showPlan(${i})">📐 Floor plan</button></div></div>`).join("");
 let R,S,C,G,WM,WMAT,GLASS,COL=[],H0,ctr={x:0,z:0},topH=3,mode="out",fl=0,cur=0,P={x:0,z:0},ry=0,rx=0,az=.8,oe=.45,dist=16,fov=75,drag=0,mv={f:0,s:0,t:0};
 const mat=c=>new THREE.MeshStandardMaterial({color:c});
 const box=(w,h,d,x,y,z,c,m)=>{const o=new THREE.Mesh(new THREE.BoxGeometry(w,h,d),m||mat(c));o.position.set(x,y+h/2,z);G.add(o);return o};
@@ -81,7 +81,7 @@ function build(h){if(G)S.remove(G);G=new THREE.Group();COL=[];WMAT=mat("#f3ece0"
  roof(h,x0,z0,x1,z1,p.length);S.add(G)}
 const hit=(x,z)=>COL.some(b=>b[4]==fl&&x>b[0]-.22&&x<b[1]+.22&&z>b[2]-.22&&z<b[3]+.22);
 function ui(){const p=pl(H0),cnt={},tot={};p[fl].forEach(r=>tot[r[0]]=(tot[r[0]]||0)+1);
- $("modes").innerHTML=`<button class="${mode=="out"?"on":""}" onclick="setMode('out')">🏠 Outside</button>`+p.map((_,f)=>`<button class="${mode=="in"&&fl==f?"on":""}" onclick="goto(${f})">🚶 ${f?"Upper":"Ground"} floor</button>`).join("");
+ $("modes").innerHTML=`<button class="${mode=="out"?"on":""}" onclick="setMode('out')">🏠 Outside</button>`+p.map((_,f)=>`<button class="${mode=="in"&&fl==f?"on":""}" onclick="goto(${f})">🚶 ${f?"Upper":"Ground"} floor</button>`).join("")+`<button onclick="showPlan(${cur})">📐 Floor plan</button>`;
  $("rooms").innerHTML=mode=="in"?p[fl].map((r,j)=>{cnt[r[0]]=(cnt[r[0]]||0)+1;return r[0]=="s"?"":`<button onclick="jump(${j})">${NAMES[r[0]]}${tot[r[0]]>1?" "+cnt[r[0]]:""}</button>`}).join(""):"";
  $("pad").style.display=mode=="in"?"grid":"none";
  $("hint").textContent=mode=="in"?"Drag to look around. Walk with W A S D or the arrow keys, or use the buttons.":"Drag to rotate, scroll to zoom. Choose a floor to walk inside."}
@@ -111,3 +111,18 @@ function openHouse(i){if(typeof THREE=="undefined"){$("modal").classList.add("op
  $("info").textContent=H0.price||"";$("book").href="book.html?s=prefab&note="+encodeURIComponent(`Interested in ${H0.n}${H0.size?" ("+H0.size+")":""}`);
  $("modal").classList.add("open");setMode("out")}
 function closeM(){$("modal").classList.remove("open");mv.f=mv.s=mv.t=0}
+
+// ---- floor plan: owner's photos if uploaded, otherwise a drawn plan ----
+function planSVG(h,f){const rs=pl(h)[f];let x0=1e9,z0=1e9,x1=-1e9,z1=-1e9;rs.forEach(r=>{x0=Math.min(x0,r[1]);z0=Math.min(z0,r[2]);x1=Math.max(x1,r[1]+r[3]);z1=Math.max(z1,r[2]+r[4])});
+ const S=40,P=14,W=(x1-x0)*S+P*2,H=(z1-z0)*S+P*2,X=v=>(v-x0)*S+P,Z=v=>(v-z0)*S+P;
+ const col={l:"#e8f1ff",k:"#fff3e0",b:"#eaf6dc",t:"#dff3f7",h:"#f3f3f3",s:"#e5e5e5",o:"#f7ecff",n:"#fff8d6"};
+ let o=`<svg viewBox="0 0 ${W} ${H}" style="width:100%;height:auto;max-height:70vh;background:#fff" role="img" aria-label="Floor plan">`;
+ rs.forEach(r=>{const[t,x,z,w,d]=r;o+=`<rect x="${X(x)}" y="${Z(z)}" width="${w*S}" height="${d*S}" fill="${col[t]||"#eee"}" stroke="#1b2b48" stroke-width="3"/>`;
+  if(t!="s"){const cx=X(x)+w*S/2,cy=Z(z)+d*S/2,fs=Math.max(9,Math.min(14,w*S/7));o+=`<text x="${cx}" y="${cy-2}" text-anchor="middle" font-size="${fs}" font-weight="700" fill="#1b2b48">${NAMES[t]||""}</text><text x="${cx}" y="${cy+fs}" text-anchor="middle" font-size="${fs-1}" fill="#556">${(w*d).toFixed(0)} m²</text>`}else o+=`<text x="${X(x)+w*S/2}" y="${Z(z)+d*S/2+4}" text-anchor="middle" font-size="11" fill="#556">Stairs</text>`});
+ return o+"</svg>"}
+function showPlan(i){const h=HOUSES[i],ph=(h.plans||[]).filter(Boolean),im=document.getElementById("im"),c=document.getElementById("imc");if(!im)return;
+ let b=`<h2>${h.n} floor plan</h2><p style="font-size:13px">${h.size||""} ${h.type?" · "+h.type:""}</p>`;
+ if(ph.length&&typeof galleryHTML=="function")b+=galleryHTML(mediaItems({imgs:ph,thumbs:h.thumbs}),h.n+" floor plan","");
+ else{b+=pl(h).map((_,f)=>`<h3 style="margin:14px 0 6px">${f?"Upper":"Ground"} floor</h3>${planSVG(h,f)}`).join("")+`<p style="font-size:12px;color:#667">Approximate layout drawn from the 3D model. Ask us for the detailed plan.</p>`}
+ b+=`<a class="btn" style="margin-top:12px;display:inline-block" href="${(CONTENT.config&&CONTENT.config.whatsapp)?"https://wa.me/"+CONTENT.config.whatsapp+"?text="+encodeURIComponent("Hello, I would like the floor plan and a quote for "+h.n):"book.html"}">Ask about this house</a>`;
+ c.innerHTML=b;im.querySelector(".imb").classList.add("big");im.classList.add("open")}
