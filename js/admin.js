@@ -1,7 +1,7 @@
 const LS="olf_admin",DR="olf_draft",$=i=>document.getElementById(i);
 let D=JSON.parse(JSON.stringify(CONTENT)),tab="site",dirty=false,G={};
 try{G=JSON.parse(localStorage.getItem(LS))||{};const d=localStorage.getItem(DR);if(d){D=JSON.parse(d);dirty=true}}catch(e){}
-const BS="olf_base";let BASE=null,SHA={},LASTC=null,lastCheck=0;try{const b=localStorage.getItem(BS);BASE=b?JSON.parse(b):null}catch(e){}if(!BASE)BASE=JSON.parse(JSON.stringify(CONTENT));
+const BS="olf_base";let LASTT="",BASE=null,SHA={},LASTC=null,lastCheck=0;try{const b=localStorage.getItem(BS);BASE=b?JSON.parse(b):null}catch(e){}if(!BASE)BASE=JSON.parse(JSON.stringify(CONTENT));
 function norm(){const cl=x=>JSON.parse(JSON.stringify(x)),S=CONTENT;
  ["categories","destinations","travel","hotels","partners","lanes","calc","shopInfo","hotelInfo"].forEach(k=>{if(!D[k]&&S[k])D[k]=cl(S[k])});D.faq=D.faq||[];
  if(D.site)Object.keys(S.site).forEach(k=>{if(D.site[k]===undefined)D.site[k]=S.site[k]});
@@ -99,7 +99,7 @@ const normed=o=>{const k=D;D=clone(o);norm();const r=D;D=k;return r};
 const dot=(c,o)=>{const b=(BASE&&BASE[c]||[]).find(x=>kf(x)===kf(o));return !b||!eq(o,b)?'<b class="udot" title="Not published yet"> ●</b>':""};
 const tabDot=k=>BASE&&!eq(D[k],BASE[k])?' <b class="udot" title="Not published yet">●</b>':"";
 const devName=()=>/Android|iPhone|iPad|Mobile/i.test(navigator.userAgent)?"a phone":"a computer";
-function ver(){const e=$("ver");if(e)e.textContent=D.meta&&D.meta.at?"Last published "+new Date(D.meta.at).toLocaleString()+" from "+D.meta.by:""}
+function ver(){const e=$("ver");if(e)e.textContent=LASTT?"Last change on GitHub "+new Date(LASTT).toLocaleString():D.meta&&D.meta.at?"Last published "+new Date(D.meta.at).toLocaleString()+" from "+D.meta.by:""}
 const saveBase=()=>{try{localStorage.setItem(BS,JSON.stringify(BASE))}catch(e){}};
 // three-way merge: what changed here and what changed on the other device are both kept
 function mergeVal(b,m,t,pref,C,label){if(eq(m,b))return t;if(eq(t,b)||eq(m,t))return m;
@@ -122,17 +122,24 @@ async function ghGet(path){for(let n=0;n<2;n++){const r=await fetch(API()+path+"
   else t=await(await fetch(API()+path+"?ref="+G.b+"&_="+Date.now(),{headers:{...H(),Accept:"application/vnd.github.raw"},cache:"no-store"})).text();
   return{sha:j.sha,text:t}}}
 async function fetchRemote(){const out={},sh={};await Promise.all(Object.keys(PARTS).map(async p=>{const g=await ghGet(PARTS[p].f);if(g){sh[p]=g.sha;Object.assign(out,parsePart(g.text))}}));SHA=sh;return out}
-async function ghCommit(){try{const r=await fetch(`https://api.github.com/repos/${G.o}/${G.r}/commits/${G.b}?_=${Date.now()}`,{headers:H(),cache:"no-store"});return r.ok?(await r.json()).sha:null}catch(e){return null}}
+async function ghCommit(){try{const r=await fetch(`https://api.github.com/repos/${G.o}/${G.r}/commits/${G.b}?_=${Date.now()}`,{headers:H(),cache:"no-store"});if(!r.ok)return null;const j=await r.json();try{LASTT=j.commit.committer.date}catch(e){}ver();return j.sha}catch(e){return null}}
 async function sync(quiet){if(!(G.o&&G.r&&G.t))return false;const R=await fetchRemote();LASTC=await ghCommit();if(!Object.keys(R).length)return false;
  const T=normed(R),B=BASE?normed(BASE):T;
  if(!dirty){D=clone(T);BASE=clone(T);saveBase();$("ban").hidden=true;draw();if(!quiet)msg("Up to date with the published site");return true}
  let r=merge3(B,D,T,"mine");
  if(r.conflicts.length&&!confirm("These were changed on this device and also on another device:\n\n• "+r.conflicts.slice(0,8).join("\n• ")+(r.conflicts.length>8?"\n• and "+(r.conflicts.length-8)+" more":"")+"\n\nOK = keep THIS device's version.\nCancel = use the other device's version."))r=merge3(B,D,T,"theirs");
  D=normed(r.out);BASE=clone(T);save();saveBase();$("ban").hidden=true;draw();if(!quiet)msg("Merged with changes from the other device");return true}
-async function checkNewer(){if(!(G.o&&G.r&&G.t)||document.hidden||!LASTC||Date.now()-lastCheck<20000)return;lastCheck=Date.now();const c=await ghCommit();
- if(c&&c!==LASTC){const b=$("ban");b.hidden=false;b.innerHTML='A newer version was published from another device. <button class="b p" onclick="updateNow()">Update now</button>'}}
+const bar=(h,bad)=>{const b=$("ban");b.hidden=false;b.className="ban"+(bad?" bad":"");b.innerHTML=h};
+async function startSync(){const d=[0,2000,5000];let err="";for(let n=0;n<3;n++){if(d[n])await new Promise(r=>setTimeout(r,d[n]));try{const ok=await sync(true);if(ok){msg("Checked for changes from other devices");return true}err="no data came back"}catch(e){err=explain(e.message||String(e))}}
+ bar('Could not reach GitHub ('+esc(err)+'). You are looking at the copy saved on this device. <button class="b p" onclick="retrySync()">Try again</button>',1);msg("Offline copy");return false}
+async function retrySync(){$("ban").hidden=true;msg("Checking GitHub...");await startSync()}
+async function checkNewer(){if(!(G.o&&G.r&&G.t)||document.hidden||Date.now()-lastCheck<15000)return;lastCheck=Date.now();
+ if(!LASTC){await startSync();return}
+ const c=await ghCommit();
+ if(c&&c!==LASTC){if(!dirty){try{await sync(true);msg("Updated from GitHub "+new Date().toLocaleTimeString())}catch(e){bar('Could not update: '+esc(explain(e.message))+' <button class="b p" onclick="updateNow()">Try again</button>',1)}}
+  else bar('A newer version was published from another device. <button class="b p" onclick="updateNow()">Update now</button>')}}
 async function updateNow(){try{await sync()}catch(e){alert("Could not update: "+explain(e.message))}}
-setInterval(checkNewer,45000);addEventListener("focus",checkNewer);document.addEventListener("visibilitychange",checkNewer);
+setInterval(checkNewer,45000);addEventListener("focus",checkNewer);addEventListener("pageshow",checkNewer);document.addEventListener("visibilitychange",checkNewer);
 async function putPart(p){const w=await fetch(API()+PARTS[p].f,{method:"PUT",headers:H(),cache:"no-store",body:JSON.stringify({message:"Update "+p+" content from admin",content:b64(partText(p,D)),sha:SHA[p],branch:G.b})});
  if(!w.ok){let j={};try{j=await w.json()}catch(e){}throw new Error((w.status==409||w.status==422?"conflict: ":"")+(j.message||"GitHub refused the upload (error "+w.status+")"))}
  const j=await w.json();if(j.content)SHA[p]=j.content.sha;if(j.commit)LASTC=j.commit.sha}
@@ -140,6 +147,8 @@ async function pub(retry){if(!ready())return;try{msg("Checking for changes from 
  D.meta={at:new Date().toISOString(),by:devName()};
  const ch=Object.keys(PARTS).filter(p=>p=="core"||!eq(pickPart(p,D),pickPart(p,BASE)));
  for(let n=0;n<ch.length;n++){msg(`Publishing file ${n+1} of ${ch.length}...`);await putPart(ch[n])}
+
+ try{await put("version.json",b64(JSON.stringify({v:D.meta.at})),"Update site version")}catch(e){}
  BASE=clone(D);saveBase();dirty=false;try{localStorage.removeItem(DR)}catch(e){}draw();msg("Published. Waiting for the live site to update...");watchLive(D.meta.at)}
  catch(e){if(!retry&&/conflict|does not match/i.test(e.message))return pub(true);msg("Publish failed");alert("Publish failed: "+explain(e.message))}}
 async function watchLive(at){for(let n=0;n<40;n++){await new Promise(r=>setTimeout(r,6000));try{const r=await fetch("js/content.js?_="+Date.now(),{cache:"no-store"});if(!r.ok)return;if((await r.text()).includes(at)){msg("Published and live ✓ "+new Date().toLocaleTimeString());return}}catch(e){return}}msg("Published. The live site is still updating, check again in a minute.")}
@@ -212,7 +221,7 @@ async function lock(){let L=null;try{L=JSON.parse(localStorage.getItem("olf_lock
  const go=async()=>{const pw=$("pw").value;if(pw.length<6){$("pe").textContent="Use at least 6 characters.";return}
   try{if(has){KEY=await mk(pw,s2b(L.salt));if(await unseal(L.check)!=="ok")throw 0}else{const salt=crypto.getRandomValues(new Uint8Array(16));KEY=await mk(pw,salt);localStorage.setItem("olf_lock",JSON.stringify({salt:b2s(salt),check:await seal("ok")}))}
    if(G.tk)G.t=await unseal(G.tk);else if(G.t)await saveG();
-   cl();draw();if(G.o&&G.r&&G.t)sync(true).then(ok=>{if(ok)msg("Checked for changes from other devices")}).catch(e=>msg("Could not check GitHub: "+explain(e.message)))}catch(e){$("pe").textContent="Wrong passcode."}};
+   cl();draw();if(G.o&&G.r&&G.t)startSync()}catch(e){$("pe").textContent="Wrong passcode."}};
  $("pb").onclick=go;$("pw").onkeydown=e=>{if(e.key=="Enter")go()};$("pw").focus();
  if(has)$("pr").onclick=()=>{if(confirm("This removes the passcode and the saved GitHub token from this browser. Unpublished drafts are kept. Continue?")){localStorage.removeItem("olf_lock");localStorage.removeItem(LS);G={};lock()}}}
 lock();

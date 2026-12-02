@@ -68,3 +68,8 @@ if(tv)tv.innerHTML=(CONTENT.travel||[]).map(s=>`<a class="house" href="${s.link|
  const mn=document.querySelector("section");if(mn&&!mn.id)mn.id="main"}
 
 {const hq=document.getElementById("homeqr");if(hq&&typeof QR!="undefined"&&SITE.showQr!==false){try{QR.draw(hq,location.href.split("#")[0],340);document.getElementById("qrsec").hidden=false}catch(e){}}}
+
+// ===== picks up newly published content without a hard refresh =====
+;(function(){const v0=window.__V;if(!v0)return;let t=0;const busy=()=>[...document.querySelectorAll("input,textarea")].some(e=>e.value!==e.defaultValue&&!["hidden","checkbox","radio","button","submit"].includes(e.type))||document.querySelector("#modal.open");
+const chk=async()=>{if(document.hidden||Date.now()-t<30000)return;t=Date.now();try{const r=await fetch("version.json?_="+Date.now(),{cache:"no-store"});if(!r.ok)return;const v=String((await r.json()).v||"");if(v&&v!==v0&&!busy())location.reload()}catch(e){}};
+document.addEventListener("visibilitychange",chk);addEventListener("focus",chk);addEventListener("pageshow",chk);setInterval(chk,300000)})();
