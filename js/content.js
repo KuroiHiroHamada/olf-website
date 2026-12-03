@@ -3,12 +3,12 @@ const CONTENT = {
   "logo": "OLF",
   "name": "One Life Business Consultants, Istanbul",
   "heroTitle": "One solution for your every need.",
-  "heroText": "Cargo, logistics, housing and more, all in one place in Istanbul.",
+  "heroText": "Cargo, logistics, housing and more, all in one place.",
   "blue": "#2a52be",
   "lime": "#b4c424",
   "navy": "#1b2b48",
   "cream": "#fff3e0",
-  "tagline": "Cargo, logistics, housing, travel and more, from Istanbul.",
+  "tagline": "Cargo, logistics, housing, travel and more, from Istanbul and across Europe.",
   "trust": ["Offices in Istanbul and Accra", "Door-to-door cargo", "Housing, travel and shopping in one place"],
   "heroImg": "",
   "ctaTitle": "Ready to get started?",
@@ -271,7 +271,7 @@ const CONTENT = {
   }
  ],
  "meta": {
-  "at": "2026-12-02T13:04:05.514Z",
-  "by": "a phone"
+  "at": "2026-12-03T00:32:07.146Z",
+  "by": "a computer"
  }
 };
