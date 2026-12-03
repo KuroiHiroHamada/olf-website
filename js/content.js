@@ -21,7 +21,8 @@ const CONTENT = {
   "email": "kuriosqwequjogam@gmail.com",
   "ghana": "+233 24 481 3141",
   "turkey": "+90 531 278 46 76",
-  "formKey": "ce3c6b21-d11a-4cc7-9290-c245b1acfbb1"
+  "formKey": "ce3c6b21-d11a-4cc7-9290-c245b1acfbb1",
+  "analytics": "92f2d0a8e76f4543ab3ce342faf7682b"
  },
  "services": [
   {
@@ -275,7 +276,7 @@ const CONTENT = {
   }
  ],
  "meta": {
-  "at": "2026-12-03T21:50:33.466Z",
+  "at": "2026-12-03T22:07:05.971Z",
   "by": "a computer"
  }
 };
