@@ -26,7 +26,7 @@ function calc(){const o=opts(),lanes=LANES.filter(l=>l.route==$("route").value),
 function req(i){const x=cur[i],o=opts(),m=(MODE[x.l.mode]||[,x.l.mode])[1];
  const pk=o.rows.filter(r=>r.q>0).map(r=>`${r.q} x ${r.w} kg (${r.l}x${r.wd}x${r.h} cm)`).join("; ");
  const msg=`Freight quote request\nRoute: ${x.l.route}\nMode: ${m}\nPackages: ${pk}\nTotal weight: ${x.q.act.toFixed(1)} kg, volume: ${x.q.cbm.toFixed(2)} m3\nChargeable: ${x.q.label}\nOptions: ${[o.fragile?"fragile or special handling":"",o.door?"door pickup and delivery":""].filter(Boolean).join(", ")||"none"}\nDeclared value: ${o.value?money(o.value):"not given"}\nEstimate shown: about ${whole(x.q.total)} (estimate only)\nName: ${$("nm").value||"-"}\nPhone: ${$("ph").value||"-"}`;
- window.open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`,"_blank")}
+ sendWA(msg)}
 $("ft").textContent=CALC.title||"Freight cost estimator";$("fi").textContent=CALC.intro||"";$("note").textContent=CALC.note||"";$("fs").hidden=!CALC.sample;
 $("route").innerHTML=routes.map(r=>`<option>${esc(r)}</option>`).join("");$("route").onchange=calc;
 ["fragile","door"].forEach(k=>$(k).onchange=calc);$("value").oninput=calc;

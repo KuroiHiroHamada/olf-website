@@ -1,9 +1,9 @@
 const PRODUCTS=CONTENT.products,CATS=CONTENT.categories||[],SECTIONS=CONTENT.sections||[],INFO=CONTENT.shopInfo||{};
 const KEY="olf_cart";let cart=[],cur={},q="";
 try{cart=JSON.parse(localStorage.getItem(KEY))||[]}catch(e){}
-const $=i=>document.getElementById(i),money=n=>"$"+n,find=id=>PRODUCTS.find(p=>p.id==id),priced=p=>+p.price>0;
+const $=i=>document.getElementById(i),money=n=>window.fmtMoney?fmtMoney(n):"$"+n,find=id=>PRODUCTS.find(p=>p.id==id),priced=p=>+p.price>0;
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
-const itemUrl=p=>location.href.split("#")[0]+"#item/"+encodeURIComponent(p.id);
+const itemUrl=p=>(CONTENT.meta&&CONTENT.meta.share)?new URL("p/"+String(p.id).replace(/[^a-z0-9_-]/gi,"_")+".html",location.href).href:location.href.split("#")[0]+"#item/"+encodeURIComponent(p.id);
 const catName=id=>(CATS.find(c=>c.id==id)||{}).n||"";
 const photos=o=>o.imgs&&o.imgs.length?o.imgs:(o.img?[o.img]:[]);
 const pic=(o,k)=>{const u=photos(o)[0];return u?`<img src="${esc(thumbOf(o,u))}" alt="${esc(o.n)}" loading="lazy" decoding="async">`:esc(o[k||"e"]||"")};
@@ -40,5 +40,5 @@ function openCart(){$("cart").classList.add("open")}function closeCart(){$("cart
 $("co").onsubmit=e=>{e.preventDefault();cart=cart.filter(c=>find(c.id));if(!cart.length)return alert("Your cart is empty.");const v=Object.fromEntries(new FormData(e.target));
  const lines=cart.map(c=>{const p=find(c.id);return `${c.q} x ${p.n}${c.sz?" ("+c.sz+")":""} - ${priced(p)?money(p.price*c.q):"price on request"}\n   View item: ${itemUrl(p)}`}).join("\n");
  const msg=`New order / quote request\n${lines}\nTotal (priced items): ${$("tot").textContent}\nName: ${v.name}\nPhone: ${v.phone}\nAddress: ${v.addr}`;
- window.open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`,"_blank")};
+ sendWA(msg)};
 route();drawCart();

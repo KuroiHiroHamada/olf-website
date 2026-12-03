@@ -3,7 +3,7 @@ let D=JSON.parse(JSON.stringify(CONTENT)),tab="site",dirty=false,G={};
 try{G=JSON.parse(localStorage.getItem(LS))||{};const d=localStorage.getItem(DR);if(d){D=JSON.parse(d);dirty=true}}catch(e){}
 const BS="olf_base";let LASTT="",BASE=null,SHA={},LASTC=null,lastCheck=0;try{const b=localStorage.getItem(BS);BASE=b?JSON.parse(b):null}catch(e){}if(!BASE)BASE=JSON.parse(JSON.stringify(CONTENT));
 function norm(){const cl=x=>JSON.parse(JSON.stringify(x)),S=CONTENT;
- ["categories","destinations","travel","hotels","partners","lanes","calc","shopInfo","hotelInfo"].forEach(k=>{if(!D[k]&&S[k])D[k]=cl(S[k])});D.faq=D.faq||[];
+ ["categories","destinations","travel","hotels","partners","lanes","calc","shopInfo","hotelInfo"].forEach(k=>{if(!D[k]&&S[k])D[k]=cl(S[k])});D.faq=D.faq||[];D.testimonials=D.testimonials||[];D.shipments=D.shipments||[];
  if(D.site)Object.keys(S.site).forEach(k=>{if(D.site[k]===undefined)D.site[k]=S.site[k]});
  (D.services||[]).forEach(s=>{if(s.id=="travel"&&s.link=="tours.html"){s.link="travel.html";s.act="Explore travel"}if(s.img===undefined)s.img=""});
  (D.reasons||[]).forEach(r=>{if(r.img===undefined)r.img=""});
@@ -36,6 +36,12 @@ const F={
  categories:{t:"Shop categories",f:[["n","Category name"],["sec","Belongs to shop section","sel:sections"],["e","Emoji"],["c","Tile colour","bg"],["img","Photo","img"],["d","Short description"]]},
  products:{t:"Shop products",f:[["n","Name"],["cat","Category","sel:categories"],["e","Emoji"],["c","Card colour","bg"],["imgs","Photos (the first one is the main photo)","imgs"],["videos","Videos (a YouTube or Vimeo link, or a short MP4 under 20 MB)","vids"],["price","Price in USD (number)","num"],["sizes","Sizes, comma separated (blank if none)","csv"],["d","Short description (shown on the card)"],["more","Full description (shown when the product is opened)","area"],["specs","Specifications, one per line, written Label: value","lines"]]}};
 const T={sections:{n:"New section",e:"🛍️",c:"#e3d9f7",img:"",d:"",svc:"",allN:"",allImg:"",allD:""},lanes:{route:"",mode:"air",rate:0,min:0,days:""},partners:{n:"New partner",img:""},travel:{n:"New section",e:"📍",c:"#d6e4f7",img:"",d:"",link:""},hotels:{n:"New hotel",stars:4,e:"🏨",c:"#a6c1ee",img:"",imgs:[],credit:"",price:0,d:"",amen:[],rooms:[]},destinations:{n:"New destination",e:"📍",c:"#d6e4f7",img:"",d:""},categories:{n:"New category",e:"🧥",c:"#d6e4f7",img:"",d:""},faq:{n:"New question",a:""},services:{ic:"⭐",n:"New service",img:"",d:"",more:"",pts:[],shop:false,link:"",act:""},reasons:{ic:"⭐",n:"New reason",img:"",d:"",more:"",pts:[]},houses:{n:"New house",e:"🏠",c:"#cfe8ff",type:"",size:"",price:"Request a quote",wall:"#f0dc82",roof:"#c0272d",plans:[]},tours:{n:"New tour",region:"Istanbul",e:"🏞️",c:"#d6e4f7",days:"",price:"",d:"",hl:[]},products:{n:"New product",e:"🛍️",c:"#e8d5c0",img:"",price:0,sizes:[],d:"",more:"",specs:[],imgs:[],videos:[]}};
+F.config.f.push(["formKey","Enquiry emails: Web3Forms access key (free at web3forms.com). Orders and bookings are also emailed to you."],["analytics","Visitor stats: Cloudflare Web Analytics token (optional, free)"],["rates","Currency rates for the shop, per 1 USD (for example: EUR=0.92, TRY=34, GHS=15). Leave empty for USD only."]);
+F.site.f.push(["legal","Company details shown in the footer (one per line: registration no, tax no, licences)","lines"]);
+F.testimonials={t:"Testimonials",f:[["n","Customer name"],["role","Role or company (optional)"],["a","What they said (real testimonials only, with their permission)","area"],["stars","Stars (1 to 5, optional)","num"]]};
+F.shipments={t:"Shipment tracking",f:[["n","Tracking number (customers type this)"],["status","Status","opt:Received|Departed Istanbul|In transit|Customs clearance|Arrived|Out for delivery|Delivered"],["route","Route"],["eta","Expected delivery"],["note","Note to customer","area"],["events","Updates, newest first, one per line as: date | what happened","lines"]]};
+Object.assign(T,{testimonials:{n:"",role:"",a:"",stars:5},shipments:{n:"OLF-",status:"Received",route:"Istanbul to Accra",eta:"",note:"",events:[]}});
+
 norm();
 const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const msg=t=>$("st").textContent=t;
@@ -86,7 +92,7 @@ function gh(){$("dlg").innerHTML=`<div class="im open"><div class="imb"><button 
 <label class="f"><span>GitHub username</span><input id="go" value="${esc(G.o)}"></label><label class="f"><span>Repository name</span><input id="gr" value="${esc(G.r)}"></label><label class="f"><span>Branch</span><input id="gb" value="${esc(G.b||"main")}"></label><label class="f"><span>Token</span><input id="gt" type="password" value="${esc(G.t)}"></label><button class="b p" onclick="gsave()">Save</button></div></div>`}
 async function gsave(){G={o:$("go").value.trim(),r:$("gr").value.trim(),b:$("gb").value.trim()||"main",t:$("gt").value.trim()};await saveG();cl();msg("GitHub details saved")}
 // ---- sync and publishing: the site data is kept in a few small files ----
-const PARTS={core:{f:"js/content.js",k:["site","config","services","reasons","faq","partners","travel","sections","destinations","meta"]},shop:{f:"js/content-shop.js",k:["products","categories","shopInfo"]},tours:{f:"js/content-tours.js",k:["tours"]},hotels:{f:"js/content-hotels.js",k:["hotels","hotelInfo"]},houses:{f:"js/content-houses.js",k:["houses"]},freight:{f:"js/content-freight.js",k:["lanes","calc"]}};
+const PARTS={core:{f:"js/content.js",k:["site","config","services","reasons","faq","partners","travel","sections","destinations","meta"]},shop:{f:"js/content-shop.js",k:["products","categories","shopInfo"]},tours:{f:"js/content-tours.js",k:["tours"]},hotels:{f:"js/content-hotels.js",k:["hotels","hotelInfo"]},houses:{f:"js/content-houses.js",k:["houses"]},extra:{f:"js/content-extra.js",k:["testimonials","shipments"]},freight:{f:"js/content-freight.js",k:["lanes","calc"]}};
 function clone(x){return JSON.parse(JSON.stringify(x))}
 function canon(o){return JSON.stringify(o,(k,v)=>v&&typeof v=="object"&&!Array.isArray(v)?Object.keys(v).sort().reduce((a,x)=>(a[x]=v[x],a),{}):v)}
 const eq=(a,b)=>canon(a)===canon(b),isArr=Array.isArray,isObj=x=>x&&typeof x=="object"&&!isArr(x);
@@ -227,3 +233,18 @@ async function lock(){let L=null;try{L=JSON.parse(localStorage.getItem("olf_lock
 lock();
 
 ;(()=>{const h=document.querySelector(".ah"),f=()=>document.documentElement.style.setProperty("--ahh",h.offsetHeight+"px");f();addEventListener("resize",f);addEventListener("load",f);if(window.ResizeObserver)new ResizeObserver(f).observe(h)})();
+
+// ===== share pages: one small page per product and house so links show a proper preview =====
+async function shareSync(){if(!ready())return;const base=location.origin+location.pathname.replace(/admin\.html$/,""),X=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])),safe=s=>String(s).replace(/[^a-z0-9_-]/gi,"_"),abs=u=>!u?"":/^https?:/i.test(u)?u:base+encodeURI(u);
+ const it=[];(D.products||[]).filter(p=>!p.off).forEach(p=>it.push({f:"p/"+safe(p.id)+".html",n:p.n,d:p.d||p.more||"",i:(p.imgs&&p.imgs[0])||p.img,to:"shop.html#item/"+encodeURIComponent(p.id)}));
+ (D.houses||[]).filter(h=>!h.off).forEach((h,i)=>it.push({f:"p/house-"+(i+1)+".html",n:h.n,d:h.d||h.more||"Pre-fabricated house with a 3D walk-through.",i:(h.imgs&&h.imgs[0])||h.img,to:"prefab.html#h/"+i}));
+ if(!it.length){msg("Nothing to share yet");return}
+ if(!confirm("Create or refresh "+it.length+" share pages and update the sitemap? This takes about a minute.")){return}
+ let done=0,bad=0;const q=it.slice();
+ const run=async()=>{while(q.length){const x=q.shift(),u=base+x.f,dd=String(x.d).replace(/\s+/g," ").slice(0,160),im=abs(x.i);
+  const html=`<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${X(x.n)} | OLF</title><meta name="description" content="${X(dd)}"><link rel="canonical" href="${X(u)}"><meta property="og:type" content="website"><meta property="og:title" content="${X(x.n)} | OLF"><meta property="og:description" content="${X(dd)}"><meta property="og:url" content="${X(u)}">${im?`<meta property="og:image" content="${X(im)}">`:""}<meta name="twitter:card" content="${im?"summary_large_image":"summary"}"><meta http-equiv="refresh" content="0;url=../${X(x.to)}"><script>location.replace("../${x.to.replace(/"/g,"")}")</script></head><body><p><a href="../${X(x.to)}">${X(x.n)}</a></p></body></html>`;
+  try{await put(x.f,b64(html),"Share page: "+x.n)}catch(e){bad++}done++;msg("Share pages "+done+"/"+it.length+"...")}};
+ await Promise.all([run(),run(),run()]);
+ try{const g=await ghGet("sitemap.xml");if(g){let s=g.text.replace(/\n?<!--share-->[\s\S]*?<!--\/share-->/,"");const d=new Date().toISOString().slice(0,10);s=s.replace("</urlset>","<!--share-->\n"+it.map(x=>`<url><loc>${X(base+x.f)}</loc><lastmod>${d}</lastmod></url>`).join("\n")+"\n<!--/share-->\n</urlset>");await put("sitemap.xml",b64(s),"Update sitemap")}}catch(e){bad++}
+ D.meta=D.meta||{};D.meta.share=true;save();draw();
+ msg(bad?"Share pages done, "+bad+" failed. Try again.":"Share pages ready. Click Publish so order links use them.")}

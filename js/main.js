@@ -11,7 +11,7 @@ const REASONS=CONTENT.reasons;
 const page=location.pathname.split("/").pop()||"index.html";
 const thumbOf=(o,u)=>((o&&o.thumbs)||{})[u]||u;
 const SECS=CONTENT.sections||[],secOf=s=>SECS.find(x=>x.svc==s.id),svcLink=s=>s.link||(secOf(s)?"shop.html#"+secOf(s).id:"book.html?s="+s.id);
-const L=[["index.html","Home"],["index.html#services","Services"],["prefab.html","Prefab Homes"],["travel.html","Travel"],["shop.html","Shop"],["freight.html","Freight quote"],["faq.html","FAQ"]];
+const L=[["index.html","Home"],["index.html#services","Services"],["prefab.html","Prefab Homes"],["travel.html","Travel"],["shop.html","Shop"],["freight.html","Freight quote"],["track.html","Track"],["faq.html","FAQ"]];
 const onp=h=>h==page||(h=="travel.html"&&["tours.html","hotels.html"].includes(page));
 const short=SITE.name.split(",")[0];
 document.body.insertAdjacentHTML("afterbegin",`<a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="wrap"><a class="brand" href="index.html"><span class="mark">${SITE.logo}</span><span class="bn">${short}</span></a><button class="burger" aria-label="Menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('nav').classList.toggle('open'))">☰</button><nav id="nav"><ul>${L.map(([h,t])=>`<li><a class="l ${onp(h)?"on":""}" href="${h}">${t}</a></li>`).join("")}</ul><a class="btn btn-accent" href="book.html">Book now</a></nav></div></header>`);
@@ -32,7 +32,7 @@ if(f){const box=document.getElementById("checks"),pre=new URLSearchParams(locati
  f.onsubmit=e=>{e.preventDefault();const v=Object.fromEntries(new FormData(f)),sel=[...box.querySelectorAll(":checked")].map(c=>c.value);
   if(!sel.length)return alert("Please pick at least one service.");
   const msg=`New booking\nName: ${v.name}\nEmail: ${v.email}\nPhone: ${v.phone}\nServices: ${sel.join(", ")}\nDetails: ${v.note||"-"}`;
-  window.open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`,"_blank");
+  sendWA(msg);
   document.getElementById("mailAlt").href=`mailto:${CONFIG.email}?subject=Booking&body=${encodeURIComponent(msg)}`;
   document.getElementById("done").hidden=false}}
 
@@ -68,6 +68,34 @@ if(tv)tv.innerHTML=(CONTENT.travel||[]).map(s=>`<a class="house" href="${s.link|
  const mn=document.querySelector("section");if(mn&&!mn.id)mn.id="main"}
 
 {const hq=document.getElementById("homeqr");if(hq&&typeof QR!="undefined"&&SITE.showQr!==false){try{QR.draw(hq,location.href.split("#")[0],340);document.getElementById("qrsec").hidden=false}catch(e){}}}
+
+
+// ===== lead capture, analytics, currency, language, trust, testimonials, accessibility =====
+function sendWA(msg){window.open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`,"_blank");
+ if(CONFIG.formKey){try{fetch("https://api.web3forms.com/submit",{method:"POST",keepalive:true,headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({access_key:CONFIG.formKey,subject:"OLF website: "+String(msg).split("\n")[0],from_name:"OLF website",message:msg,botcheck:""})}).catch(()=>{})}catch(e){}}}
+if(CONFIG.analytics&&/^[a-z0-9]{20,}$/i.test(CONFIG.analytics)){const a=document.createElement("script");a.defer=true;a.src="https://static.cloudflareinsights.com/beacon.min.js";a.setAttribute("data-cf-beacon",JSON.stringify({token:CONFIG.analytics}));document.head.appendChild(a)}
+// currency
+const RATES={USD:1};String(CONFIG.rates||"").split(/[,\n;]+/).forEach(x=>{const m=x.trim().match(/^([A-Za-z]{3})\s*[=:]\s*([\d.]+)$/);if(m&&+m[2]>0)RATES[m[1].toUpperCase()]=+m[2]});
+let CURR="USD";try{CURR=localStorage.getItem("olf_cur")||"USD"}catch(e){}if(!RATES[CURR])CURR="USD";
+window.fmtMoney=n=>{try{return new Intl.NumberFormat("en",{style:"currency",currency:CURR,maximumFractionDigits:CURR=="USD"||CURR=="EUR"?2:0,minimumFractionDigits:0}).format(n*RATES[CURR])}catch(e){return "$"+n}};
+// language (Google Translate, loaded only when a visitor picks another language)
+const LANGS=[["en","English"],["tr","Türkçe"],["fr","Français"],["ar","العربية"]];
+const lang=(document.cookie.match(/googtrans=\/en\/([a-z-]+)/)||[])[1]||"en";
+function setLang(l){const d="; path=/";document.cookie="googtrans="+(l=="en"?"; expires=Thu, 01 Jan 1970 00:00:00 GMT":"/en/"+l)+d;if(l=="en")document.cookie="googtrans=/en/en; expires=Thu, 01 Jan 1970 00:00:00 GMT"+d;location.reload()}
+if(lang!="en"){document.body.insertAdjacentHTML("beforeend",'<div id="google_translate_element" style="display:none"></div>');window.gtInit=()=>new google.translate.TranslateElement({pageLanguage:"en",autoDisplay:false},"google_translate_element");const g=document.createElement("script");g.src="https://translate.google.com/translate_a/element.js?cb=gtInit";document.head.appendChild(g)}
+// footer extras
+(function(){const ft=document.querySelector(".site-footer");if(!ft)return;const lg=(SITE.legal||[]).filter(Boolean);
+ const cur=Object.keys(RATES).length>1?`<label>Currency <select aria-label="Currency" onchange="try{localStorage.setItem('olf_cur',this.value)}catch(e){};location.reload()">${Object.keys(RATES).map(c=>`<option ${c==CURR?"selected":""}>${c}</option>`).join("")}</select></label>`:"";
+ ft.insertAdjacentHTML("beforeend",`<div class="foot2 notranslate">${lg.length?`<p class="flegal">${lg.map(x=>String(x).replace(/[<>&]/g,"")).join(" &middot; ")}</p>`:""}<div class="tools"><label>🌐 Language <select aria-label="Language" onchange="setLang(this.value)">${LANGS.map(([c,n])=>`<option value="${c}" ${c==lang?"selected":""}>${n}</option>`).join("")}</select></label>${cur}</div>${lang!="en"?'<p class="mt">Automatic translation, may not be exact.</p>':""}</div>`)})();
+// testimonials (only real ones added in the admin)
+(function(){const T=(CONTENT.testimonials||[]).filter(t=>t&&t.a);const w=document.getElementById("why");if(!w||!T.length)return;const sec=w.closest("section");if(!sec)return;
+ sec.insertAdjacentHTML("afterend",`<section class="sec" id="reviews"><h2>What our customers say</h2><div class="rv">${T.map(t=>`<figure class="rvc"><blockquote>&ldquo;${esc2(t.a)}&rdquo;</blockquote><figcaption><b>${esc2(t.n)}</b>${t.role?`<span>${esc2(t.role)}</span>`:""}${+t.stars?`<span class="stars" aria-label="${+t.stars} out of 5">${"★".repeat(Math.min(5,+t.stars))}</span>`:""}</figcaption></figure>`).join("")}</div></section>`)})();
+function esc2(s){return String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]))}
+// accessibility: dialogs get a role, focus moves in and returns, Tab stays inside
+(function(){const o=window.openInfo,c=window.closeInfo;let last=null;
+ window.openInfo=function(k){last=document.activeElement;o(k);const b=document.querySelector("#im .imb");if(b){b.setAttribute("role","dialog");b.setAttribute("aria-modal","true");const x=b.querySelector(".x");if(x)x.focus()}};
+ window.closeInfo=function(){c();if(last&&last.focus)try{last.focus()}catch(e){}};
+ document.addEventListener("keydown",e=>{if(e.key!="Tab")return;const d=document.querySelector("#im.open .imb")||document.querySelector("#modal.open .mbox");if(!d)return;const f=[...d.querySelectorAll("a[href],button,input,select,textarea,[tabindex]:not([tabindex='-1'])")].filter(x=>!x.disabled&&x.offsetParent!==null);if(!f.length)return;const a=f[0],z=f[f.length-1];if(e.shiftKey&&document.activeElement==a){e.preventDefault();z.focus()}else if(!e.shiftKey&&document.activeElement==z){e.preventDefault();a.focus()}})})();
 
 // ===== picks up newly published content without a hard refresh =====
 ;(function(){const v0=window.__V;if(!v0)return;let t=0;const busy=()=>[...document.querySelectorAll("input,textarea")].some(e=>e.value!==e.defaultValue&&!["hidden","checkbox","radio","button","submit"].includes(e.type))||document.querySelector("#modal.open");

@@ -33,7 +33,7 @@ function bookHotel(e,id){e.preventDefault();const t=HOTELS.find(x=>x.id==id),v=O
  if(!(n>0))return alert("Check-out must be after check-in.");
  const r=rooms(t)[+v.room]||rooms(t)[0],s=n>1?"s":"",tot=r.p>0?`\nEstimated total: $${r.p*n} (${n} night${s} x $${r.p}), to be confirmed`:"";
  const msg=`Hotel booking request\nHotel: ${t.n} (${dn(t.dest)})\nRoom: ${r.n}\nCheck-in: ${v.cin}\nCheck-out: ${v.cout} (${n} night${s})\nGuests: ${v.guests}${tot}\nName: ${v.name}\nPhone: ${v.phone}\nRequests: ${v.note||"-"}`;
- window.open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`,"_blank")}
+ sendWA(msg)}
 // ----- a guest asks for a hotel that is not in the list -----
 function requestHotel(){const b=im.querySelector(".imb");b.classList.remove("big");
  document.getElementById("imc").innerHTML=`<h2>${esc(INFO.reqTitle||"Can't find your hotel?")}</h2><p>${esc(INFO.reqText||"")}</p>
@@ -49,6 +49,6 @@ function requestHotel(){const b=im.querySelector(".imb");b.classList.remove("big
 function sendRequest(e){e.preventDefault();const v=Object.fromEntries(new FormData(e.target)),n=v.cin&&v.cout?Math.round((new Date(v.cout)-new Date(v.cin))/864e5):0;
  if(v.cin&&v.cout&&n<1)return alert("Check-out must be after check-in.");
  const msg=`Hotel request (not in our list)\nHotel: ${v.hname}\nCity or area: ${v.city}\nLink: ${v.link||"-"}\nDates: ${v.cin?v.cin+" to "+(v.cout||"?")+(n?" ("+n+" night"+(n>1?"s":"")+")":""):"not decided"}\nGuests: ${v.guests}, rooms: ${v.rooms}\nBudget per night: ${v.budget||"-"}\nName: ${v.name}\nPhone: ${v.phone}\nNotes: ${v.note||"-"}`;
- window.open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`,"_blank")}
+ sendWA(msg)}
 $("ht").textContent=INFO.title||"Hotel booking";$("hi").textContent=INFO.intro||"";$("rt").textContent=INFO.reqTitle||"Can't find your hotel?";$("rx").textContent=INFO.reqText||"";
 addEventListener("hashchange",route);route();
