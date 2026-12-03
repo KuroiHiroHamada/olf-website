@@ -17,7 +17,7 @@ function route(){const h=decodeURIComponent(location.hash.slice(1)),d=DESTS.find
  drawHotels();scrollTo(0,0)}
 function drawHotels(){const k=q.toLowerCase().trim(),list=HOTELS.filter(t=>(!cur||t.dest==cur)&&(+t.stars||0)>=minS&&(!k||[t.n,t.d,dn(t.dest),(t.amen||[]).join(" ")].join(" ").toLowerCase().includes(k)));
  $("hc").textContent=list.length+" hotel"+(list.length==1?"":"s")+(k||minS?" match your search":"");
- $("hotels").innerHTML=list.map(t=>`<div class="house" onclick="hotel('${t.id}')"><div class="pic" style="background:${esc(t.c)}">${pic(t)}${photos(t).length>1?`<span class="pcnt">📷 ${photos(t).length}</span>`:""}</div><div class="in"><h3 style="text-align:left;margin:0">${esc(t.n)}</h3><span class="tag">${esc(dn(t.dest))}</span>${t.stars?`<span class="tag">${stars(t.stars)}</span>`:""}<p style="margin-top:8px">${esc(t.d)}</p><p class="price">${+t.price>0?"From $"+t.price+" / night":"Price on request"}</p><p style="color:var(--blue);margin-top:6px">View and book →</p></div></div>`).join("")+reqTile}
+ $("hotels").innerHTML=list.map(t=>`<div class="house" onclick="hotel('${t.id}')"><div class="pic" style="background:${esc(t.c)}">${pic(t)}${photos(t).length>1?`<span class="pcnt">📷 ${photos(t).length}</span>`:""}</div><div class="in"><h3 style="text-align:left;margin:0">${esc(t.n)}</h3><span class="tag">${esc(dn(t.dest))}</span>${t.stars?`<span class="tag">${stars(t.stars)}</span>`:""}<p style="margin-top:8px">${esc(t.d)}</p><p class="price">${+t.price>0?"From $"+t.price+" / night":"Price on request"}</p><p style="color:var(--blue);margin-top:6px">View and book →</p></div></div>`).join("")||`<div class="empty"><p><b>No hotels match.</b></p><p>Try fewer filters, or tell us the hotel you want using the request form below.</p><button class="btn" onclick="location.reload()">Clear filters</button></div>`+reqTile}
 const today=()=>new Date().toISOString().slice(0,10);
 function hotel(id){const t=HOTELS.find(x=>x.id==id);
  document.getElementById("imc").innerHTML=`<div class="pwrap"><div>${galleryHTML(mediaItems(t),t.n,`<div class="gph" style="background:${esc(t.c)}">${esc(t.e||"")}</div>`)}${t.credit?`<p class="ghint">Photos: ${esc(t.credit)}</p>`:""}</div>
@@ -30,7 +30,7 @@ function hotel(id){const t=HOTELS.find(x=>x.id==id);
  <textarea name="note" rows="2" placeholder="Special requests (optional)"></textarea><button class="btn" style="width:100%">Send request on WhatsApp</button></form></div></div>`;
  im.querySelector(".imb").classList.add("big");im.classList.add("open")}
 function bookHotel(e,id){e.preventDefault();const t=HOTELS.find(x=>x.id==id),v=Object.fromEntries(new FormData(e.target)),n=Math.round((new Date(v.cout)-new Date(v.cin))/864e5);
- if(!(n>0))return alert("Check-out must be after check-in.");
+ if(!(n>0))return formErr(e.target,"Check-out must be after check-in. Please choose a check-out date that is later than check-in.");
  const r=rooms(t)[+v.room]||rooms(t)[0],s=n>1?"s":"",tot=r.p>0?`\nEstimated total: $${r.p*n} (${n} night${s} x $${r.p}), to be confirmed`:"";
  const msg=`Hotel booking request\nHotel: ${t.n} (${dn(t.dest)})\nRoom: ${r.n}\nCheck-in: ${v.cin}\nCheck-out: ${v.cout} (${n} night${s})\nGuests: ${v.guests}${tot}\nName: ${v.name}\nPhone: ${v.phone}\nRequests: ${v.note||"-"}`;
  sendWA(msg)}
@@ -47,7 +47,7 @@ function requestHotel(){const b=im.querySelector(".imb");b.classList.remove("big
  <textarea name="note" rows="2" placeholder="Anything else we should know?"></textarea><button class="btn" style="width:100%">Send request on WhatsApp</button></form>`;
  im.classList.add("open")}
 function sendRequest(e){e.preventDefault();const v=Object.fromEntries(new FormData(e.target)),n=v.cin&&v.cout?Math.round((new Date(v.cout)-new Date(v.cin))/864e5):0;
- if(v.cin&&v.cout&&n<1)return alert("Check-out must be after check-in.");
+ if(v.cin&&v.cout&&n<1)return formErr(e.target,"Check-out must be after check-in. Please choose a check-out date that is later than check-in.");
  const msg=`Hotel request (not in our list)\nHotel: ${v.hname}\nCity or area: ${v.city}\nLink: ${v.link||"-"}\nDates: ${v.cin?v.cin+" to "+(v.cout||"?")+(n?" ("+n+" night"+(n>1?"s":"")+")":""):"not decided"}\nGuests: ${v.guests}, rooms: ${v.rooms}\nBudget per night: ${v.budget||"-"}\nName: ${v.name}\nPhone: ${v.phone}\nNotes: ${v.note||"-"}`;
  sendWA(msg)}
 $("ht").textContent=INFO.title||"Hotel booking";$("hi").textContent=INFO.intro||"";$("rt").textContent=INFO.reqTitle||"Can't find your hotel?";$("rx").textContent=INFO.reqText||"";

@@ -30,7 +30,7 @@ if(f){const box=document.getElementById("checks"),pre=new URLSearchParams(locati
  box.innerHTML=SERVICES.map(s=>`<label class="ck"><input type="checkbox" value="${s.n}" ${s.id==pre?"checked":""}>${s.n}</label>`).join("");
  const nt=new URLSearchParams(location.search).get("note");if(nt)f.note.value=nt;
  f.onsubmit=e=>{e.preventDefault();const v=Object.fromEntries(new FormData(f)),sel=[...box.querySelectorAll(":checked")].map(c=>c.value);
-  if(!sel.length)return alert("Please pick at least one service.");
+  if(!sel.length)return formErr(f,"Please tick at least one service above, then press send again.");
   const msg=`New booking\nName: ${v.name}\nEmail: ${v.email}\nPhone: ${v.phone}\nServices: ${sel.join(", ")}\nDetails: ${v.note||"-"}`;
   sendWA(msg);
   document.getElementById("mailAlt").href=`mailto:${CONFIG.email}?subject=Booking&body=${encodeURIComponent(msg)}`;
@@ -71,8 +71,16 @@ if(tv)tv.innerHTML=(CONTENT.travel||[]).map(s=>`<a class="house" href="${s.link|
 
 
 // ===== lead capture, analytics, currency, language, trust, testimonials, accessibility =====
-function sendWA(msg){window.open(`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`,"_blank");
- if(CONFIG.formKey){try{fetch("https://api.web3forms.com/submit",{method:"POST",keepalive:true,headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({access_key:CONFIG.formKey,subject:"OLF website: "+String(msg).split("\n")[0],from_name:"OLF website",message:msg,botcheck:""})}).catch(()=>{})}catch(e){}}}
+function sendWA(msg){const url=`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`;window.open(url,"_blank");
+ const ev=window.event;let b=ev&&(ev.submitter||(ev.target&&ev.target.closest&&ev.target.closest("button")));if(!b||b.tagName!="BUTTON")b=null;let note=null;
+ if(b){const f=b.closest("form")||b.parentElement;f.querySelectorAll(".fok,.ferr").forEach(x=>x.remove());const t=b.textContent;b.disabled=true;b.textContent="Opening WhatsApp...";setTimeout(()=>{b.disabled=false;b.textContent=t},3500);
+  b.insertAdjacentHTML("afterend",`<p class="fok" role="status">Your request is ready in WhatsApp. Just press Send there. If nothing opened, <a href="${url}" target="_blank" rel="noopener">tap here</a>.<span class="em"></span></p>`);note=b.parentElement.querySelector(".fok .em")}
+ if(CONFIG.formKey){try{fetch("https://api.web3forms.com/submit",{method:"POST",keepalive:true,headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({access_key:CONFIG.formKey,subject:"OLF website: "+String(msg).split("\n")[0],from_name:"OLF website",message:msg,botcheck:""})}).then(r=>{if(r.ok&&note)note.textContent=" A copy was also emailed to our team."}).catch(()=>{})}catch(e){}}}
+function formErr(el,msg){const f=(el&&el.closest&&el.closest("form"))||el;f.querySelectorAll(".ferr,.fok").forEach(x=>x.remove());f.insertAdjacentHTML("afterbegin",`<p class="ferr" role="alert" tabindex="-1">&#9888; ${esc2(msg)}</p>`);const p=f.querySelector(".ferr");p.scrollIntoView({block:"center",behavior:"smooth"});try{p.focus({preventScroll:true})}catch(e){}f.addEventListener("input",()=>p.remove(),{once:true})}
+// every field gets a visible label above it (taken from its placeholder text)
+(function(){const skip=el=>el.closest(".chips,#hf,#tf")||["hidden","checkbox","radio","submit","button","search"].includes(el.type)||el.id=="s"||el.id=="hs";
+ const lab=()=>document.querySelectorAll("input[placeholder],textarea[placeholder]").forEach(el=>{if(el.dataset.lb||skip(el))return;el.dataset.lb=1;if((el.labels&&el.labels.length)||el.closest("label")||el.getAttribute("aria-label"))return;const t=(el.getAttribute("placeholder")||"").split(/, for example| for example| \(|\.\.\./)[0].trim();if(!t)return;if(!el.id)el.id="f"+Math.random().toString(36).slice(2,8);el.insertAdjacentHTML("beforebegin",`<label class="lb" for="${el.id}">${esc2(t)}</label>`)});
+ let tm;lab();new MutationObserver(()=>{clearTimeout(tm);tm=setTimeout(lab,60)}).observe(document.body,{childList:true,subtree:true})})();
 if(CONFIG.analytics&&/^[a-z0-9]{20,}$/i.test(CONFIG.analytics)){const a=document.createElement("script");a.defer=true;a.src="https://static.cloudflareinsights.com/beacon.min.js";a.setAttribute("data-cf-beacon",JSON.stringify({token:CONFIG.analytics}));document.head.appendChild(a)}
 // currency
 const RATES={USD:1};String(CONFIG.rates||"").split(/[,\n;]+/).forEach(x=>{const m=x.trim().match(/^([A-Za-z]{3})\s*[=:]\s*([\d.]+)$/);if(m&&+m[2]>0)RATES[m[1].toUpperCase()]=+m[2]});
