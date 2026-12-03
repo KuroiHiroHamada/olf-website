@@ -20,7 +20,8 @@ const CONTENT = {
   "whatsapp": "905312784676",
   "email": "outshinealuconst@yahoo.com",
   "ghana": "+233 24 481 3141",
-  "turkey": "+90 531 278 46 76"
+  "turkey": "+90 531 278 46 76",
+  "formKey": "ce3c6b21-d11a-4cc7-9290-c245b1acfbb1"
  },
  "services": [
   {
@@ -32,7 +33,10 @@ const CONTENT = {
    "act": "Explore homes",
    "more": "Browse a range of pre-fabricated houses, from compact studios to family villas. Each home is built in sections, shipped to you and assembled on your plot, which saves time compared with traditional building.",
    "pts": ["Explore each house in 3D, room by room", "Options for different sizes and budgets", "Shipping and delivery arranged with your order"],
-   "img": "img/1795121698179.jpg"
+   "img": "img/1795121698179.jpg",
+   "thumbs": {
+    "img/1795121698179.jpg": "img/1795121698179-t.jpg"
+   }
   },
   {
    "id": "estate",
@@ -271,7 +275,7 @@ const CONTENT = {
   }
  ],
  "meta": {
-  "at": "2026-12-03T21:24:11.627Z",
+  "at": "2026-12-03T21:47:30.360Z",
   "by": "a computer"
  }
 };
