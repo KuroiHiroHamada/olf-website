@@ -120,7 +120,8 @@ Object.assign(CONTENT, {
    "specs": ["Material: Leather", "Sole: Leather", "Style: Oxford, lace-up"],
    "more": "Handcrafted leather dress shoe. Choose your size where shown, add it to the cart and send your order on WhatsApp.",
    "imgs": [],
-   "videos": []
+   "videos": [],
+   "off": true
   },
   {
    "id": "p8",
@@ -133,7 +134,8 @@ Object.assign(CONTENT, {
    "specs": ["Material: Genuine leather", "Style: Classic buckle"],
    "more": "Genuine leather belt. Choose your size where shown, add it to the cart and send your order on WhatsApp.",
    "imgs": [],
-   "videos": []
+   "videos": [],
+   "off": true
   },
   {
    "id": "b3",
