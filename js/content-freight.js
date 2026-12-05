@@ -20,13 +20,13 @@ Object.assign(CONTENT, {
   "intro": "Get an instant estimate for sending goods by air, sea or road. Enter your cargo details, then send the request to us on WhatsApp for a confirmed quote.",
   "sym": "$",
   "fuel": 0,
-  "fragile": 15,
-  "pickup": 25,
-  "delivery": 25,
-  "ins": 1.5,
+  "fragile": 0,
+  "pickup": 0,
+  "delivery": 0,
+  "ins": 0,
   "divAir": 6000,
   "divRoad": 3000,
-  "sample": true,
+  "sample": false,
   "note": "This is an estimate only. The final price depends on the goods, packing, customs and shipping date, and is confirmed by OLF in writing before you pay."
  }
 });
