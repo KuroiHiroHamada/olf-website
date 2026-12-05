@@ -124,7 +124,7 @@ function showPlan(i){const h=HOUSES[i],ph=(h.plans||[]).filter(Boolean),im=docum
  let b=`<h2>${h.n} floor plan</h2><p style="font-size:13px">${h.size||""} ${h.type?" · "+h.type:""}</p>`;
  if(ph.length&&typeof galleryHTML=="function")b+=galleryHTML(mediaItems({imgs:ph,thumbs:h.thumbs}),h.n+" floor plan","");
  else{b+=pl(h).map((_,f)=>`<h3 style="margin:14px 0 6px">${f?"Upper":"Ground"} floor</h3>${planSVG(h,f)}`).join("")+`<p style="font-size:12px;color:#667">Approximate layout drawn from the 3D model. Ask us for the detailed plan.</p>`}
- b+=`<a class="btn" style="margin-top:12px;display:inline-block" href="${(CONTENT.config&&CONTENT.config.whatsapp)?"https://wa.me/"+CONTENT.config.whatsapp+"?text="+encodeURIComponent("Hello, I would like the floor plan and a quote for "+h.n):"book.html"}">Ask about this house</a>`;
+ b+=`<a class="btn" style="margin-top:12px;display:inline-block" href="${waNum("houses")?"https://wa.me/"+waNum("houses")+"?text="+encodeURIComponent("Hello, I would like the floor plan and a quote for "+h.n):"book.html"}">Ask about this house</a>`;
  c.innerHTML=b;im.querySelector(".imb").classList.add("big");im.classList.add("open")}
 
 ;(function(){const m=location.hash.match(/^#h\/(\d+)/);if(m&&HOUSES[+m[1]])setTimeout(()=>openHouse(+m[1]),300)})();

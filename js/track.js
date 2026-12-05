@@ -1,6 +1,6 @@
 const $=i=>document.getElementById(i),e2=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
 const SH=CONTENT.shipments||[],STEPS=["Received","Departed Istanbul","In transit","Customs clearance","Arrived","Out for delivery","Delivered"];
-$("tw").href="https://wa.me/"+CONFIG.whatsapp+"?text="+encodeURIComponent("Hello, I need help tracking my shipment.");
+$("tw").href="https://wa.me/"+waNum("freight")+"?text="+encodeURIComponent("Hello, I need help tracking my shipment.");
 function show(q){q=q.trim().toLowerCase();const s=SH.find(x=>String(x.n).trim().toLowerCase()==q);
  if(!q){$("tr").innerHTML="";return}
  if(!s){$("tr").innerHTML=`<p><b>No shipment found for "${e2(q)}".</b> Check the number and try again.</p>`;return}

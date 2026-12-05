@@ -5,6 +5,17 @@ const cut=(k,f,pk)=>{if(C[k]&&C[pk]){const s=ids(pk);C[k]=C[k].filter(x=>!x[f]||
 cut("sections","svc","services");cut("categories","sec","sections");cut("products","cat","categories");cut("tours","region","destinations");cut("hotels","dest","destinations")})(CONTENT);
 // ===== EDIT THESE (verify against your flyer) =====
 const CONFIG=CONTENT.config,SITE=CONTENT.site;
+// ===== contacts: several people or offices, each choosing what shows and which enquiries it receives =====
+const CONTACTS=(CONTENT.contacts||[]).filter(c=>c&&(c.phone||c.wa||c.email));
+const hz=c=>(Array.isArray(c.handles)?c.handles:String(c.handles||"").split(/[,;]+/)).map(x=>String(x).trim().toLowerCase()).filter(Boolean);
+const gen=c=>!hz(c).length||hz(c).includes("general")||hz(c).includes("all");
+function pickC(topic,f){topic=String(topic||"general").toLowerCase();return CONTACTS.find(c=>f(c)&&hz(c).includes(topic))||CONTACTS.find(c=>f(c)&&gen(c))||CONTACTS.find(f)||null}
+const waNum=t=>String((pickC(t,c=>c.wa)||{}).wa||CONFIG.whatsapp||"").replace(/\D/g,"");
+const mailTo=t=>(pickC(t,c=>c.email)||{}).email||CONFIG.email;
+const mailKey=t=>(pickC(t,c=>c.formKey)||{}).formKey||CONFIG.formKey;
+function contactList(){if(!CONTACTS.length)return `<li>Turkey: ${CONFIG.turkey}</li><li>Ghana: ${CONFIG.ghana}</li><li>${CONFIG.email}</li>`;
+ return CONTACTS.map(c=>{const b=[],w=String(c.wa||"").replace(/\D/g,"");if(c.showPhone!==false&&c.phone)b.push(`<a href="tel:${String(c.phone).replace(/[^\d+]/g,"")}">${esc2(c.phone)}</a>`);if(c.showWa&&w)b.push(`WhatsApp <a href="https://wa.me/${w}" target="_blank" rel="noopener">+${w}</a>`);if(c.showEmail!==false&&c.email)b.push(`<a href="mailto:${esc2(c.email)}">${esc2(c.email)}</a>`);return b.length?`<li><b>${esc2(c.n)}</b><br>${b.join("<br>")}</li>`:""}).join("")}
+
 for(const k of["blue","lime","navy","cream"])document.documentElement.style.setProperty("--"+k,SITE[k]);
 const SERVICES=CONTENT.services;
 const REASONS=CONTENT.reasons;
@@ -15,7 +26,7 @@ const L=[["index.html","Home"],["index.html#services","Services"],["prefab.html"
 const onp=h=>h==page||(h=="travel.html"&&["tours.html","hotels.html"].includes(page));
 const short=SITE.name.split(",")[0];
 document.body.insertAdjacentHTML("afterbegin",`<a class="skip" href="#main">Skip to content</a><header class="site-header"><div class="wrap"><a class="brand" href="index.html"><span class="mark">${SITE.logo}</span><span class="bn">${short}</span></a><button class="burger" aria-label="Menu" aria-expanded="false" onclick="this.setAttribute('aria-expanded',document.getElementById('nav').classList.toggle('open'))">☰</button><nav id="nav"><ul>${L.map(([h,t])=>`<li><a class="l ${onp(h)?"on":""}" href="${h}">${t}</a></li>`).join("")}</ul><a class="btn btn-accent" href="book.html">Book now</a></nav></div></header>`);
-document.body.insertAdjacentHTML("beforeend",`<footer class="site-footer"><div class="foot"><div><div class="brand"><span class="mark" style="background:var(--lime);color:var(--navy)">${SITE.logo}</span><span class="bn" style="color:#fff">${short}</span></div><p style="margin-top:12px;font-size:14.5px">${SITE.tagline||""}</p></div><div><h4>Explore</h4><ul>${L.map(([h,t])=>`<li><a href="${h}">${t}</a></li>`).join("")}<li><a href="book.html">Book now</a></li></ul></div><div><h4>Services</h4><ul>${SERVICES.map(s=>`<li><a href="${svcLink(s)}">${s.n}</a></li>`).join("")}</ul></div><div><h4>Contact</h4><ul><li>Turkey: ${CONFIG.turkey}</li><li>Ghana: ${CONFIG.ghana}</li><li>${CONFIG.email}</li></ul></div></div><div class="foot-bar">© ${new Date().getFullYear()} ${SITE.name} · <a href="legal.html">Privacy &amp; terms</a> · <a href="faq.html">FAQ</a> · <a href="qr.html">QR code</a></div></footer>`);
+document.body.insertAdjacentHTML("beforeend",`<footer class="site-footer"><div class="foot"><div><div class="brand"><span class="mark" style="background:var(--lime);color:var(--navy)">${SITE.logo}</span><span class="bn" style="color:#fff">${short}</span></div><p style="margin-top:12px;font-size:14.5px">${SITE.tagline||""}</p></div><div><h4>Explore</h4><ul>${L.map(([h,t])=>`<li><a href="${h}">${t}</a></li>`).join("")}<li><a href="book.html">Book now</a></li></ul></div><div><h4>Services</h4><ul>${SERVICES.map(s=>`<li><a href="${svcLink(s)}">${s.n}</a></li>`).join("")}</ul></div><div><h4>Contact</h4><ul>${contactList()}</ul></div></div><div class="foot-bar">© ${new Date().getFullYear()} ${SITE.name} · <a href="legal.html">Privacy &amp; terms</a> · <a href="faq.html">FAQ</a> · <a href="qr.html">QR code</a></div></footer>`);
 const card=(s,k)=>`<div class="card${s.img?" hasimg":""}" data-k="${k}" tabindex="0" role="button"${s.img?` style="background-image:linear-gradient(rgba(27,43,72,.55),rgba(27,43,72,.92)),url('${encodeURI(thumbOf(s,s.img)).replace(/'/g,"%27")}');background-size:cover;background-position:center"`:""}><div class="ic">${s.ic}</div><h3>${s.n}</h3><p>${s.d}</p>${s.href?`<a class="cta" href="${s.href}">${s.cta||"Learn more"} ›</a>`:`<span class="more">Learn more →</span>`}</div>`;
 const sv=document.getElementById("svc"),wy=document.getElementById("why");
 if(sv)sv.innerHTML=SERVICES.map((s,i)=>card(s,"s"+i)).join("");
@@ -32,8 +43,8 @@ if(f){const box=document.getElementById("checks"),pre=new URLSearchParams(locati
  f.onsubmit=e=>{e.preventDefault();const v=Object.fromEntries(new FormData(f)),sel=[...box.querySelectorAll(":checked")].map(c=>c.value);
   if(!sel.length)return formErr(f,"Please tick at least one service above, then press send again.");
   const msg=`New booking\nName: ${v.name}\nEmail: ${v.email}\nPhone: ${v.phone}\nServices: ${sel.join(", ")}\nDetails: ${v.note||"-"}`;
-  sendWA(msg);
-  document.getElementById("mailAlt").href=`mailto:${CONFIG.email}?subject=Booking&body=${encodeURIComponent(msg)}`;
+  sendWA(msg,"booking");
+  document.getElementById("mailAlt").href=`mailto:${mailTo("booking")}?subject=Booking&body=${encodeURIComponent(msg)}`;
   document.getElementById("done").hidden=false}}
 
 // info modal for service and reason cards
@@ -54,7 +65,7 @@ const ld=o=>{const s=document.createElement("script");s.type="application/ld+jso
 const fq=document.getElementById("faq");
 if(fq&&CONTENT.faq){fq.innerHTML=CONTENT.faq.map(q=>`<details class="faq"><summary>${q.n}</summary><p>${q.a}</p></details>`).join("");
  ld({"@context":"https://schema.org","@type":"FAQPage",mainEntity:CONTENT.faq.map(q=>({"@type":"Question",name:q.n,acceptedAnswer:{"@type":"Answer",text:q.a}}))})}
-if(page=="index.html"||page=="")ld({"@context":"https://schema.org","@type":"LocalBusiness",name:SITE.name,telephone:CONFIG.turkey,email:CONFIG.email,areaServed:["Turkey","Ghana"]});
+if(page=="index.html"||page=="")ld({"@context":"https://schema.org","@type":"LocalBusiness",name:SITE.name,telephone:(CONTACTS[0]&&CONTACTS[0].phone)||CONFIG.turkey,email:(CONTACTS[0]&&CONTACTS[0].email)||CONFIG.email,areaServed:["Turkey","Ghana"]});
 
 const tv=document.getElementById("travel");
 if(tv)tv.innerHTML=(CONTENT.travel||[]).map(s=>`<a class="house" href="${s.link||"#"}"><div class="pic" style="background:${s.c}">${s.img?`<img src="${encodeURI(thumbOf(s,s.img))}" alt="" loading="lazy" decoding="async">`:s.e}</div><div class="in"><h3 style="text-align:left;margin:0">${s.n}</h3><p style="margin-top:6px">${s.d||""}</p><p style="color:var(--blue);margin-top:6px">Open →</p></div></a>`).join("");
@@ -71,11 +82,11 @@ if(tv)tv.innerHTML=(CONTENT.travel||[]).map(s=>`<a class="house" href="${s.link|
 
 
 // ===== lead capture, analytics, currency, language, trust, testimonials, accessibility =====
-function sendWA(msg){const url=`https://wa.me/${CONFIG.whatsapp}?text=${encodeURIComponent(msg)}`;window.open(url,"_blank");
+function sendWA(msg,topic){const url=`https://wa.me/${waNum(topic)}?text=${encodeURIComponent(msg)}`;window.open(url,"_blank");
  const ev=window.event;let b=ev&&(ev.submitter||(ev.target&&ev.target.closest&&ev.target.closest("button")));if(!b||b.tagName!="BUTTON")b=null;let note=null;
  if(b){const f=b.closest("form")||b.parentElement;f.querySelectorAll(".fok,.ferr").forEach(x=>x.remove());const t=b.textContent;b.disabled=true;b.textContent="Opening WhatsApp...";setTimeout(()=>{b.disabled=false;b.textContent=t},3500);
   b.insertAdjacentHTML("afterend",`<p class="fok" role="status">Your request is ready in WhatsApp. Just press Send there. If nothing opened, <a href="${url}" target="_blank" rel="noopener">tap here</a>.<span class="em"></span></p>`);note=b.parentElement.querySelector(".fok .em")}
- if(CONFIG.formKey){try{fetch("https://api.web3forms.com/submit",{method:"POST",keepalive:true,headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({access_key:CONFIG.formKey,subject:"OLF website: "+String(msg).split("\n")[0],from_name:"OLF website",message:msg,botcheck:""})}).then(r=>{if(r.ok&&note)note.textContent=" A copy was also emailed to our team."}).catch(()=>{})}catch(e){}}}
+ const fk=mailKey(topic);if(fk){try{fetch("https://api.web3forms.com/submit",{method:"POST",keepalive:true,headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify({access_key:fk,subject:"OLF website: "+String(msg).split("\n")[0],from_name:"OLF website",message:msg,botcheck:""})}).then(r=>{if(r.ok&&note)note.textContent=" A copy was also emailed to our team."}).catch(()=>{})}catch(e){}}}
 function formErr(el,msg){const f=(el&&el.closest&&el.closest("form"))||el;f.querySelectorAll(".ferr,.fok").forEach(x=>x.remove());f.insertAdjacentHTML("afterbegin",`<p class="ferr" role="alert" tabindex="-1">&#9888; ${esc2(msg)}</p>`);const p=f.querySelector(".ferr");p.scrollIntoView({block:"center",behavior:"smooth"});try{p.focus({preventScroll:true})}catch(e){}f.addEventListener("input",()=>p.remove(),{once:true})}
 // every field gets a visible label above it (taken from its placeholder text)
 (function(){const skip=el=>el.closest(".chips,#hf,#tf")||["hidden","checkbox","radio","submit","button","search"].includes(el.type)||el.id=="s"||el.id=="hs";

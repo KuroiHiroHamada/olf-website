@@ -42,5 +42,5 @@ function openCart(){$("cart").classList.add("open")}function closeCart(){$("cart
 $("co").onsubmit=e=>{e.preventDefault();cart=cart.filter(c=>find(c.id));if(!cart.length)return formErr(e.target,"Your cart is empty. Add an item from the shop first, then send your order.");const v=Object.fromEntries(new FormData(e.target));
  const lines=cart.map(c=>{const p=find(c.id);return `${c.q} x ${p.n}${c.sz?" ("+c.sz+")":""} - ${priced(p)?money(p.price*c.q):"price on request"}\n   View item: ${itemUrl(p)}`}).join("\n");
  const msg=`New order / quote request\n${lines}\nTotal (priced items): ${$("tot").textContent}\nName: ${v.name}\nPhone: ${v.phone}\nAddress: ${v.addr}`;
- sendWA(msg)};
+ sendWA(msg,"shop")};
 route();drawCart();
