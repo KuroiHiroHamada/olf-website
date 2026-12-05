@@ -3,28 +3,14 @@ Object.assign(CONTENT, {
   {
    "route": "Istanbul to Accra",
    "mode": "air",
-   "rate": 6.5,
+   "rate": 15,
    "min": 60,
    "days": "5 to 8 days"
   },
   {
    "route": "Istanbul to Accra",
    "mode": "sea",
-   "rate": 280,
-   "min": 120,
-   "days": "30 to 45 days"
-  },
-  {
-   "route": "Accra to Istanbul",
-   "mode": "air",
-   "rate": 7,
-   "min": 60,
-   "days": "5 to 8 days"
-  },
-  {
-   "route": "Accra to Istanbul",
-   "mode": "sea",
-   "rate": 300,
+   "rate": 350,
    "min": 120,
    "days": "30 to 45 days"
   }
@@ -33,7 +19,7 @@ Object.assign(CONTENT, {
   "title": "Freight cost estimator",
   "intro": "Get an instant estimate for sending goods by air, sea or road. Enter your cargo details, then send the request to us on WhatsApp for a confirmed quote.",
   "sym": "$",
-  "fuel": 10,
+  "fuel": 0,
   "fragile": 15,
   "pickup": 25,
   "delivery": 25,
