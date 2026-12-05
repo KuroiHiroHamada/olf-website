@@ -18,7 +18,7 @@ const CONTENT = {
  },
  "config": {
   "whatsapp": "905312784676",
-  "email": "kuriosqwequjogam@gmail.com",
+  "email": "vic.amedoesenior62@gmail.com",
   "ghana": "+233 24 481 3141",
   "turkey": "+90 531 278 46 76",
   "formKey": "ce3c6b21-d11a-4cc7-9290-c245b1acfbb1",
@@ -276,7 +276,7 @@ const CONTENT = {
   }
  ],
  "meta": {
-  "at": "2026-12-03T22:07:05.971Z",
+  "at": "2026-12-05T19:34:33.960Z",
   "by": "a computer"
  }
 };
