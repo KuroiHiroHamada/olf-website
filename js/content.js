@@ -273,10 +273,26 @@ const CONTENT = {
     "img/1796158801251.jpg": "img/1796158801251-t.jpg"
    },
    "off": true
+  },
+  {
+   "n": "Aksaray ",
+   "e": "📍",
+   "c": "#d6e4f7",
+   "img": "",
+   "d": "",
+   "id": "xmxauxvbq"
+  },
+  {
+   "n": "Fatrhmah",
+   "e": "📍",
+   "c": "#d6e4f7",
+   "img": "",
+   "d": "",
+   "id": "xmxauyvh9"
   }
  ],
  "meta": {
-  "at": "2026-12-05T20:20:51.129Z",
+  "at": "2026-12-05T20:22:24.621Z",
   "by": "a phone"
  }
 };
