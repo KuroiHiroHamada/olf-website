@@ -106,7 +106,8 @@ Object.assign(CONTENT, {
    "specs": ["Style: Casual sneaker", "Closure: Laces"],
    "more": "Everyday casual sneakers. Choose your size where shown, add it to the cart and send your order on WhatsApp.",
    "imgs": [],
-   "videos": []
+   "videos": [],
+   "off": true
   },
   {
    "id": "p1",
@@ -231,14 +232,18 @@ Object.assign(CONTENT, {
    "cat": "hotel-locks",
    "e": "🔐",
    "c": "#d6e4f7",
-   "img": "",
+   "img": "img/1796563374019-0.jpg",
    "price": 0,
    "sizes": [],
    "d": "Key card lock for hotel guest rooms.",
    "specs": ["Opens with: RFID key card", "Use: Hotel guest rooms", "Power: Batteries", "Supplied with: Lock body and handle (confirm in quote)"],
    "more": "Key card lock for hotel guest rooms. Send us your quantity and delivery location and we will quote you.",
-   "imgs": [],
-   "videos": []
+   "imgs": ["img/1796563374019-0.jpg", "img/1796563378559-1.jpg"],
+   "videos": [],
+   "thumbs": {
+    "img/1796563374019-0.jpg": "img/1796563374019-0-t.jpg",
+    "img/1796563378559-1.jpg": "img/1796563378559-1-t.jpg"
+   }
   },
   {
    "id": "b2",
@@ -246,14 +251,17 @@ Object.assign(CONTENT, {
    "cat": "hotel-locks",
    "e": "💳",
    "c": "#d6e4f7",
-   "img": "",
+   "img": "img/1796563932023-0.jpg",
    "price": 0,
    "sizes": [],
    "d": "Programs key cards and manages room access.",
    "specs": ["Function: Issues and cancels guest key cards", "Works with: Hotel card lock systems", "Supplied as: Encoder and software"],
    "more": "Programs key cards and manages room access. Send us your quantity and delivery location and we will quote you.",
-   "imgs": [],
-   "videos": []
+   "imgs": ["img/1796563932023-0.jpg"],
+   "videos": [],
+   "thumbs": {
+    "img/1796563932023-0.jpg": "img/1796563932023-0-t.jpg"
+   }
   },
   {
    "id": "b5",
@@ -261,14 +269,18 @@ Object.assign(CONTENT, {
    "cat": "home-appliances",
    "e": "🧊",
    "c": "#e3d9f7",
-   "img": "",
+   "img": "img/1796564081342-0.jpg",
    "price": 0,
    "sizes": [],
    "d": "Kitchen and household appliances, supplied as a package.",
    "specs": ["Includes: Kitchen and household appliances (list agreed with you)", "Use: Homes and hotels", "Price: Depends on the selection"],
    "more": "Kitchen and household appliances, supplied as a package. Send us your quantity and delivery location and we will quote you.",
-   "imgs": [],
-   "videos": []
+   "imgs": ["img/1796564081342-0.jpg", "img/1796564085620-1.jpg"],
+   "videos": [],
+   "thumbs": {
+    "img/1796564081342-0.jpg": "img/1796564081342-0-t.jpg",
+    "img/1796564085620-1.jpg": "img/1796564085620-1-t.jpg"
+   }
   },
   {
    "id": "b7",
@@ -276,14 +288,18 @@ Object.assign(CONTENT, {
    "cat": "sanitaryware",
    "e": "🗄️",
    "c": "#cfe0e6",
-   "img": "",
+   "img": "img/1796563499183-0.jpg",
    "price": 0,
    "sizes": [],
    "d": "Made-to-measure cabinetry and casework.",
    "specs": ["Type: Made to measure", "Use: Homes and projects", "Options: Finish and layout"],
    "more": "Made-to-measure cabinetry and casework. Send us your quantity and delivery location and we will quote you.",
-   "imgs": [],
-   "videos": []
+   "imgs": ["img/1796563499183-0.jpg", "img/1796563504254-1.jpg"],
+   "videos": [],
+   "thumbs": {
+    "img/1796563499183-0.jpg": "img/1796563499183-0-t.jpg",
+    "img/1796563504254-1.jpg": "img/1796563504254-1-t.jpg"
+   }
   }
  ],
  "categories": [
