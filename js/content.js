@@ -9,7 +9,7 @@ const CONTENT = {
   "navy": "#1b2b48",
   "cream": "#fff3e0",
   "tagline": "Cargo, logistics, housing, travel and more, from Istanbul and across Europe.",
-  "trust": ["Offices in Istanbul and Accra", "Door-to-door cargo", "Housing, travel and shopping in one place"],
+  "trust": ["Offices in Istanbul, UK and Accra", "Door-to-door cargo", "Housing, travel and shopping in one place"],
   "heroImg": "",
   "ctaTitle": "Ready to get started?",
   "ctaText": "Tell us what you need and we will reply on WhatsApp.",
@@ -340,7 +340,7 @@ const CONTENT = {
   }
  ],
  "meta": {
-  "at": "2026-12-06T15:07:59.895Z",
+  "at": "2026-12-06T15:41:36.579Z",
   "by": "a computer"
  }
 };
