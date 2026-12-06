@@ -8,7 +8,7 @@ function drawRows(){$("rows").innerHTML=rows.map((r,i)=>`<div class="prow">${["q
 function quote(lane,o){const act=o.rows.reduce((a,r)=>a+r.q*r.w,0),cbm=o.rows.reduce((a,r)=>a+r.q*r.l*r.wd*r.h/1e6,0);let units,label;
  if(lane.mode=="sea"){units=Math.max(cbm,act/1000);label=units.toFixed(2)+" m³"}
  else{const div=lane.mode=="air"?(+CALC.divAir||6000):(+CALC.divRoad||3000),vol=o.rows.reduce((a,r)=>a+r.q*r.l*r.wd*r.h/div,0);units=Math.max(act,vol);label=units.toFixed(1)+" kg"}
- const raw=units*(+lane.rate||0),min=+lane.min||0,base=Math.max(min,raw),lines=[[raw<min?`Minimum charge`:`Freight: ${label} x ${money(lane.rate)}`,base]];
+ const raw=units*(+lane.rate||0),min=(+lane.minU>0)?(+lane.minU)*(+lane.rate||0):(+lane.min||0),base=Math.max(min,raw),lines=[[raw<min?`Minimum charge`:`Freight: ${label} x ${money(lane.rate)}`,base]];
  const fuel=base*(+CALC.fuel||0)/100;if(fuel)lines.push([`Fuel and handling (${CALC.fuel}%)`,fuel]);
  const fr=o.fragile&&+CALC.fragile?base*CALC.fragile/100:0;if(fr)lines.push([`Special handling (${CALC.fragile}%)`,fr]);
  let dd=0;if(o.door){if(+CALC.pickup){lines.push(["Door pickup",+CALC.pickup]);dd+=+CALC.pickup}if(+CALC.delivery){lines.push(["Door delivery",+CALC.delivery]);dd+=+CALC.delivery}}
