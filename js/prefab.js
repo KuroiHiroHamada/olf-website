@@ -128,3 +128,20 @@ function showPlan(i){const h=HOUSES[i],ph=(h.plans||[]).filter(Boolean),im=docum
  c.innerHTML=b;im.querySelector(".imb").classList.add("big");im.classList.add("open")}
 
 ;(function(){const m=location.hash.match(/^#h\/(\d+)/);if(m&&HOUSES[+m[1]])setTimeout(()=>openHouse(+m[1]),300)})();
+
+// ----- a customer wants a house that is not in the catalogue -----
+(function(){const I=CONTENT.prefabInfo||{},RT=I.reqTitle||"Don't see the house you want?",RX=I.reqText||"Tell us the size, rooms and budget you have in mind. We can adapt one of these designs or arrange a custom prefab house, and come back to you with options and a price.",BT=I.reqBtn||"Request a custom house";
+ const sec=document.createElement("section");sec.className="sec";sec.style.paddingTop="0";sec.innerHTML=`<div class="reqbar"><div><h3 style="margin:0">${esc2(RT)}</h3><p style="margin-top:4px;color:var(--muted)">${esc2(RX)}</p></div><button class="btn btn-accent" type="button" id="reqh">${esc2(BT)}</button></div>`;
+ const m=document.querySelector("main")||document.querySelector(".sec");(m&&m.parentNode?m.parentNode:document.body).insertBefore(sec,document.getElementById("modal")||null);
+ document.getElementById("reqh").onclick=()=>{const b=im.querySelector(".imb");b.classList.remove("big");
+  document.getElementById("imc").innerHTML=`<h2>${esc2(RT)}</h2><p>${esc2(RX)}</p>
+  <form class="hform" id="rqf"><select name="base" aria-label="Closest design"><option value="">Closest design (optional)</option>${HOUSES.map(h=>`<option>${esc2(h.n)}</option>`).join("")}</select>
+  <label>Bedrooms<input name="beds" type="number" min="1" value="3"></label><label>Floors<input name="floors" type="number" min="1" max="4" value="1"></label>
+  <input name="size" placeholder="Approximate size in m2 (optional)"><input name="budget" placeholder="Budget, for example 40000 USD (optional)">
+  <input name="where" placeholder="Where will it be built? City and country" required>
+  <select name="plot" aria-label="Land"><option>I already have the land</option><option>I do not have land yet</option></select>
+  <input name="name" placeholder="Your name" required><input name="phone" placeholder="Phone / WhatsApp" required>
+  <textarea name="note" rows="2" placeholder="Anything else, such as style, materials or a photo link?"></textarea><button class="btn" style="width:100%">Send request on WhatsApp</button></form>`;
+  document.getElementById("rqf").onsubmit=e=>{e.preventDefault();const v=Object.fromEntries(new FormData(e.target));
+   sendWA(`Custom prefab house request\nClosest design: ${v.base||"none"}\nBedrooms: ${v.beds}, floors: ${v.floors}\nSize: ${v.size||"-"} m2\nBudget: ${v.budget||"-"}\nBuild location: ${v.where}\nLand: ${v.plot}\nName: ${v.name}\nPhone: ${v.phone}\nNotes: ${v.note||"-"}`,"houses")};
+  im.classList.add("open")}})();
