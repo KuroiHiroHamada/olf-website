@@ -24,6 +24,54 @@ const CONTENT = {
   "formKey": "ce3c6b21-d11a-4cc7-9290-c245b1acfbb1",
   "analytics": "92f2d0a8e76f4543ab3ce342faf7682b"
  },
+ "contacts": [
+  {
+   "n": "Istanbul office",
+   "phone": "+90 531 278 46 76",
+   "wa": "905312784676",
+   "email": "vic.amedoesenior62@gmail.com",
+   "formKey": "",
+   "showPhone": true,
+   "showWa": false,
+   "showEmail": true,
+   "handles": ["general"]
+  },
+  {
+   "n": "Accra office",
+   "phone": "+233 24 481 3141",
+   "wa": "",
+   "email": "",
+   "formKey": "",
+   "showPhone": true,
+   "showWa": false,
+   "showEmail": false,
+   "handles": []
+  },
+  {
+   "n": "Istanbul Office ",
+   "phone": "90 555 070 4410",
+   "wa": "+90 555 070 4410",
+   "email": "",
+   "formKey": "",
+   "showPhone": true,
+   "showWa": false,
+   "showEmail": false,
+   "handles": [],
+   "id": "xmxbv13f8"
+  },
+  {
+   "n": "UK Office",
+   "phone": "44 7828 327864",
+   "wa": "+44 7828 327864",
+   "email": "",
+   "formKey": "",
+   "showPhone": true,
+   "showWa": false,
+   "showEmail": false,
+   "handles": [],
+   "id": "xmxbv6zts"
+  }
+ ],
  "services": [
   {
    "id": "prefab",
@@ -292,7 +340,7 @@ const CONTENT = {
   }
  ],
  "meta": {
-  "at": "2026-12-05T21:19:57.253Z",
-  "by": "a computer"
+  "at": "2026-12-06T13:17:27.254Z",
+  "by": "a phone"
  }
 };
