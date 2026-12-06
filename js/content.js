@@ -48,8 +48,8 @@ const CONTENT = {
    "handles": []
   },
   {
-   "n": "Istanbul Office ",
-   "phone": "90 555 070 4410",
+   "n": "Istanbul office ",
+   "phone": "+90 555 070 4410",
    "wa": "+90 555 070 4410",
    "email": "",
    "formKey": "",
@@ -61,7 +61,7 @@ const CONTENT = {
   },
   {
    "n": "UK Office",
-   "phone": "44 7828 327864",
+   "phone": "+44 7828 327864",
    "wa": "+44 7828 327864",
    "email": "",
    "formKey": "",
@@ -340,7 +340,7 @@ const CONTENT = {
   }
  ],
  "meta": {
-  "at": "2026-12-06T13:35:38.030Z",
-  "by": "a phone"
+  "at": "2026-12-06T15:07:59.895Z",
+  "by": "a computer"
  }
 };
