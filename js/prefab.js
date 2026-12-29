@@ -2,7 +2,7 @@ const HOUSES=CONTENT.houses,FH=2.8,WH=2.7,T=.12,$=i=>document.getElementById(i);
 const DEF=[[["l",0,0,5,4],["h",5,0,1.5,7.5],["k",6.5,0,3,3.5],["t",6.5,3.5,3,1.5],["b",0,4,5,3.5],["b",6.5,5,3,2.5]]];
 const pl=h=>h.plan&&h.plan.length?h.plan:DEF;
 const NAMES={l:"Living room",k:"Kitchen",b:"Bedroom",t:"Bathroom",h:"Hall",s:"Stairs",o:"Terrace",n:"Balcony"};
-$("houses").innerHTML=HOUSES.map((h,i)=>`<div class="house" onclick="openHouse(${i})"><div class="pic" style="background:${h.c}">${h.img?`<img src="${h.img}" alt="">`:h.e}</div><div class="in"><h3 style="text-align:left;margin:0">${h.n}</h3><span class="tag">${h.size||""}</span>${h.type?`<span class="tag">${h.type}</span>`:""}<span class="tag">${pl(h).length} floor${pl(h).length>1?"s":""}</span><p style="margin-top:8px">${h.price||""}</p><p style="color:var(--blue);margin-top:6px">Click to explore in 3D →</p><button class="btn pbtn" onclick="event.stopPropagation();showPlan(${i})">📐 Floor plan</button></div></div>`).join("");
+$("houses").innerHTML=HOUSES.map((h,i)=>`<div class="house" onclick="openHouse(${i})"><div class="pic" style="background:${h.c}">${h.img?`<img src="${h.img}" alt="">`:h.e}</div><div class="in"><h3 style="text-align:left;margin:0">${h.n}</h3><span class="tag">${h.size||""}</span>${h.type?`<span class="tag">${h.type}</span>`:""}<span class="tag">${pl(h).length} floor${pl(h).length>1?"s":""}</span><p style="margin-top:8px">${h.price||""}</p><p style="color:var(--blue);margin-top:6px">Click to explore in 3D →</p><button class="btn pbtn" onclick="event.stopPropagation();showPlan(${i})">📐 Floor plan</button><label class="cmpl" onclick="event.stopPropagation()"><input type="checkbox" aria-label="Compare ${h.n}" onchange="pickCmp(${i},this)"> Compare</label></div></div>`).join("");
 let R,S,C,G,HL,DL,M=null,Q={},COL=[],ST=[],H0,ctr={x:0,z:0},topH=3,mode="out",fl=0,cur=0,P={x:0,z:0},py=0,cy=0,ry=0,rx=0,az=.7,oe=.3,dist=16,fov=75,drag=0,mv={f:0,s:0,t:0};
 const TRIM="#f6f6f2",GY=-.35;
 const inr=(r,x,z)=>x>r[1]&&x<r[1]+r[3]&&z>r[2]&&z<r[2]+r[4],isO=r=>r[0]=="o"||r[0]=="n",cond=(rs,x,z)=>rs.some(r=>!isO(r)&&inr(r,x,z));
@@ -345,3 +345,29 @@ addEventListener("hashchange",hashHouse);hashHouse();
   document.getElementById("rqf").onsubmit=e=>{e.preventDefault();const v=Object.fromEntries(new FormData(e.target));
    sendWA(`Custom prefab house request\nClosest design: ${v.base||"none"}\nBedrooms: ${v.beds}, floors: ${v.floors}\nSize: ${v.size||"-"} m2\nBudget: ${v.budget||"-"}\nBuild location: ${v.where}\nLand: ${v.plot}\nName: ${v.name}\nPhone: ${v.phone}\nNotes: ${v.note||"-"}`,"houses")};
   im.classList.add("open")}})();
+
+// ===== filter the houses by bedrooms, size and floors, and compare up to 3 side by side =====
+const hBed=h=>+(String(h.type||"").match(/\d+/)||[0])[0],hM2=h=>parseFloat(String(h.size||"").replace(",","."))||0;
+const FIL=[{k:"b",t:"Bedrooms",o:[...new Set(HOUSES.map(hBed))].filter(Boolean).sort((a,b)=>a-b).map(n=>[String(n),h=>hBed(h)==n])},
+ {k:"m",t:"Size",o:[["Up to 80 m²",0,80],["81 to 100 m²",80,100],["101 to 130 m²",100,130],["Over 130 m²",130,1e9]].map(([l,a,b])=>[l,h=>hM2(h)>a&&hM2(h)<=b]).filter(o=>HOUSES.some(o[1]))},
+ {k:"f",t:"Floors",o:[...new Set(HOUSES.map(h=>pl(h).length))].sort().map(n=>[String(n),h=>pl(h).length==n])}].filter(g=>g.o.length>1);
+const FS={},CMP=[],CMAX=3,cards=[...$("houses").children];
+$("hfil").innerHTML=FIL.map((g,gi)=>`<div class="hfr" role="group" aria-label="${g.t}"><b>${g.t}</b><div class="chips">${["Any",...g.o.map(o=>o[0])].map((l,j)=>`<button type="button" data-g="${gi}" data-j="${j-1}" onclick="setFil(${gi},${j-1})">${l}</button>`).join("")}</div></div>`).join("")+`<p class="fnote" id="hcount" role="status"></p>`;
+$("houses").insertAdjacentHTML("beforeend",'<div class="empty" id="hnone" hidden><p><b>No houses match all of these.</b></p><p>Try a different size or number of bedrooms, or ask us for a custom design.</p><button class="btn" type="button" onclick="clearFil()">Show all houses</button></div>');
+document.body.insertAdjacentHTML("beforeend",'<div id="cbar" hidden role="region" aria-label="Compare houses"><span id="cbt" role="status"></span><button class="btn btn-accent" id="cgo" type="button" onclick="showCmp()">Compare</button><button class="cclr" type="button" onclick="clearCmp()">Clear</button></div>');
+function setFil(g,j){FS[g]=j;drawFil()}
+function clearFil(){FIL.forEach((g,i)=>FS[i]=-1);drawFil()}
+function drawFil(){let n=0;const on=FIL.some((g,i)=>(FS[i]??-1)>=0);HOUSES.forEach((h,i)=>{const ok=FIL.every((g,gi)=>{const j=FS[gi]??-1;return j<0||g.o[j][1](h)});cards[i].style.display=ok?"":"none";n+=ok});
+ document.querySelectorAll("#hfil button[data-g]").forEach(b=>{const s=(FS[b.dataset.g]??-1)==b.dataset.j;b.classList.toggle("on",s);b.setAttribute("aria-pressed",s)});
+ $("hnone").hidden=n>0;$("hcount").innerHTML=(on?`${n} of ${HOUSES.length} houses match`:`${n} houses`)+". Tick Compare on 2 or 3 houses to see them side by side."+(on?' <button type="button" class="cclr" onclick="clearFil()">Clear filters</button>':"")}
+function drawCmp(){const full=CMP.length>=CMAX;cards.forEach((c,i)=>{const x=c.querySelector(".cmpl input"),s=CMP.includes(i);x.checked=s;x.disabled=full&&!s;x.parentElement.classList.toggle("dis",x.disabled);c.classList.toggle("sel",s)});
+ $("cbar").hidden=!CMP.length;document.body.classList.toggle("hascmp",!!CMP.length);$("cbt").textContent=CMP.map(i=>HOUSES[i].n).join(", ")+(CMP.length==1?". Pick one more":"");$("cgo").disabled=CMP.length<2}
+function pickCmp(i,el){const k=CMP.indexOf(i);if(k>=0)CMP.splice(k,1);else if(CMP.length<CMAX)CMP.push(i);drawCmp()}
+function clearCmp(){CMP.length=0;drawCmp()}
+function dropCmp(i){pickCmp(i);CMP.length>1?showCmp():closeInfo()}
+function showCmp(){if(CMP.length<2)return;const H=CMP.map(i=>HOUSES[i]),n=H.length,rs=h=>pl(h).flat().filter(r=>r[5]!="+"),cnt=(h,t)=>rs(h).filter(r=>r[0]==t).length;
+ const out=h=>cnt(h,"o")?cnt(h,"n")?"Terrace and balcony":"Terrace":cnt(h,"n")?"Balcony":"None";
+ const rows=[["Size",h=>h.size||"-"],["Bedrooms",h=>hBed(h)||"-"],["Layout",h=>h.type||"-"],["Floors",h=>pl(h).length],["Bathrooms",h=>cnt(h,"t")||"-"],["Outdoor space",out],["Price",h=>h.price||"Request a quote"]];
+ $("imc").innerHTML=`<h2>Compare houses</h2><table class="cmpt"><thead><tr>${H.map((h,k)=>`<th scope="col">${h.img?`<img src="${h.img}" alt="">`:""}<span>${h.n}</span><button type="button" class="cclr" aria-label="Remove ${h.n}" onclick="dropCmp(${CMP[k]})">Remove</button></th>`).join("")}</tr></thead><tbody>${rows.map(([t,f])=>{const v=H.map(f),d=new Set(v.map(String)).size>1;return `<tr class="cl"><th colspan="${n}" scope="rowgroup">${t}</th></tr><tr class="${d?"df":""}">${v.map(x=>`<td>${x}</td>`).join("")}</tr>`}).join("")}<tr class="ca">${CMP.map(i=>`<td><button class="btn" type="button" onclick="closeInfo();openHouse(${i})">View in 3D</button><button class="cclr" type="button" onclick="showPlan(${i})">Floor plan</button></td>`).join("")}</tr></tbody></table><p class="fnote">Differences are in bold. Bathrooms and outdoor space are counted from our 3D plans, so please confirm them with us when you ask for a quote.</p><a class="btn btn-accent" style="margin-top:12px" href="book.html?s=prefab&note=${encodeURIComponent("I am comparing these houses: "+H.map(h=>h.n+(h.size?" ("+h.size+")":"")).join(", "))}">Ask about these houses</a>`;
+ const b=im.querySelector(".imb");b.classList.add("big");b.scrollTop=0;im.classList.add("open");const x=b.querySelector(".x");if(x)x.focus({preventScroll:true})}
+drawFil();drawCmp();
