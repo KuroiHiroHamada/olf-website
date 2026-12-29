@@ -72,6 +72,19 @@ const CONTENT = {
    "id": "xmxbv6zts"
   }
  ],
+ "askInfo": {
+  "show": true,
+  "title": "Questions? Ask us anything.",
+  "text": "Not sure where to start, or can't find what you need? Send us your question and we will reply on WhatsApp.",
+  "btn": "Ask a question"
+ },
+ "credit": {
+  "show": true,
+  "text": "Website by",
+  "name": "HKH",
+  "logo": "img/hkh-logo.png",
+  "url": "https://kuroihirohamada.github.io/"
+ },
  "services": [
   {
    "id": "prefab",
@@ -340,7 +353,7 @@ const CONTENT = {
   }
  ],
  "meta": {
-  "at": "2026-12-06T15:41:36.579Z",
+  "at": "2026-12-29T15:46:41.970Z",
   "by": "a computer"
  }
 };
