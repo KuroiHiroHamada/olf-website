@@ -303,7 +303,7 @@ function init(){const el=$("view");const CM=THREE.ColorManagement;if(CM){if("leg
 function openHouse(i){if(typeof THREE=="undefined"){$("modal").classList.add("open");$("rn").textContent="Loading the 3D viewer...";const s=document.createElement("script");s.src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js";s.onload=()=>openHouse(i);s.onerror=()=>{$("rn").textContent="The 3D viewer could not load. Please check your internet connection and try again."};document.head.appendChild(s);return}
  $("modal").classList.add("open");if(!R)init();cur=i;H0=HOUSES[i];build(H0);fl=0;py=cy=0;az=.7;oe=.24;
  $("rn").textContent=`${H0.n}${H0.size?" · "+H0.size:""}${H0.type?" · "+H0.type:""}`;
- $("info").textContent=H0.price||"";$("book").href="book.html?s=prefab&note="+encodeURIComponent(`Interested in ${H0.n}${H0.size?" ("+H0.size+")":""}`);
+ $("shr").innerHTML=shareBtn("house-"+hSlug(H0.n),"Prefab house "+H0.n,"prefab.html#h/"+hSlug(H0.n));$("info").textContent=H0.price||"";$("book").href="book.html?s=prefab&note="+encodeURIComponent(`Interested in ${H0.n}${H0.size?" ("+H0.size+")":""}`);
  $("modal").classList.add("open");setMode("out")}
 function closeM(){$("modal").classList.remove("open");mv.f=mv.s=mv.t=0}
 
@@ -324,7 +324,10 @@ function showPlan(i){const h=HOUSES[i],ph=(h.plans||[]).filter(Boolean),im=docum
  b+=`<a class="btn" style="margin-top:12px;display:inline-block" href="${waNum("houses")?"https://wa.me/"+waNum("houses")+"?text="+encodeURIComponent("Hello, I would like the floor plan and a quote for "+h.n):"book.html"}">Ask about this house</a>`;
  c.innerHTML=b;im.querySelector(".imb").classList.add("big");im.classList.add("open")}
 
-;(function(){const m=location.hash.match(/^#h\/(\d+)/);if(m&&HOUSES[+m[1]])setTimeout(()=>openHouse(+m[1]),300)})();
+// links to one house: #h/rh-210 (older links with a position number, #h/3, still work)
+const hSlug=s=>String(s??"").trim().toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+function hashHouse(){const m=location.hash.match(/^#h\/([a-z0-9-]+)/i);if(!m)return;let i=HOUSES.findIndex(h=>hSlug(h.n)==m[1].toLowerCase());if(i<0&&/^\d+$/.test(m[1])&&HOUSES[+m[1]])i=+m[1];if(i>=0)setTimeout(()=>openHouse(i),300)}
+addEventListener("hashchange",hashHouse);hashHouse();
 
 // ----- a customer wants a house that is not in the catalogue -----
 (function(){const I=CONTENT.prefabInfo||{},RT=I.reqTitle||"Don't see the house you want?",RX=I.reqText||"Tell us the size, rooms and budget you have in mind. We can adapt one of these designs or arrange a custom prefab house, and come back to you with options and a price.",BT=I.reqBtn||"Request a custom house";

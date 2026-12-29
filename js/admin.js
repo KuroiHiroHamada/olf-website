@@ -267,20 +267,19 @@ lock();
 
 ;(()=>{const h=document.querySelector(".ah"),f=()=>document.documentElement.style.setProperty("--ahh",h.offsetHeight+"px");f();addEventListener("resize",f);addEventListener("load",f);if(window.ResizeObserver)new ResizeObserver(f).observe(h)})();
 
-// ===== share pages: one small page per product and house so links show a proper preview =====
-async function shareSync(){if(!ready())return;const base=location.origin+location.pathname.replace(/admin\.html$/,""),X=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c])),safe=s=>String(s).replace(/[^a-z0-9_-]/gi,"_"),abs=u=>!u?"":/^https?:/i.test(u)?u:base+encodeURI(u);
- const it=[];(D.products||[]).filter(p=>!p.off).forEach(p=>it.push({f:"p/"+safe(p.id)+".html",n:p.n,d:p.d||p.more||"",i:(p.imgs&&p.imgs[0])||p.img,to:"shop.html#item/"+encodeURIComponent(p.id)}));
- (D.houses||[]).filter(h=>!h.off).forEach((h,i)=>it.push({f:"p/house-"+(i+1)+".html",n:h.n,d:h.d||h.more||"Pre-fabricated house with a 3D walk-through.",i:(h.imgs&&h.imgs[0])||h.img,to:"prefab.html#h/"+i}));
- if(!it.length){msg("Nothing to share yet");return}
- if(!confirm("Create or refresh "+it.length+" share pages and update the sitemap? This takes about a minute.")){return}
- let done=0,bad=0;const q=it.slice();
- const run=async()=>{while(q.length){const x=q.shift(),u=base+x.f,dd=String(x.d).replace(/\s+/g," ").slice(0,160),im=abs(x.i);
-  const html=`<!doctype html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>${X(x.n)} | OLF</title><meta name="description" content="${X(dd)}"><link rel="canonical" href="${X(u)}"><meta property="og:type" content="website"><meta property="og:title" content="${X(x.n)} | OLF"><meta property="og:description" content="${X(dd)}"><meta property="og:url" content="${X(u)}">${im?`<meta property="og:image" content="${X(im)}">`:""}<meta name="twitter:card" content="${im?"summary_large_image":"summary"}"><meta http-equiv="refresh" content="0;url=../${X(x.to)}"><script>location.replace("../${x.to.replace(/"/g,"")}")</script></head><body><p><a href="../${X(x.to)}">${X(x.n)}</a></p></body></html>`;
-  try{await put(x.f,b64(html),"Share page: "+x.n)}catch(e){bad++}done++;msg("Share pages "+done+"/"+it.length+"...")}};
- await Promise.all([run(),run(),run()]);
- try{const g=await ghGet("sitemap.xml");if(g){let s=g.text.replace(/\n?<!--share-->[\s\S]*?<!--\/share-->/,"");const d=new Date().toISOString().slice(0,10);s=s.replace("</urlset>","<!--share-->\n"+it.map(x=>`<url><loc>${X(base+x.f)}</loc><lastmod>${d}</lastmod></url>`).join("\n")+"\n<!--/share-->\n</urlset>");await put("sitemap.xml",b64(s),"Update sitemap")}}catch(e){bad++}
- D.meta=D.meta||{};D.meta.share=true;save();draw();
- msg(bad?"Share pages done, "+bad+" failed. Try again.":"Share pages ready. Click Publish so order links use them.")}
+// ===== share pages: one small page per house, hotel, tour and shop item (built by js/share.js), saved in a single commit =====
+async function shareSync(){if(!ready())return;const base=location.origin+location.pathname.replace(/admin\.html$/,""),R=`https://api.github.com/repos/${G.o}/${G.r}/git/`;
+ const g=async(p,b,m)=>{const w=await fetch(R+p,{method:m||(b?"POST":"GET"),headers:H(),cache:"no-store",...(b?{body:JSON.stringify(b)}:{})});let j={};try{j=await w.json()}catch(e){}if(!w.ok)throw new Error(j.message||"GitHub refused the upload (error "+w.status+")");return j};
+ try{msg("Preparing share pages...");const keep=SHA,S=await fetchRemote();SHA=keep;const head=(await g("ref/heads/"+G.b+"?_="+Date.now())).object.sha,tree=(await g("commits/"+head)).tree.sha,root=await g("trees/"+tree),pt=root.tree.find(x=>x.path=="p"&&x.type=="tree"),have=new Set(pt?(await g("trees/"+pt.sha)).tree.map(x=>"p/"+x.path):[]);
+  const it=shareItems(S,have);if(!it.length){msg("Nothing to share yet");return}
+  if(!confirm("Create or refresh "+it.length+" share pages for your published houses, hotels, tours and shop items?")){msg("Share pages not changed");return}
+  const files=it.map(x=>["p/"+x.k+".html",sharePage(x,base)]);files.push(["p/list.json",shareList(it)]);
+  const sm=await ghGet("sitemap.xml");if(sm)files.push(["sitemap.xml",shareSitemap(sm.text,it,base,new Date().toISOString().slice(0,10))]);
+  msg("Saving "+it.length+" share pages...");const nt=await g("trees",{base_tree:tree,tree:files.map(([path,content])=>({path,mode:"100644",type:"blob",content}))});
+  if(nt.sha==tree){msg("Share pages are already up to date");return}
+  const c=await g("commits",{message:"Update share pages",tree:nt.sha,parents:[head]});await g("refs/heads/"+G.b,{sha:c.sha,force:false},"PATCH");
+  msg("Share pages updated ✓ Live in about a minute")}
+ catch(e){msg("Share pages failed");alert("Share pages failed: "+explain(e.message))}}
 
 // keep scroll position and open items when the list redraws on the same tab
 (function(){const d0=draw;let lastTab=null;draw=function(){const same=lastTab===tab,y=window.scrollY,open=[...document.querySelectorAll("#ed details")].map(x=>x.open);d0();lastTab=tab;if(same){const ds=[...document.querySelectorAll("#ed details")];if(ds.length==open.length)ds.forEach((x,i)=>{if(open[i])x.open=true});window.scrollTo(0,y)}}})();
