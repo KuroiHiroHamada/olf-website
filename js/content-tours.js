@@ -39,7 +39,7 @@ Object.assign(CONTENT, {
   {
    "id": "t4",
    "n": "Pamukkale Terraces",
-   "region": "aegean",
+   "region": "cultural",
    "e": "♨️",
    "c": "linear-gradient(160deg,#e0f7fa,#80deea)",
    "days": "",
