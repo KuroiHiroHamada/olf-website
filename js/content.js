@@ -332,8 +332,7 @@ const CONTENT = {
    "d": "Ankara, Bursa, Pamukkale, Mardin, Antakya and Trabzon",
    "thumbs": {
     "img/1796158801251.jpg": "img/1796158801251-t.jpg"
-   },
-   "off": true
+   }
   },
   {
    "n": "Aksaray ",
@@ -341,19 +340,23 @@ const CONTENT = {
    "c": "#d6e4f7",
    "img": "",
    "d": "",
-   "id": "xmxauxvbq"
+   "id": "xmxauxvbq",
+   "off": true
   },
   {
-   "n": "Fatrhmah",
-   "e": "📍",
+   "n": "Fatih (Aksaray and Laleli)",
+   "e": "🕌",
    "c": "#d6e4f7",
-   "img": "",
-   "d": "",
-   "id": "xmxauyvh9"
+   "img": "img/1798563532024-8.jpg",
+   "d": "Old Istanbul: mosques, shopping streets and the Grand Bazaar",
+   "id": "xmxauyvh9",
+   "thumbs": {
+    "img/1798563532024-8.jpg": "img/1798563532024-8-t.jpg"
+   }
   }
  ],
  "meta": {
-  "at": "2026-12-29T16:10:31.922Z",
+  "at": "2026-12-29T17:00:40.835Z",
   "by": "a computer"
  }
 };
