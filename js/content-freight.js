@@ -5,14 +5,15 @@ Object.assign(CONTENT, {
    "mode": "air",
    "rate": 15,
    "min": 60,
-   "days": "5 to 8 days"
+   "days": "3 to 4 days"
   },
   {
    "route": "Istanbul to Accra",
    "mode": "sea",
    "rate": 350,
+   "rateTo": 400,
    "min": 120,
-   "days": "30 to 45 days"
+   "days": "30 to 40 days"
   }
  ],
  "calc": {

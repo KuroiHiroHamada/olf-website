@@ -34,7 +34,11 @@ const CONTENT = {
    "showPhone": true,
    "showWa": false,
    "showEmail": true,
-   "handles": ["general"]
+   "handles": ["general"],
+   "addr": "Aksaray Mah. İnkılap Cad. Oto İş Hanı No: 43, İç Kapı No: 1b/08, Fatih",
+   "city": "Istanbul",
+   "country": "Turkey",
+   "po": ""
   },
   {
    "n": "Istanbul office ",
@@ -57,7 +61,11 @@ const CONTENT = {
    "showPhone": true,
    "showWa": false,
    "showEmail": false,
-   "handles": []
+   "handles": [],
+   "addr": "No. 42, Trakoo Street, Nyamekye",
+   "city": "Accra",
+   "country": "Ghana",
+   "po": "P.O. Box TA 375, Taifa, Accra"
   },
   {
    "n": "UK Office",

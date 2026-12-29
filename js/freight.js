@@ -19,13 +19,14 @@ function calc(){const o=opts(),lanes=LANES.filter(l=>l.route==$("route").value),
  if(!lanes.length){$("res").innerHTML="<p>Rates for this route are being set up. Please contact us for a quote.</p>";$("sum").innerHTML="";return}
  if(!(act>0)){$("sum").innerHTML="";$("res").innerHTML='<div class="res"><p>Enter the quantity and weight of your goods to see an estimate.</p></div>';cur=[];return}
  $("sum").innerHTML=`<b>Your cargo</b><span>Weight: ${act.toFixed(1)} kg</span><span>Volume: ${cbm.toFixed(2)} m³</span>`;
- cur=lanes.map(l=>({l,q:quote(l,o)}));
- $("res").innerHTML=cur.map((x,i)=>{const m=MODE[x.l.mode]||["📦",x.l.mode];return `<div class="res"><div class="rh"><span class="ric">${m[0]}</span><div><b>${m[1]}</b><small>${x.l.days?"Transit: "+esc(x.l.days):""}</small></div><div class="rp"><small>estimate</small>${whole(x.q.total)}</div></div>
- <details><summary>See how this is worked out</summary><table class="spec">${x.q.lines.map(l=>`<tr><td>${esc(l[0])}</td><td style="text-align:right">${money(l[1])}</td></tr>`).join("")}<tr><td><b>Estimated total</b></td><td style="text-align:right"><b>${money(x.q.total)}</b></td></tr></table></details>
+ // a lane can have a highest rate ("rateTo") when the price depends on the goods: the estimate is then a range
+ cur=lanes.map(l=>{const q=quote(l,o),h=+l.rateTo>+l.rate?quote({...l,rate:+l.rateTo},o):null;return{l,q,h,est:whole(q.total)+(h&&whole(h.total)!=whole(q.total)?" to "+whole(h.total):"")}});
+ $("res").innerHTML=cur.map((x,i)=>{const m=MODE[x.l.mode]||["📦",x.l.mode];return `<div class="res"><div class="rh"><span class="ric">${m[0]}</span><div><b>${m[1]}</b><small>${x.l.days?"Transit: "+esc(x.l.days):""}</small></div><div class="rp"><small>estimate</small>${x.est}</div></div>
+ <details><summary>See how this is worked out</summary><table class="spec">${x.q.lines.map(l=>`<tr><td>${esc(l[0])}</td><td style="text-align:right">${money(l[1])}</td></tr>`).join("")}<tr><td><b>Estimated total</b></td><td style="text-align:right"><b>${money(x.q.total)}</b></td></tr>${x.h?`<tr><td>At the highest rate (${money(x.l.rateTo)}), depending on the type of goods</td><td style="text-align:right">${money(x.h.total)}</td></tr>`:""}</table></details>
  <button class="btn" type="button" onclick="req(${i})">Request this quote on WhatsApp</button></div>`}).join("")}
 function req(i){const x=cur[i],o=opts(),m=(MODE[x.l.mode]||[,x.l.mode])[1];
  const pk=o.rows.filter(r=>r.q>0).map(r=>`${r.q} x ${r.w} kg (${r.l}x${r.wd}x${r.h} cm)`).join("; ");
- const msg=`Freight quote request\nRoute: ${x.l.route}\nMode: ${m}\nPackages: ${pk}\nTotal weight: ${x.q.act.toFixed(1)} kg, volume: ${x.q.cbm.toFixed(2)} m3\nChargeable: ${x.q.label}\nOptions: ${[o.fragile?"fragile or special handling":"",o.door?"door pickup and delivery":""].filter(Boolean).join(", ")||"none"}\nDeclared value: ${o.value?money(o.value):"not given"}\nEstimate shown: about ${whole(x.q.total)} (estimate only)\nName: ${$("nm").value||"-"}\nPhone: ${$("ph").value||"-"}`;
+ const msg=`Freight quote request\nRoute: ${x.l.route}\nMode: ${m}\nPackages: ${pk}\nTotal weight: ${x.q.act.toFixed(1)} kg, volume: ${x.q.cbm.toFixed(2)} m3\nChargeable: ${x.q.label}\nOptions: ${[o.fragile?"fragile or special handling":"",o.door?"door pickup and delivery":""].filter(Boolean).join(", ")||"none"}\nDeclared value: ${o.value?money(o.value):"not given"}\nEstimate shown: about ${x.est} (estimate only)\nName: ${$("nm").value||"-"}\nPhone: ${$("ph").value||"-"}`;
  sendWA(msg,"freight")}
 $("ft").textContent=CALC.title||"Freight cost estimator";$("fi").textContent=CALC.intro||"";$("note").textContent=CALC.note||"";$("fs").hidden=!CALC.sample;
 $("route").innerHTML=routes.map(r=>`<option>${esc(r)}</option>`).join("");$("route").onchange=calc;
