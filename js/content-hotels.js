@@ -367,13 +367,22 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798514004109-0.jpg",
+   "imgs": ["img/1798514004109-0.jpg", "img/1798514008459-1.jpg", "img/1798514012951-2.jpg", "img/1798514017377-3.jpg", "img/1798514022005-4.jpg", "img/1798514026641-5.jpg", "img/1798514031023-6.jpg"],
    "price": 0,
    "d": "A retro-modern all-suite design hotel located in the bohemian Cihangir neighborhood.",
    "amen": ["Kitchenettes", "Rooftop garden", "Organic breakfast"],
    "rooms": [],
-   "credit": ""
+   "credit": "Wikimedia Commons, Matt @ PEK from Taipei, Taiwan, CC BY-SA 2.0; Esme Vos from San Francisco and Amsterdam, Netherlands, CC BY 2.0",
+   "thumbs": {
+    "img/1798514004109-0.jpg": "img/1798514004109-0-t.jpg",
+    "img/1798514008459-1.jpg": "img/1798514008459-1-t.jpg",
+    "img/1798514012951-2.jpg": "img/1798514012951-2-t.jpg",
+    "img/1798514017377-3.jpg": "img/1798514017377-3-t.jpg",
+    "img/1798514022005-4.jpg": "img/1798514022005-4-t.jpg",
+    "img/1798514026641-5.jpg": "img/1798514026641-5-t.jpg",
+    "img/1798514031023-6.jpg": "img/1798514031023-6-t.jpg"
+   }
   },
   {
    "id": "hotel-amira-istanbul",
@@ -757,13 +766,23 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798514235065-0.jpg",
+   "imgs": ["img/1798514235065-0.jpg", "img/1798514239695-1.jpg", "img/1798514243911-2.jpg", "img/1798514248686-3.jpg", "img/1798514253642-4.jpg", "img/1798514259633-5.jpg", "img/1798514265004-6.jpg", "img/1798514270053-7.jpg"],
    "price": 0,
    "d": "An ultra-luxury all-inclusive resort in Belek offering all-suite accommodation and expansive villas.",
    "amen": ["Montgomerie golf course", "Water park", "Private beach"],
    "rooms": [],
-   "credit": ""
+   "credit": "Wikimedia Commons, edykbo, CC BY 3.0",
+   "thumbs": {
+    "img/1798514235065-0.jpg": "img/1798514235065-0-t.jpg",
+    "img/1798514239695-1.jpg": "img/1798514239695-1-t.jpg",
+    "img/1798514243911-2.jpg": "img/1798514243911-2-t.jpg",
+    "img/1798514248686-3.jpg": "img/1798514248686-3-t.jpg",
+    "img/1798514253642-4.jpg": "img/1798514253642-4-t.jpg",
+    "img/1798514259633-5.jpg": "img/1798514259633-5-t.jpg",
+    "img/1798514265004-6.jpg": "img/1798514265004-6-t.jpg",
+    "img/1798514270053-7.jpg": "img/1798514270053-7-t.jpg"
+   }
   },
   {
    "id": "regnum-carya",
@@ -772,13 +791,21 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798514035093-0.jpg",
+   "imgs": ["img/1798514035093-0.jpg", "img/1798514040906-1.jpg", "img/1798514045936-2.jpg", "img/1798514051709-3.jpg", "img/1798514056634-4.jpg", "img/1798514061930-5.jpg"],
    "price": 0,
    "d": "A premier Belek resort known for world-class golf, villa living, and high-profile concerts.",
    "amen": ["Floodlit golf course", "Wave pool", "Private white-sand beach"],
    "rooms": [],
-   "credit": ""
+   "credit": "Wikimedia Commons, BSRF, CC BY-SA 4.0; Sharon Hahn Darlin, CC BY 2.0",
+   "thumbs": {
+    "img/1798514035093-0.jpg": "img/1798514035093-0-t.jpg",
+    "img/1798514040906-1.jpg": "img/1798514040906-1-t.jpg",
+    "img/1798514045936-2.jpg": "img/1798514045936-2-t.jpg",
+    "img/1798514051709-3.jpg": "img/1798514051709-3-t.jpg",
+    "img/1798514056634-4.jpg": "img/1798514056634-4-t.jpg",
+    "img/1798514061930-5.jpg": "img/1798514061930-5-t.jpg"
+   }
   },
   {
    "id": "cullinan-belek",
@@ -817,13 +844,21 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798514066733-0.jpg",
+   "imgs": ["img/1798514066733-0.jpg", "img/1798514071345-1.jpg", "img/1798514076260-2.jpg", "img/1798514080685-3.jpg", "img/1798514084989-4.jpg", "img/1798514089444-5.jpg"],
    "price": 0,
    "d": "A flagship all-inclusive resort set amid pine and pistachio forests along the Belek shoreline.",
    "amen": ["Private beach", "Land of Legends shuttle", "Anjana Spa"],
    "rooms": [],
-   "credit": ""
+   "credit": "Wikimedia Commons, edykbo, CC BY 3.0; Radu Costel, CC BY-SA 3.0; Soul Flora, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798514066733-0.jpg": "img/1798514066733-0-t.jpg",
+    "img/1798514071345-1.jpg": "img/1798514071345-1-t.jpg",
+    "img/1798514076260-2.jpg": "img/1798514076260-2-t.jpg",
+    "img/1798514080685-3.jpg": "img/1798514080685-3-t.jpg",
+    "img/1798514084989-4.jpg": "img/1798514084989-4-t.jpg",
+    "img/1798514089444-5.jpg": "img/1798514089444-5-t.jpg"
+   }
   },
   {
    "id": "voyage-belek-golf-spa",
@@ -847,13 +882,20 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798514274510-0.jpg",
+   "imgs": ["img/1798514274510-0.jpg", "img/1798514279492-1.jpg", "img/1798514284147-2.jpg", "img/1798514288688-3.jpg", "img/1798514293444-4.jpg"],
    "price": 0,
    "d": "A distinctive architectural resort in Belek offering direct pool access from select lake villas.",
    "amen": ["Nick Faldo golf course", "Crassula Spa", "8 pools"],
    "rooms": [],
-   "credit": ""
+   "credit": "Wikimedia Commons, edykbo, CC BY 3.0",
+   "thumbs": {
+    "img/1798514274510-0.jpg": "img/1798514274510-0-t.jpg",
+    "img/1798514279492-1.jpg": "img/1798514279492-1-t.jpg",
+    "img/1798514284147-2.jpg": "img/1798514284147-2-t.jpg",
+    "img/1798514288688-3.jpg": "img/1798514288688-3-t.jpg",
+    "img/1798514293444-4.jpg": "img/1798514293444-4-t.jpg"
+   }
   },
   {
    "id": "gloria-serenity-resort",
@@ -967,13 +1009,23 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798514094411-0.jpg",
+   "imgs": ["img/1798514094411-0.jpg", "img/1798514098807-1.jpg", "img/1798514104169-2.jpg", "img/1798514109237-3.jpg", "img/1798514114519-4.jpg", "img/1798514119729-5.jpg", "img/1798514125186-6.jpg", "img/1798514129877-7.jpg"],
    "price": 0,
    "d": "An opulent, palace-themed resort in Lara modeled after iconic Istanbul landmarks.",
    "amen": ["Massive lagoon pool", "Private Egyptian-sand beach", "Grand spa"],
    "rooms": [],
-   "credit": ""
+   "credit": "Wikimedia Commons, Валерий Дед, CC BY 3.0; FoxZh, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798514094411-0.jpg": "img/1798514094411-0-t.jpg",
+    "img/1798514098807-1.jpg": "img/1798514098807-1-t.jpg",
+    "img/1798514104169-2.jpg": "img/1798514104169-2-t.jpg",
+    "img/1798514109237-3.jpg": "img/1798514109237-3-t.jpg",
+    "img/1798514114519-4.jpg": "img/1798514114519-4-t.jpg",
+    "img/1798514119729-5.jpg": "img/1798514119729-5-t.jpg",
+    "img/1798514125186-6.jpg": "img/1798514125186-6-t.jpg",
+    "img/1798514129877-7.jpg": "img/1798514129877-7-t.jpg"
+   }
   },
   {
    "id": "lara-barut-collection",
@@ -982,13 +1034,20 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798514134923-0.jpg",
+   "imgs": ["img/1798514134923-0.jpg", "img/1798514140519-1.jpg", "img/1798514144688-2.jpg", "img/1798514148988-3.jpg", "img/1798514153465-4.jpg"],
    "price": 0,
    "d": "A refined, service-focused all-inclusive resort located just minutes from Antalya Airport.",
    "amen": ["Lush gardens", "Extensive à la carte dining", "Private beach"],
    "rooms": [],
-   "credit": ""
+   "credit": "Wikimedia Commons, Anton Nikiforov, CC BY 3.0",
+   "thumbs": {
+    "img/1798514134923-0.jpg": "img/1798514134923-0-t.jpg",
+    "img/1798514140519-1.jpg": "img/1798514140519-1-t.jpg",
+    "img/1798514144688-2.jpg": "img/1798514144688-2-t.jpg",
+    "img/1798514148988-3.jpg": "img/1798514148988-3-t.jpg",
+    "img/1798514153465-4.jpg": "img/1798514153465-4-t.jpg"
+   }
   },
   {
    "id": "delphin-imperial-lara",
@@ -1087,13 +1146,22 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798514158684-0.jpg",
+   "imgs": ["img/1798514158684-0.jpg", "img/1798514163982-1.jpg", "img/1798514168995-2.jpg", "img/1798514174798-3.jpg", "img/1798514179395-4.jpg", "img/1798514184584-5.jpg", "img/1798514189428-6.jpg"],
    "price": 0,
    "d": "A sprawling, village-style beachfront resort in Side famous among international tennis players.",
    "amen": ["50+ clay tennis courts", "Ottoman architecture", "Aquapark"],
    "rooms": [],
-   "credit": ""
+   "credit": "Wikimedia Commons, edykbo, CC BY 3.0; KaHe, Public domain",
+   "thumbs": {
+    "img/1798514158684-0.jpg": "img/1798514158684-0-t.jpg",
+    "img/1798514163982-1.jpg": "img/1798514163982-1-t.jpg",
+    "img/1798514168995-2.jpg": "img/1798514168995-2-t.jpg",
+    "img/1798514174798-3.jpg": "img/1798514174798-3-t.jpg",
+    "img/1798514179395-4.jpg": "img/1798514179395-4-t.jpg",
+    "img/1798514184584-5.jpg": "img/1798514184584-5-t.jpg",
+    "img/1798514189428-6.jpg": "img/1798514189428-6-t.jpg"
+   }
   },
   {
    "id": "maxx-royal-kemer-resort",
@@ -2317,13 +2385,23 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#fbc2eb",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798514194745-0.jpg",
+   "imgs": ["img/1798514194745-0.jpg", "img/1798514200618-1.jpg", "img/1798514205305-2.jpg", "img/1798514210022-3.jpg", "img/1798514214886-4.jpg", "img/1798514219786-5.jpg", "img/1798514224744-6.jpg", "img/1798514230304-7.jpg"],
    "price": 0,
    "d": "A theatrical, antique-filled boutique mansion set in a 250-year-old Greek house in Ürgüp.",
    "amen": ["Gothic-inspired interiors", "Subterranean pool", "Library"],
    "rooms": [],
-   "credit": ""
+   "credit": "Wikimedia Commons, Dosseman, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798514194745-0.jpg": "img/1798514194745-0-t.jpg",
+    "img/1798514200618-1.jpg": "img/1798514200618-1-t.jpg",
+    "img/1798514205305-2.jpg": "img/1798514205305-2-t.jpg",
+    "img/1798514210022-3.jpg": "img/1798514210022-3-t.jpg",
+    "img/1798514214886-4.jpg": "img/1798514214886-4-t.jpg",
+    "img/1798514219786-5.jpg": "img/1798514219786-5-t.jpg",
+    "img/1798514224744-6.jpg": "img/1798514224744-6-t.jpg",
+    "img/1798514230304-7.jpg": "img/1798514230304-7-t.jpg"
+   }
   },
   {
    "id": "ajwa-cappadocia",
@@ -2557,13 +2635,23 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#fbc2eb",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798514297957-0.jpg",
+   "imgs": ["img/1798514297957-0.jpg", "img/1798514302610-1.jpg", "img/1798514307648-2.jpg", "img/1798514312847-3.jpg", "img/1798514317623-4.jpg", "img/1798514327988-5.jpg", "img/1798514332730-6.jpg", "img/1798514337347-7.jpg"],
    "price": 0,
    "d": "A spacious, historic 4-star cave and stone hotel tucked into a peaceful hillside in Ürgüp.",
    "amen": ["Jacuzzi cave suites", "Valley terrace", "Wine cellar"],
    "rooms": [],
-   "credit": ""
+   "credit": "Wikimedia Commons, Dere Suites, CC BY-SA 3.0; Dere Suites, CC BY 4.0",
+   "thumbs": {
+    "img/1798514297957-0.jpg": "img/1798514297957-0-t.jpg",
+    "img/1798514302610-1.jpg": "img/1798514302610-1-t.jpg",
+    "img/1798514307648-2.jpg": "img/1798514307648-2-t.jpg",
+    "img/1798514312847-3.jpg": "img/1798514312847-3-t.jpg",
+    "img/1798514317623-4.jpg": "img/1798514317623-4-t.jpg",
+    "img/1798514327988-5.jpg": "img/1798514327988-5-t.jpg",
+    "img/1798514332730-6.jpg": "img/1798514332730-6-t.jpg",
+    "img/1798514337347-7.jpg": "img/1798514337347-7-t.jpg"
+   }
   },
   {
    "id": "anatolian-houses-cave-hotel",
@@ -2767,13 +2855,22 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#e3d9f7",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798514341863-0.jpg",
+   "imgs": ["img/1798514341863-0.jpg", "img/1798514346576-1.jpg", "img/1798514350904-2.jpg", "img/1798514355693-3.jpg", "img/1798514360335-4.jpg", "img/1798514365317-5.jpg", "img/1798514371495-6.jpg"],
    "price": 0,
    "d": "An architectural landmark built directly above preserved Hellenistic and Roman archaeological ruins.",
    "amen": ["Suspended over ancient mosaics", "Spa", "Rooftop pool"],
    "rooms": [],
-   "credit": ""
+   "credit": "Wikimedia Commons, Carole Raddato from Frankfurt, Germany, CC BY-SA 2.0",
+   "thumbs": {
+    "img/1798514341863-0.jpg": "img/1798514341863-0-t.jpg",
+    "img/1798514346576-1.jpg": "img/1798514346576-1-t.jpg",
+    "img/1798514350904-2.jpg": "img/1798514350904-2-t.jpg",
+    "img/1798514355693-3.jpg": "img/1798514355693-3-t.jpg",
+    "img/1798514360335-4.jpg": "img/1798514360335-4-t.jpg",
+    "img/1798514365317-5.jpg": "img/1798514365317-5-t.jpg",
+    "img/1798514371495-6.jpg": "img/1798514371495-6-t.jpg"
+   }
   },
   {
    "id": "divan-cukurhan",
@@ -2857,13 +2954,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#e3d9f7",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798513965518-0.jpg",
+   "imgs": ["img/1798513965518-0.jpg", "img/1798513970989-1.jpg", "img/1798513975452-2.jpg", "img/1798513979895-3.jpg", "img/1798513984497-4.jpg", "img/1798513988723-5.jpg"],
    "price": 0,
    "d": "A charming 4-star boutique hotel set in a restored 19th-century house near Bursa's historic citadel.",
    "amen": ["Historic Ottoman mansion", "Courtyard garden", "Library"],
    "rooms": [],
-   "credit": ""
+   "credit": "Wikimedia Commons, Francesco Bini, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798513965518-0.jpg": "img/1798513965518-0-t.jpg",
+    "img/1798513970989-1.jpg": "img/1798513970989-1-t.jpg",
+    "img/1798513975452-2.jpg": "img/1798513975452-2-t.jpg",
+    "img/1798513979895-3.jpg": "img/1798513979895-3-t.jpg",
+    "img/1798513984497-4.jpg": "img/1798513984497-4-t.jpg",
+    "img/1798513988723-5.jpg": "img/1798513988723-5-t.jpg"
+   }
   },
   {
    "id": "tiara-thermal-spa-hotel",
