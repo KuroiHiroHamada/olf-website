@@ -8,6 +8,7 @@ const TRIM="#f6f6f2",GY=-.35;
 const inr=(r,x,z)=>x>r[1]&&x<r[1]+r[3]&&z>r[2]&&z<r[2]+r[4],isO=r=>r[0]=="o"||r[0]=="n",cond=(rs,x,z)=>rs.some(r=>!isO(r)&&inr(r,x,z));
 
 // ---- roofs, one line per catalogue house. b: size check, so an edited plan falls back to the automatic roof.
+// open: no wall between two halls, two living areas or two terraces that touch  w: lean-to round a corner [x0,z0,x1,z1,house corner x,z]  y: bay windows [centre x,z,width,depth]
 // g: gables [x,z,width,depth,ridge axis,slope]  l: lean-to roofs [x,z,w,d,low side,low height,high height]  p: porches [x,z,w,d,low side]
 const RF={
  "RH 107":{b:[7.63,8.96,1],g:[[0,0,7.63,8.98,"x"],[0,4.49,3.81,4.49,"z"]]},
@@ -25,10 +26,15 @@ const RF={
  "RH 209":{b:[8.88,7.73,2],g:[[0,0,8.88,7.73,"x"]],p:[[0,7.73,8.88,1.3,"s"]]},
  "RH 210":{b:[7.73,9.39,2],g:[[1.26,0,6.47,10.77,"z",.5]],l:[[0,0,1.26,9.39,"w",2.85,3.6],[6.26,5.07,1.47,4.32,"e",2.85,3.6]]},
  "RH 212":{b:[7.73,7.64,2],g:[[0,0,7.73,7.64,"x"],[3.76,3.82,3.97,6.34,"z"]],p:[[0,7.64,3.76,2.52,"s"]]},
- "RH 213":{b:[7.63,8.93,2],g:[[0,0,7.63,8.93,"x"],[3,4.47,4.63,5.72,"z"]]}};
+ "RH 213":{b:[7.63,8.93,2],g:[[0,0,7.63,8.93,"x"],[3,4.47,4.63,5.72,"z"]]},
+ "RH 106":{b:[7.63,7.76,1],open:1,g:[[0,0,7.63,7.76,"z"],[3.82,5,3.81,3.36,"z"]]},
+ "RH 123":{b:[10.14,8.98,1],open:1,g:[[0,0,10.14,8.98,"x"],[3.45,4.49,3.23,5.74,"z"]]},
+ "RH 124":{b:[10.13,8.93,1],open:1,g:[[1.25,0,8.88,7.7,"z"],[1.25,4,5.07,4.93,"z"]],p:[[0,3.2,1.25,2.47,"w"]],w:[[6.32,5.12,12.13,9.6,10.13,7.7]],y:[[3.78,8.93,2.4,.59]]},
+ "RH 133":{b:[13.9,8.98,1],open:1,g:[[0,0,13.9,8.98,"x"],[0,4.49,5.13,4.49,"z"]]},
+ "RH 134":{b:[14.53,9.61,1],open:1,g:[[0,0,14.53,9.61,"x"],[0,4.8,3.86,4.81,"z"],[10.72,4.8,3.81,4.81,"z"]]}};
 const bbox=rs=>{let a=[1e9,1e9,-1e9,-1e9];rs.forEach(r=>{a=[Math.min(a[0],r[1]),Math.min(a[1],r[2]),Math.max(a[2],r[1]+r[3]),Math.max(a[3],r[2]+r[4])]});return a};
 function roofOf(h,p){const all=bbox([].concat(...p).filter(r=>!isO(r))),s=RF[h.n];
- if(s){const w=all[2],d=all[3];if(p.length==s.b[2]&&Math.abs(w-s.b[0])<.12&&Math.abs(d-s.b[1])<.12)return{g:s.g,l:s.l||[],p:s.p||[],trim:s.trim||TRIM}}
+ if(s){const w=all[2],d=all[3];if(p.length==s.b[2]&&Math.abs(w-s.b[0])<.12&&Math.abs(d-s.b[1])<.12)return{g:s.g,l:s.l||[],p:s.p||[],w:s.w||[],y:s.y||[],open:s.open,trim:s.trim||TRIM}}
  const top=bbox(p[p.length-1].filter(r=>!isO(r))),w=top[2]-top[0],d=top[3]-top[1],o={g:[[top[0],top[1],w,d,w>=d?"x":"z"]],l:[],p:[],trim:TRIM};
  const side=(r,b)=>r[2]+r[4]/2>b[3]-.3?"s":r[1]+r[3]/2>b[2]-.3?"e":r[1]+r[3]/2<b[0]+.3?"w":r[2]+r[4]/2<b[1]+.3?"n":null;
  p[0].filter(r=>r[0]=="o").forEach(r=>{const k=side(r,top);if(k&&!(p[1]||[]).some(q=>q[0]=="n"&&inr(q,r[1]+r[3]/2,r[2]+r[4]/2)))o.p.push([r[1],r[2],r[3],r[4],k])});
@@ -63,6 +69,17 @@ function lean([x,z,w,d,k,lo,hi],closed){const o=.25,t=.09,ns=k=="n"||k=="s",a0=(
  sheet(pt(a0,low+g*o,lo-s*o+t),pt(a1,low+g*o,lo-s*o+t),pt(a0,high,hi+t),pt(a1,high,hi+t),t,TRIM);
  if(closed)[[a0+o,-1],[a1-o,1]].forEach(([a,q])=>{const A=pt(a,low,FH),B=pt(a,high,FH),T=pt(a,high,hi),U=pt(a,low,Math.max(FH,lo));quad("gab",A,B,T,U,0,pt(a-q,(low+high)/2,FH))})}
 
+// lean-to roof that turns the corner of the house (south and east sides), with its posts
+function wrap([x0,z0,x1,z1,wx,wz],lo=2.32,hi=2.72){const o=.25,t=.09,ss=(hi-lo)/(z1-wz),se=(hi-lo)/(x1-wx),X=x1+o,Z=z1+o,ls=lo-ss*o+t,le=lo-se*o+t,c=(ls+le)/2,h=hi+t;
+ sheet([x0,c,Z],[X,c,Z],[x0,h,wz],[wx,h,wz],t,TRIM);sheet([X,c,z0-o],[X,c,Z],[wx,h,z0-o],[wx,h,wz],t,TRIM);beam([X,c+.01,Z],[wx,h+.01,wz],.1,H0.roof||"#c0272d");
+ const q=.07;[[x0+q,z1-q],[(x0+x1)/2,z1-q],[x1-q,z1-q],[x1-q,z0+q]].forEach(([x,z])=>box(2*q,lo,2*q,x,0,z,TRIM));box(x1-x0,.14,.1,(x0+x1)/2,lo-.12,z1-q,TRIM);box(.1,.14,z1-z0,x1-q,lo-.12,(z0+z1)/2,TRIM)}
+// bay window on a south wall: three glazed sides under a small roof
+function bay([cx,z,w,d]){const a=w/2,b=w*.27,F=T/2,P=[[cx-a,z+F],[cx-b,z+d],[cx+b,z+d],[cx+a,z+F]],lp=(p,q,k)=>[p[0]+(q[0]-p[0])*k,p[1]+(q[1]-p[1])*k],cen=[cx,1.3,z];
+ const pan=(p,q,y0,y1,k,c)=>quad(k,[p[0],y0,p[1]],[q[0],y0,q[1]],[q[0],y1,q[1]],[p[0],y1,p[1]],0,cen,c),v=(p,y0,y1,t)=>beam([p[0],y0,p[1]],[p[0],y1,p[1]],t,TRIM),hz=(p,q,y,t)=>beam([p[0],y,p[1]],[q[0],y,q[1]],t,TRIM);
+ for(let i=0;i<3;i++){const p=P[i],q=P[i+1];pan(p,q,GY,0,"brick");pan(p,q,0,.3,"ext");pan(p,q,2.12,2.36,"ext");pan(p,q,.3,2.12,"glass");hz(p,q,.3,.09);hz(p,q,2.12,.09);hz(p,q,2.36,.14);if(i==1)v(lp(p,q,.5),.3,2.12,.07)}
+ P.forEach(p=>v(p,0,2.36,.1));const E=P.map(p=>[cx+(p[0]-cx)*1.12,2.4,p[1]+(p[1]>z+.2?.14:0)]),A=[cx,2.74,z+F];
+ for(let i=0;i<3;i++){const p=E[i],q=E[i+1],m=[(p[0]+q[0])/2,2.4,(p[2]+q[2])/2],L=Math.hypot(q[0]-p[0],q[2]-p[2]);const e=[q[0]-p[0],0,q[2]-p[2]],f=[A[0]-p[0],A[1]-p[1],A[2]-p[2]];let n=[e[1]*f[2]-e[2]*f[1],e[2]*f[0]-e[0]*f[2],e[0]*f[1]-e[1]*f[0]];const l=Math.hypot(...n),up=n[1]>0?1:-1;n=n.map(k=>k/l*up);up>0?tri("roof",p,q,A,[0,0],[L,0],[L/2,1],n):tri("roof",q,p,A,[L,0],[0,0],[L/2,1],n)}}
+
 function share(A,B){for(const[p,q]of[[A,B],[B,A]]){
  if(Math.abs(p[1]+p[3]-q[1])<.06){const a=Math.max(p[2],q[2]),b=Math.min(p[2]+p[4],q[2]+q[4]);if(b-a>=.9)return{o:"v",c:q[1],a:(a+b)/2,l:b-a}}
  if(Math.abs(p[2]+p[4]-q[2])<.06){const a=Math.max(p[1],q[1]),b=Math.min(p[1]+p[3],q[1]+q[3]);if(b-a>=.9)return{o:"h",c:q[2],a:(a+b)/2,l:b-a}}}return null}
@@ -92,16 +109,20 @@ function drawStairs(t){const[,x,z,w,d]=t.r,b=t.f*FH,wood="#a9794c",dk="#4b3526",
   for(let u=g;u<m;u+=.14)put(u-.012,u+.012,t.sp-.03,t.sp-.006,b+FH,b+FH+.9,dk);put(g,m,t.sp-.04,t.sp,b+FH+.88,b+FH+.93,dk)}
  put(0,W,0,t.sp,b+FH-.1,b+FH,"#f3f1ec");put(.05,W-.05,.05,t.sp,b+FH,b+FH+.012,"#b98f63")}
 
+// true where two rooms of the same open kind meet, so no wall is drawn between them
+let OPEN=0;const opn=(rs,o,c,a)=>{if(!OPEN)return false;const at=k=>rs.find(r=>inr(r,o=="h"?a:c+k,o=="h"?c+k:a)),p=at(-.1),q=at(.1);return!!p&&!!q&&p[0]==q[0]&&"hlo".includes(p[0])};
 function doors(rooms,h,f){const D=[],PR={b:"hl",t:"hl",k:"hl",l:"hl",o:"hl",n:"bh"};
  const on=(r,p)=>p.o=="h"?(Math.abs(r[2]-p.c)<.07||Math.abs(r[2]+r[4]-p.c)<.07)&&p.a>r[1]&&p.a<r[1]+r[3]:(Math.abs(r[1]-p.c)<.07||Math.abs(r[1]+r[3]-p.c)<.07)&&p.a>r[2]&&p.a<r[2]+r[4];
  const wide=(a,b,l)=>Math.min(a=="l"&&b=="l"?9:a=="l"||b=="l"||a=="h"&&b=="h"?1.5:.9,Math.max(.76,l-.3)),e=f==0&&h.door;
  ST.forEach(t=>[[t.f,t.dn],[t.f+1,t.up]].forEach(([q,s])=>{if(q==f&&s)D.push({o:s.o,c:s.c,a:s.a,w:Math.min(1.1,s.l-.1),y0:0,y1:2.1})}));
- rooms.forEach(r=>{const t=r[0];for(const k of PR[t]||""){let best=null;for(const need of[1,.9]){rooms.forEach(q=>{if(q!==r&&q[0]==k){const s=share(r,q);if(s&&s.l>=need&&(!best||s.l>best.l))best=s}});if(best)break}
+ const eo=OPEN&&e?rooms.filter(r=>r[0]=="o"&&on(r,{o:e[2],c:e[2]=="h"?e[1]:e[0],a:e[2]=="h"?e[0]:e[1]})):[],skip=r=>eo.some(q=>q===r||r[0]=="o"&&share(q,r)),E=()=>D.push({o:e[2],c:e[2]=="h"?e[1]:e[0],a:e[2]=="h"?e[0]:e[1],w:.9,y0:0,y1:2.1,leaf:"main"});if(eo.length)E();
+ if(OPEN)rooms.forEach((a,i)=>rooms.forEach((b,j)=>{if(j>i&&a[0]==b[0]&&"hlo".includes(a[0])){const s=share(a,b);if(s)D.push({...s,w:s.l,y0:0,y1:2.1})}}));
+ rooms.forEach(r=>{const t=r[0];if(skip(r))return;for(const k of PR[t]||""){let best=null;for(const need of[1,.9]){rooms.forEach(q=>{if(q!==r&&q[0]==k){const s=share(r,q);if(s&&s.l>=need&&(!best||s.l>best.l))best=s}});if(best)break}
   if(best){D.push({...best,w:isO(r)?.9:wide(t,k,best.l),y0:0,y1:2.1,leaf:t=="o"&&!e?"main":isO(r)?"glass":0});break}}});
  const par=rooms.map((_,i)=>i),find=i=>par[i]==i?i:(par[i]=find(par[i])),link=()=>D.forEach(d=>{const t=[];rooms.forEach((r,i)=>{if(r[0]!="s"&&on(r,d))t.push(i)});for(let i=1;i<t.length;i++)par[find(t[i])]=find(t[0])});
  for(let n=0;n<40;n++){link();let best=null;rooms.forEach((a,i)=>rooms.forEach((b,j)=>{if(j>i&&find(i)!=find(j)&&a[0]!="n"&&b[0]!="n"&&a[0]!="s"&&b[0]!="s"){const s=share(a,b);if(s&&s.l>=.9){const sc=s.l+(a[0]=="h")+(b[0]=="h");if(!best||sc>best.sc)best={s,sc,a,b}}}}));
   if(!best)break;D.push({...best.s,w:wide(best.a[0],best.b[0],best.s.l),y0:0,y1:2.1})}
- if(e)D.push({o:e[2],c:e[2]=="h"?e[1]:e[0],a:e[2]=="h"?e[0]:e[1],w:.9,y0:0,y1:2.1,leaf:"main"});
+ if(e){if(!eo.length)E()}
  else if(f==0&&!rooms.some(r=>r[0]=="o")){const r=rooms.find(r=>r[0]=="h")||rooms.find(r=>r[0]=="l");if(r)D.push({o:"h",c:r[2]+r[4],a:r[1]+r[3]/2,w:.9,y0:0,y1:2.1,leaf:"main"})}
  return D}
 
@@ -180,7 +201,7 @@ function pine(x,z,s,c){const q=K("leaf"),N=9;beam([x,GY,z],[x,GY+1.2*s,z],.22*s,
 function garden(h,p,D0,bb,far){const r=rnd(h.n.split("").reduce((a,c)=>a*31+c.charCodeAt(0)|0,7)&0xffff||9),rs=p[0],e=D0.find(d=>d.leaf=="main")||D0.find(d=>d.leaf);
  if(e){let nx=0,nz=0;if(e.o=="h")nz=cond(rs,e.a,e.c+.2)?-1:1;else nx=cond(rs,e.c+.2,e.a)?-1:1;let x=e.o=="h"?e.a:e.c,z=e.o=="h"?e.c:e.a;
   const o=rs.find(q=>q[0]=="o"&&x+nx*.3>q[1]-.01&&x+nx*.3<q[1]+q[3]+.01&&z+nz*.3>q[2]-.01&&z+nz*.3<q[2]+q[4]+.01);let k=0;
-  if(o){const F=[[0,1,o[1]+o[3]/2,o[2]+o[4]],[1,0,o[1]+o[3],o[2]+o[4]/2],[-1,0,o[1],o[2]+o[4]/2],[0,-1,o[1]+o[3]/2,o[2]]].filter(f=>!cond(rs,f[2]+f[0]*.4,f[3]+f[1]*.4)),f=F.find(f=>f[1]==1)||F[0];if(f){nx=f[0];nz=f[1];if(nz){x=Math.max(o[1]+.8,Math.min(o[1]+o[3]-.8,x));z=f[3]}else{x=f[2];z=Math.max(o[2]+.8,Math.min(o[2]+o[4]-.8,z))}}}
+  if(o){const F=[[0,1,o[1]+o[3]/2,o[2]+o[4]],[1,0,o[1]+o[3],o[2]+o[4]/2],[-1,0,o[1],o[2]+o[4]/2],[0,-1,o[1]+o[3]/2,o[2]]].filter(f=>!cond(rs,f[2]+f[0]*.4,f[3]+f[1]*.4)&&!(OPEN&&cond(rs,f[2]+f[0]*1.5+f[1]*.9,f[3]+f[1]*1.5+f[0]*.9))),f=F.find(f=>f[1]==1)||F[0];if(f){nx=f[0];nz=f[1];if(nz){x=Math.max(o[1]+.8,Math.min(o[1]+o[3]-.8,x));z=f[3]}else{x=f[2];z=Math.max(o[2]+.8,Math.min(o[2]+o[4]-.8,z))}const o2=OPEN&&rs.find(q=>q!==o&&q[0]=="o"&&inr(q,x+nx*.2,z+nz*.2));if(o2){if(nz>0)z=o2[2]+o2[4];else if(nx>0)x=o2[1]+o2[3]}}}
   else k=1.3; // a door without a terrace has a small porch, added in build()
   const w=.75,at=(a,b,y0,y1,t,m)=>nz?cube(x-t,x+t,y0,y1,Math.min(z+nz*a,z+nz*b),Math.max(z+nz*a,z+nz*b),m):cube(Math.min(x+nx*a,x+nx*b),Math.max(x+nx*a,x+nx*b),y0,y1,z-t,z+t,m);
   at(k+.08,k+.45,GY,-.17,w+.15,"deck");at(k+.4,far+6,GY,GY+.03,w,"path");
@@ -191,7 +212,7 @@ function garden(h,p,D0,bb,far){const r=rnd(h.n.split("").reduce((a,c)=>a*31+c.ch
  for(let i=0;i<30;i++){const a=i/30*6.2832+r()*.15,d=far+5+r()*13,x=ctr.x+Math.sin(a)*d,z=ctr.z+Math.cos(a)*d,s=1+r()*.6;if(e&&Math.abs(Math.sin(a))<.12&&Math.cos(a)>0)continue;
   if(i%3)pine(x,z,s,["#3d6b3a","#2f5a35","#4a7a40"][i%3]);else{beam([x,GY,z],[x,GY+2.2*s,z],.26*s,"#6b4d33");plant(x,GY+3*s,z,1.5*s,r,"#5a8a3c");plant(x+.9*s,GY+2.6*s,z+.4*s,1*s,r,"#4e7c36");plant(x-.7*s,GY+3.6*s,z-.5*s,1*s,r,"#679846")}}}
 
-function posts(p,ro,main){const t=.07,seen=new Set(),top=p.length-1,base=[].concat(...ro.p.map(q=>[q]));
+function posts(p,ro,main){const t=.07,seen=new Set(),top=p.length-1,base=[...ro.p,...(ro.w||[]).flatMap(([a,b,c,d,x,z])=>[[a,z,c-a,d-z],[x,b,c-x,d-b]])];
  const put=(x,z,y0,y1)=>{const k=x.toFixed(1)+","+z.toFixed(1)+","+y0;if(seen.has(k)||y1-y0<.5)return;seen.add(k);box(t*2,y1-y0,t*2,x,y0,z,TRIM)},inP=(x,z)=>base.some(q=>x>q[0]-.05&&x<q[0]+q[2]+.05&&z>q[1]-.05&&z<q[1]+q[3]+.05),
  roofed=(x,z)=>ro.g.some(g=>x>g[0]-.3&&x<g[0]+g[2]+.3&&z>g[1]-.3&&z<g[1]+g[3]+.3);
  p.forEach((rs,f)=>rs.filter(isO).forEach(r=>[[r[1]+t,r[2]+t,-1,-1],[r[1]+r[3]-t,r[2]+t,1,-1],[r[1]+t,r[2]+r[4]-t,-1,1],[r[1]+r[3]-t,r[2]+r[4]-t,1,1]].forEach(([x,z,sx,sz])=>{
@@ -205,9 +226,9 @@ function porch(q,rs,trim){const[x,z,w,d,k,lo=2.32,hi=2.72]=q,t=.07,ns=k=="s"||k=
 
 function build(h){if(G){S.remove(G);G.traverse(o=>{if(o.geometry)o.geometry.dispose()})}G=new THREE.Group();COL=[];Q={};
  const p=pl(h);topH=p.length*FH;const bb=bbox([].concat(...p).filter(r=>!isO(r)));ctr={x:(bb[0]+bb[2])/2,z:(bb[1]+bb[3])/2};const size=Math.max(bb[2]-bb[0],bb[3]-bb[1]);{const v=$("view"),a=v.clientWidth/(v.clientHeight||1)||1.5;dist=(size*1.2+6.5)*Math.max(1,Math.min(1.7,1.2/a))}
- const ro=roofOf(h,p),trim=ro.trim;planStairs(p);M.ext.color.set(h.wall||"#e8d9b0");M.seam.color.set(h.wall||"#e8d9b0").multiplyScalar(.72);M.roof.color.set(h.roof||"#c0272d");
+ const ro=roofOf(h,p),trim=ro.trim;OPEN=ro.open||0;planStairs(p);M.ext.color.set(h.wall||"#e8d9b0");M.seam.color.set(h.wall||"#e8d9b0").multiplyScalar(.72);M.roof.color.set(h.roof||"#c0272d");
  let D0=[];
- p.forEach((rooms,f)=>{const y=f*FH,D=doors(rooms,h,f),LN=lines(rooms),W=wins(rooms,D,LN),OP=D.concat(W),nx=p[f+1];if(!f)D0=D;
+ p.forEach((rooms,f)=>{const y=f*FH,D=doors(rooms,h,f),LN=lines(rooms).filter(l=>!(l.a&&l.b&&opn(rooms,l.o,l.c,(l.s+l.e)/2))),W=wins(rooms,D,LN),OP=D.filter(d=>!opn(rooms,d.o,d.c,d.a)).concat(W),nx=p[f+1];if(!f)D0=D;
   rooms.forEach(r=>{const[t,x,z,w,d]=r,cx=x+w/2,cz=z+d/2;
    if(!f)cube(x-.1,x+w+.1,GY,-.02,z-.1,z+d+.1,"brick");
    if(!(t=="s"&&f>0)){box(w,.09,d,cx,y-.1,cz,"#f3f1ec");box(w,.022,d,cx,y-.01,cz,0,FM[t]||"wood")}
@@ -215,7 +236,7 @@ function build(h){if(G){S.remove(G);G.traverse(o=>{if(o.geometry)o.geometry.disp
    if(!isO(r)&&!(t=="s"&&nx)){let cover=nx&&nx.some(q=>q[1]<=x+.05&&q[2]<=z+.05&&q[1]+q[3]>=x+w-.05&&q[2]+q[4]>=z+d-.05);if(!cover)box(w,.06,d,cx,y+WH,cz,"#fbfaf7")}
    if(t=="n")rail(r,rooms,y)});
   LN.forEach(l=>wall(l,OP,y,f,LN,rooms,f==p.length-1,trim));OP.forEach(o=>frame(o,y,rooms));rooms.forEach(r=>furn(r,y,f,D,W))});
- ST.forEach(drawStairs);const y=(p.length-1)*FH+WH+.1;ro.g.forEach((g,i)=>gable(g,y,i?ro.g[0]:null));ro.l.forEach(l=>lean(l,1));ro.p.forEach(q=>porch(q,p[0],trim));posts(p,ro);
+ ST.forEach(drawStairs);const y=(p.length-1)*FH+WH+.1;ro.g.forEach((g,i)=>gable(g,y,i?ro.g[0]:null));ro.l.forEach(l=>lean(l,1));ro.p.forEach(q=>porch(q,p[0],trim));(ro.w||[]).forEach(q=>wrap(q));(ro.y||[]).forEach(bay);posts(p,ro);
  // small covered porch where an outside door has no terrace
  D0.filter(d=>d.leaf=="main").forEach(e=>{const h=e.o=="h",s=cond(p[0],h?e.a:e.c+.2,h?e.c+.2:e.a)?-1:1,X=h?e.a:e.c+s*.3,Z=h?e.c+s*.3:e.a;if(p[0].some(r=>r[0]=="o"&&X>r[1]-.01&&X<r[1]+r[3]+.01&&Z>r[2]-.01&&Z<r[2]+r[4]+.01)||ro.p.some(q=>X>q[0]&&X<q[0]+q[2]&&Z>q[1]&&Z<q[1]+q[3]))return;
   porch(h?[e.a-.8,s>0?e.c+.06:e.c-1.36,1.6,1.3,s>0?"s":"n",2.25,2.6]:[s>0?e.c+.06:e.c-1.36,e.a-.8,1.3,1.6,s>0?"e":"w",2.25,2.6],p[0],trim)});
