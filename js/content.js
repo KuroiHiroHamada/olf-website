@@ -37,17 +37,6 @@ const CONTENT = {
    "handles": ["general"]
   },
   {
-   "n": "Accra office",
-   "phone": "+233 24 481 3141",
-   "wa": "",
-   "email": "",
-   "formKey": "",
-   "showPhone": true,
-   "showWa": false,
-   "showEmail": false,
-   "handles": []
-  },
-  {
    "n": "Istanbul office ",
    "phone": "+90 555 070 4410",
    "wa": "+90 555 070 4410",
@@ -58,6 +47,17 @@ const CONTENT = {
    "showEmail": false,
    "handles": [],
    "id": "xmxbv13f8"
+  },
+  {
+   "n": "Accra office",
+   "phone": "+233 24 481 3141",
+   "wa": "",
+   "email": "",
+   "formKey": "",
+   "showPhone": true,
+   "showWa": false,
+   "showEmail": false,
+   "handles": []
   },
   {
    "n": "UK Office",
@@ -356,7 +356,7 @@ const CONTENT = {
   }
  ],
  "meta": {
-  "at": "2026-12-29T17:05:19.988Z",
+  "at": "2026-12-29T17:44:03.827Z",
   "by": "a computer"
  }
 };
