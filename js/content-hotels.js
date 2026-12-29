@@ -3323,7 +3323,8 @@ Object.assign(CONTENT, {
     "img/1798560161613-4.jpg": "img/1798560161613-4-t.jpg",
     "img/1798560167438-5.jpg": "img/1798560167438-5-t.jpg",
     "img/1798560172839-6.jpg": "img/1798560172839-6-t.jpg"
-   }
+   },
+   "off": true
   },
   {
    "id": "argos-in-cappadocia",
