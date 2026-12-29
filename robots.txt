@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://kuroihirohamada.github.io/olf-website/sitemap.xml
+Sitemap: https://olfconsultants.com/sitemap.xml
