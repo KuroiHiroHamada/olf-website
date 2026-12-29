@@ -98,12 +98,16 @@ Object.assign(CONTENT, {
    "e": "🏨",
    "c": "#f6d365",
    "img": "img/1795358782704-0.jpg",
-   "imgs": ["img/1795358782704-0.jpg", "img/1795358786165-1.jpg", "img/1795358788691-2.jpg", "img/1795358791490-3.jpg"],
+   "imgs": ["img/1795358782704-0.jpg", "img/1795358786165-1.jpg", "img/1795358788691-2.jpg", "img/1795358791490-3.jpg", "img/1798559463231-0.jpg", "img/1798559467682-1.jpg"],
    "price": 0,
    "d": "Situated in Beşiktaş near Dolmabahçe Palace with spacious rooms and Asian-inspired hospitality.",
    "amen": ["Heated indoor pool", "CHI Spa", "Cantonese dining"],
    "rooms": [],
-   "credit": ""
+   "credit": "The photos labelled \"Area photo\" show Beşiktaş, not the hotel (resized and labelled). Wikimedia Commons: ArildV, CC BY-SA 3.0; Matti Blume, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559463231-0.jpg": "img/1798559463231-0-t.jpg",
+    "img/1798559467682-1.jpg": "img/1798559467682-1-t.jpg"
+   }
   },
   {
    "id": "the-st-regis-istanbul",
@@ -247,13 +251,20 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559472199-0.jpg",
+   "imgs": ["img/1798559472199-0.jpg", "img/1798559476996-1.jpg", "img/1798559481140-2.jpg", "img/1798559485598-3.jpg", "img/1798559490057-4.jpg"],
    "price": 0,
    "d": "A sleek tower in Mecidiyeköy catering to modern business and leisure travelers.",
    "amen": ["Infinity pool", "Willow Stream Spa", "Art collection"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Şişli, not the hotel (resized and labelled). Wikimedia Commons: Uçanrakun1900, CC BY-SA 4.0; Mostafameraji, CC BY 3.0; Metuboy, CC BY-SA 4.0; Maurice Flesier, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559472199-0.jpg": "img/1798559472199-0-t.jpg",
+    "img/1798559476996-1.jpg": "img/1798559476996-1-t.jpg",
+    "img/1798559481140-2.jpg": "img/1798559481140-2-t.jpg",
+    "img/1798559485598-3.jpg": "img/1798559485598-3-t.jpg",
+    "img/1798559490057-4.jpg": "img/1798559490057-4-t.jpg"
+   }
   },
   {
    "id": "vakko-hotel-residence",
@@ -262,13 +273,20 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559476996-1.jpg",
+   "imgs": ["img/1798559476996-1.jpg", "img/1798559481140-2.jpg", "img/1798559485598-3.jpg", "img/1798559490057-4.jpg", "img/1798559472199-0.jpg"],
    "price": 0,
    "d": "An intimate all-suite luxury property in Nişantaşı by the Turkish fashion house Vakko.",
    "amen": ["Butler service", "French brasserie", "Boutique spa"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Şişli, not the hotel (resized and labelled). Wikimedia Commons: Uçanrakun1900, CC BY-SA 4.0; Mostafameraji, CC BY 3.0; Metuboy, CC BY-SA 4.0; Maurice Flesier, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559472199-0.jpg": "img/1798559472199-0-t.jpg",
+    "img/1798559476996-1.jpg": "img/1798559476996-1-t.jpg",
+    "img/1798559481140-2.jpg": "img/1798559481140-2-t.jpg",
+    "img/1798559485598-3.jpg": "img/1798559485598-3-t.jpg",
+    "img/1798559490057-4.jpg": "img/1798559490057-4-t.jpg"
+   }
   },
   {
    "id": "ajwa-sultanahmet",
@@ -277,13 +295,21 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559354600-0.jpg",
+   "imgs": ["img/1798559354600-0.jpg", "img/1798559360433-1.jpg", "img/1798559364652-2.jpg", "img/1798559368547-3.jpg", "img/1798559373265-4.jpg", "img/1798559377559-5.jpg"],
    "price": 0,
    "d": "An Ottoman-style boutique hotel in the Old City featuring handcrafted woodwork and silk rugs.",
    "amen": ["Indoor pool", "Hammam", "Azerbaijan carpets", "Dry hotel"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Sultanahmet, not the hotel (resized and labelled). Wikimedia Commons: Alexxx1979, CC BY-SA 3.0; kallerna, CC BY-SA 4.0; Alexxx1979, CC BY-SA 4.0; H005, CC BY-SA 3.0; Diego Delso, CC BY-SA 4.0; Kirua, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559354600-0.jpg": "img/1798559354600-0-t.jpg",
+    "img/1798559360433-1.jpg": "img/1798559360433-1-t.jpg",
+    "img/1798559364652-2.jpg": "img/1798559364652-2-t.jpg",
+    "img/1798559368547-3.jpg": "img/1798559368547-3-t.jpg",
+    "img/1798559373265-4.jpg": "img/1798559373265-4-t.jpg",
+    "img/1798559377559-5.jpg": "img/1798559377559-5-t.jpg"
+   }
   },
   {
    "id": "hagia-sofia-mansions-istanbul-curio-collection",
@@ -292,13 +318,21 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559360433-1.jpg",
+   "imgs": ["img/1798559360433-1.jpg", "img/1798559364652-2.jpg", "img/1798559368547-3.jpg", "img/1798559373265-4.jpg", "img/1798559377559-5.jpg", "img/1798559354600-0.jpg"],
    "price": 0,
    "d": "A collection of historic Ottoman townhouses tucked right behind Hagia Sophia.",
    "amen": ["Cistern spa", "Private mansions", "Courtyard dining"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Sultanahmet, not the hotel (resized and labelled). Wikimedia Commons: Alexxx1979, CC BY-SA 3.0; kallerna, CC BY-SA 4.0; Alexxx1979, CC BY-SA 4.0; H005, CC BY-SA 3.0; Diego Delso, CC BY-SA 4.0; Kirua, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559354600-0.jpg": "img/1798559354600-0-t.jpg",
+    "img/1798559360433-1.jpg": "img/1798559360433-1-t.jpg",
+    "img/1798559364652-2.jpg": "img/1798559364652-2-t.jpg",
+    "img/1798559368547-3.jpg": "img/1798559368547-3-t.jpg",
+    "img/1798559373265-4.jpg": "img/1798559373265-4-t.jpg",
+    "img/1798559377559-5.jpg": "img/1798559377559-5-t.jpg"
+   }
   },
   {
    "id": "sura-hagia-sophia-hotel",
@@ -307,13 +341,21 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559364652-2.jpg",
+   "imgs": ["img/1798559364652-2.jpg", "img/1798559368547-3.jpg", "img/1798559373265-4.jpg", "img/1798559377559-5.jpg", "img/1798559354600-0.jpg", "img/1798559360433-1.jpg"],
    "price": 0,
    "d": "A convenient Old City hotel within walking distance of major Byzantine and Ottoman landmarks.",
    "amen": ["Outdoor pool", "Botanical garden", "Spa"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Sultanahmet, not the hotel (resized and labelled). Wikimedia Commons: Alexxx1979, CC BY-SA 3.0; kallerna, CC BY-SA 4.0; Alexxx1979, CC BY-SA 4.0; H005, CC BY-SA 3.0; Diego Delso, CC BY-SA 4.0; Kirua, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559354600-0.jpg": "img/1798559354600-0-t.jpg",
+    "img/1798559360433-1.jpg": "img/1798559360433-1-t.jpg",
+    "img/1798559364652-2.jpg": "img/1798559364652-2-t.jpg",
+    "img/1798559368547-3.jpg": "img/1798559368547-3-t.jpg",
+    "img/1798559373265-4.jpg": "img/1798559373265-4-t.jpg",
+    "img/1798559377559-5.jpg": "img/1798559377559-5-t.jpg"
+   }
   },
   {
    "id": "10-karakoy",
@@ -322,13 +364,20 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559409722-0.jpg",
+   "imgs": ["img/1798559409722-0.jpg", "img/1798559417249-1.jpg", "img/1798559421809-2.jpg", "img/1798559426004-3.jpg", "img/1798559430850-4.jpg"],
    "price": 0,
    "d": "Housed in a renovated neoclassical building in the lively Karaköy neighborhood.",
    "amen": ["Rooftop terrace", "Brasserie", "Boutique rooms"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Galata, not the hotel (resized and labelled). Wikimedia Commons: Alexxx1979, CC BY-SA 4.0; GrandEscogriffe, CC BY-SA 4.0; Arild Vågen, CC BY-SA 3.0; Diego Delso, CC BY-SA 4.0; Carlos Delgado, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798559409722-0.jpg": "img/1798559409722-0-t.jpg",
+    "img/1798559417249-1.jpg": "img/1798559417249-1-t.jpg",
+    "img/1798559421809-2.jpg": "img/1798559421809-2-t.jpg",
+    "img/1798559426004-3.jpg": "img/1798559426004-3-t.jpg",
+    "img/1798559430850-4.jpg": "img/1798559430850-4-t.jpg"
+   }
   },
   {
    "id": "tomtom-suites",
@@ -337,13 +386,21 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559435341-0.jpg",
+   "imgs": ["img/1798559435341-0.jpg", "img/1798559439586-1.jpg", "img/1798559444071-2.jpg", "img/1798559449347-3.jpg", "img/1798559454028-4.jpg", "img/1798559458612-5.jpg"],
    "price": 0,
    "d": "An intimate 20-suite boutique hotel set in a former Franciscan nuns' residence in Beyoğlu.",
    "amen": ["Rooftop terrace", "Jacuzzi tubs", "Fine dining"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Beyoğlu, not the hotel (resized, labelled, some cropped). Wikimedia Commons: David Berkowitz from New York, NY, USA, CC BY 2.0",
+   "thumbs": {
+    "img/1798559435341-0.jpg": "img/1798559435341-0-t.jpg",
+    "img/1798559439586-1.jpg": "img/1798559439586-1-t.jpg",
+    "img/1798559444071-2.jpg": "img/1798559444071-2-t.jpg",
+    "img/1798559449347-3.jpg": "img/1798559449347-3-t.jpg",
+    "img/1798559454028-4.jpg": "img/1798559454028-4-t.jpg",
+    "img/1798559458612-5.jpg": "img/1798559458612-5-t.jpg"
+   }
   },
   {
    "id": "georges-hotel-galata",
@@ -352,13 +409,20 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559417249-1.jpg",
+   "imgs": ["img/1798559417249-1.jpg", "img/1798559421809-2.jpg", "img/1798559426004-3.jpg", "img/1798559430850-4.jpg", "img/1798559409722-0.jpg"],
    "price": 0,
    "d": "A stylish boutique stay near Galata Tower with views over the Golden Horn.",
    "amen": ["Rooftop restaurant", "Private balconies", "Concierge"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Galata, not the hotel (resized and labelled). Wikimedia Commons: Alexxx1979, CC BY-SA 4.0; GrandEscogriffe, CC BY-SA 4.0; Arild Vågen, CC BY-SA 3.0; Diego Delso, CC BY-SA 4.0; Carlos Delgado, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798559409722-0.jpg": "img/1798559409722-0-t.jpg",
+    "img/1798559417249-1.jpg": "img/1798559417249-1-t.jpg",
+    "img/1798559421809-2.jpg": "img/1798559421809-2-t.jpg",
+    "img/1798559426004-3.jpg": "img/1798559426004-3-t.jpg",
+    "img/1798559430850-4.jpg": "img/1798559430850-4-t.jpg"
+   }
   },
   {
    "id": "witt-istanbul-suites",
@@ -391,13 +455,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559368547-3.jpg",
+   "imgs": ["img/1798559368547-3.jpg", "img/1798559373265-4.jpg", "img/1798559377559-5.jpg", "img/1798559354600-0.jpg", "img/1798559360433-1.jpg", "img/1798559364652-2.jpg"],
    "price": 0,
    "d": "A warm, service-focused boutique hotel in Sultanahmet within walking distance of the Blue Mosque.",
    "amen": ["Rooftop terrace", "Wellness spa", "Free breakfast"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Sultanahmet, not the hotel (resized and labelled). Wikimedia Commons: Alexxx1979, CC BY-SA 3.0; kallerna, CC BY-SA 4.0; Alexxx1979, CC BY-SA 4.0; H005, CC BY-SA 3.0; Diego Delso, CC BY-SA 4.0; Kirua, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559354600-0.jpg": "img/1798559354600-0-t.jpg",
+    "img/1798559360433-1.jpg": "img/1798559360433-1-t.jpg",
+    "img/1798559364652-2.jpg": "img/1798559364652-2-t.jpg",
+    "img/1798559368547-3.jpg": "img/1798559368547-3-t.jpg",
+    "img/1798559373265-4.jpg": "img/1798559373265-4-t.jpg",
+    "img/1798559377559-5.jpg": "img/1798559377559-5-t.jpg"
+   }
   },
   {
    "id": "white-house-hotel-istanbul",
@@ -406,13 +478,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559373265-4.jpg",
+   "imgs": ["img/1798559373265-4.jpg", "img/1798559377559-5.jpg", "img/1798559354600-0.jpg", "img/1798559360433-1.jpg", "img/1798559364652-2.jpg", "img/1798559368547-3.jpg"],
    "price": 0,
    "d": "An intimate, neoclassical-style boutique stay steps away from Hagia Sophia and the Basilica Cistern.",
    "amen": ["Rooftop restaurant", "Concierge", "Free Wi-Fi"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Sultanahmet, not the hotel (resized and labelled). Wikimedia Commons: Alexxx1979, CC BY-SA 3.0; kallerna, CC BY-SA 4.0; Alexxx1979, CC BY-SA 4.0; H005, CC BY-SA 3.0; Diego Delso, CC BY-SA 4.0; Kirua, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559354600-0.jpg": "img/1798559354600-0-t.jpg",
+    "img/1798559360433-1.jpg": "img/1798559360433-1-t.jpg",
+    "img/1798559364652-2.jpg": "img/1798559364652-2-t.jpg",
+    "img/1798559368547-3.jpg": "img/1798559368547-3-t.jpg",
+    "img/1798559373265-4.jpg": "img/1798559373265-4-t.jpg",
+    "img/1798559377559-5.jpg": "img/1798559377559-5-t.jpg"
+   }
   },
   {
    "id": "sirkeci-mansion",
@@ -421,13 +501,20 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559381679-0.jpg",
+   "imgs": ["img/1798559381679-0.jpg", "img/1798559386466-1.jpg", "img/1798559393190-2.jpg", "img/1798559397652-3.jpg", "img/1798559401863-4.jpg"],
    "price": 0,
    "d": "A traditional Ottoman-style hotel adjacent to Gülhane Park in the historic Sirkeci district.",
    "amen": ["Indoor pool", "Turkish hammam", "Cooking classes"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Sirkeci, not the hotel (resized and labelled). Wikimedia Commons: Till Niermann, CC BY 3.0; H005, CC BY-SA 3.0; Diego Delso, CC BY-SA 4.0; Arild Vågen, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798559381679-0.jpg": "img/1798559381679-0-t.jpg",
+    "img/1798559386466-1.jpg": "img/1798559386466-1-t.jpg",
+    "img/1798559393190-2.jpg": "img/1798559393190-2-t.jpg",
+    "img/1798559397652-3.jpg": "img/1798559397652-3-t.jpg",
+    "img/1798559401863-4.jpg": "img/1798559401863-4-t.jpg"
+   }
   },
   {
    "id": "romance-istanbul-hotel",
@@ -436,13 +523,20 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559386466-1.jpg",
+   "imgs": ["img/1798559386466-1.jpg", "img/1798559393190-2.jpg", "img/1798559397652-3.jpg", "img/1798559401863-4.jpg", "img/1798559381679-0.jpg"],
    "price": 0,
    "d": "A boutique property in Sirkeci blending classic Ottoman decor with modern comforts near the tram line.",
    "amen": ["Indoor pool", "Spa", "Ottoman-themed suites"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Sirkeci, not the hotel (resized and labelled). Wikimedia Commons: Till Niermann, CC BY 3.0; H005, CC BY-SA 3.0; Diego Delso, CC BY-SA 4.0; Arild Vågen, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798559381679-0.jpg": "img/1798559381679-0-t.jpg",
+    "img/1798559386466-1.jpg": "img/1798559386466-1-t.jpg",
+    "img/1798559393190-2.jpg": "img/1798559393190-2-t.jpg",
+    "img/1798559397652-3.jpg": "img/1798559397652-3-t.jpg",
+    "img/1798559401863-4.jpg": "img/1798559401863-4-t.jpg"
+   }
   },
   {
    "id": "neorion-hotel",
@@ -451,13 +545,20 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559393190-2.jpg",
+   "imgs": ["img/1798559393190-2.jpg", "img/1798559397652-3.jpg", "img/1798559401863-4.jpg", "img/1798559381679-0.jpg", "img/1798559386466-1.jpg"],
    "price": 0,
    "d": "A welcoming 4-star hotel in Sirkeci known for its Turkish hospitality and proximity to Eminönü ferries.",
    "amen": ["Indoor pool", "Sauna", "Complimentary evening snacks"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Sirkeci, not the hotel (resized and labelled). Wikimedia Commons: Till Niermann, CC BY 3.0; H005, CC BY-SA 3.0; Diego Delso, CC BY-SA 4.0; Arild Vågen, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798559381679-0.jpg": "img/1798559381679-0-t.jpg",
+    "img/1798559386466-1.jpg": "img/1798559386466-1-t.jpg",
+    "img/1798559393190-2.jpg": "img/1798559393190-2-t.jpg",
+    "img/1798559397652-3.jpg": "img/1798559397652-3-t.jpg",
+    "img/1798559401863-4.jpg": "img/1798559401863-4-t.jpg"
+   }
   },
   {
    "id": "ibrahim-pasha-hotel",
@@ -466,13 +567,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559377559-5.jpg",
+   "imgs": ["img/1798559377559-5.jpg", "img/1798559354600-0.jpg", "img/1798559360433-1.jpg", "img/1798559364652-2.jpg", "img/1798559368547-3.jpg", "img/1798559373265-4.jpg"],
    "price": 0,
    "d": "A stylish, design-forward boutique hotel housed in two restored 19th-century townhouses near the Hippodrome.",
    "amen": ["Rooftop terrace", "Library lounge", "Fireplace"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Sultanahmet, not the hotel (resized and labelled). Wikimedia Commons: Alexxx1979, CC BY-SA 3.0; kallerna, CC BY-SA 4.0; Alexxx1979, CC BY-SA 4.0; H005, CC BY-SA 3.0; Diego Delso, CC BY-SA 4.0; Kirua, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559354600-0.jpg": "img/1798559354600-0-t.jpg",
+    "img/1798559360433-1.jpg": "img/1798559360433-1-t.jpg",
+    "img/1798559364652-2.jpg": "img/1798559364652-2-t.jpg",
+    "img/1798559368547-3.jpg": "img/1798559368547-3-t.jpg",
+    "img/1798559373265-4.jpg": "img/1798559373265-4-t.jpg",
+    "img/1798559377559-5.jpg": "img/1798559377559-5-t.jpg"
+   }
   },
   {
    "id": "seven-hills-hotel",
@@ -481,13 +590,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559354600-0.jpg",
+   "imgs": ["img/1798559354600-0.jpg", "img/1798559360433-1.jpg", "img/1798559364652-2.jpg", "img/1798559368547-3.jpg", "img/1798559373265-4.jpg", "img/1798559377559-5.jpg"],
    "price": 0,
    "d": "Famous for its open-air rooftop terrace offering direct views of Hagia Sophia and the Bosphorus.",
    "amen": ["Panoramic rooftop restaurant", "Sea views", "Concierge"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Sultanahmet, not the hotel (resized and labelled). Wikimedia Commons: Alexxx1979, CC BY-SA 3.0; kallerna, CC BY-SA 4.0; Alexxx1979, CC BY-SA 4.0; H005, CC BY-SA 3.0; Diego Delso, CC BY-SA 4.0; Kirua, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559354600-0.jpg": "img/1798559354600-0-t.jpg",
+    "img/1798559360433-1.jpg": "img/1798559360433-1-t.jpg",
+    "img/1798559364652-2.jpg": "img/1798559364652-2-t.jpg",
+    "img/1798559368547-3.jpg": "img/1798559368547-3-t.jpg",
+    "img/1798559373265-4.jpg": "img/1798559373265-4-t.jpg",
+    "img/1798559377559-5.jpg": "img/1798559377559-5-t.jpg"
+   }
   },
   {
    "id": "hotel-sultania",
@@ -496,13 +613,20 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559397652-3.jpg",
+   "imgs": ["img/1798559397652-3.jpg", "img/1798559401863-4.jpg", "img/1798559381679-0.jpg", "img/1798559386466-1.jpg", "img/1798559393190-2.jpg"],
    "price": 0,
    "d": "A family-friendly 4-star boutique hotel in Sirkeci featuring rooms inspired by historic sultanas.",
    "amen": ["Indoor pool", "Hammam", "Ottoman costume photos"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Sirkeci, not the hotel (resized and labelled). Wikimedia Commons: Till Niermann, CC BY 3.0; H005, CC BY-SA 3.0; Diego Delso, CC BY-SA 4.0; Arild Vågen, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798559381679-0.jpg": "img/1798559381679-0-t.jpg",
+    "img/1798559386466-1.jpg": "img/1798559386466-1-t.jpg",
+    "img/1798559393190-2.jpg": "img/1798559393190-2-t.jpg",
+    "img/1798559397652-3.jpg": "img/1798559397652-3-t.jpg",
+    "img/1798559401863-4.jpg": "img/1798559401863-4-t.jpg"
+   }
   },
   {
    "id": "bankerhan-hotel-galata",
@@ -511,13 +635,20 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559421809-2.jpg",
+   "imgs": ["img/1798559421809-2.jpg", "img/1798559426004-3.jpg", "img/1798559430850-4.jpg", "img/1798559409722-0.jpg", "img/1798559417249-1.jpg"],
    "price": 0,
    "d": "Set in a renovated 19th-century banking building in Karaköy near Galata Tower.",
    "amen": ["Rooftop terrace", "Restaurant", "Modern loft rooms"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Galata, not the hotel (resized and labelled). Wikimedia Commons: Alexxx1979, CC BY-SA 4.0; GrandEscogriffe, CC BY-SA 4.0; Arild Vågen, CC BY-SA 3.0; Diego Delso, CC BY-SA 4.0; Carlos Delgado, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798559409722-0.jpg": "img/1798559409722-0-t.jpg",
+    "img/1798559417249-1.jpg": "img/1798559417249-1-t.jpg",
+    "img/1798559421809-2.jpg": "img/1798559421809-2-t.jpg",
+    "img/1798559426004-3.jpg": "img/1798559426004-3-t.jpg",
+    "img/1798559430850-4.jpg": "img/1798559430850-4-t.jpg"
+   }
   },
   {
    "id": "sub-karakoy",
@@ -526,13 +657,20 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559426004-3.jpg",
+   "imgs": ["img/1798559426004-3.jpg", "img/1798559430850-4.jpg", "img/1798559409722-0.jpg", "img/1798559417249-1.jpg", "img/1798559421809-2.jpg"],
    "price": 0,
    "d": "A trendy, industrial-chic boutique hotel in the heart of Karaköy's gallery and cafe district.",
    "amen": ["Design-led rooms", "Fitness room", "Central location"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Galata, not the hotel (resized and labelled). Wikimedia Commons: Alexxx1979, CC BY-SA 4.0; GrandEscogriffe, CC BY-SA 4.0; Arild Vågen, CC BY-SA 3.0; Diego Delso, CC BY-SA 4.0; Carlos Delgado, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798559409722-0.jpg": "img/1798559409722-0-t.jpg",
+    "img/1798559417249-1.jpg": "img/1798559417249-1-t.jpg",
+    "img/1798559421809-2.jpg": "img/1798559421809-2-t.jpg",
+    "img/1798559426004-3.jpg": "img/1798559426004-3-t.jpg",
+    "img/1798559430850-4.jpg": "img/1798559430850-4-t.jpg"
+   }
   },
   {
    "id": "hotel-decamondo-galata",
@@ -541,13 +679,20 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559430850-4.jpg",
+   "imgs": ["img/1798559430850-4.jpg", "img/1798559409722-0.jpg", "img/1798559417249-1.jpg", "img/1798559421809-2.jpg", "img/1798559426004-3.jpg"],
    "price": 0,
    "d": "Located in a historic 19th-century building built by the prominent Camondo banking family.",
    "amen": ["Rooftop dining", "Heritage architecture", "Concierge"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Galata, not the hotel (resized and labelled). Wikimedia Commons: Alexxx1979, CC BY-SA 4.0; GrandEscogriffe, CC BY-SA 4.0; Arild Vågen, CC BY-SA 3.0; Diego Delso, CC BY-SA 4.0; Carlos Delgado, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798559409722-0.jpg": "img/1798559409722-0-t.jpg",
+    "img/1798559417249-1.jpg": "img/1798559417249-1-t.jpg",
+    "img/1798559421809-2.jpg": "img/1798559421809-2-t.jpg",
+    "img/1798559426004-3.jpg": "img/1798559426004-3-t.jpg",
+    "img/1798559430850-4.jpg": "img/1798559430850-4-t.jpg"
+   }
   },
   {
    "id": "walton-hotels-galata",
@@ -556,13 +701,20 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559409722-0.jpg",
+   "imgs": ["img/1798559409722-0.jpg", "img/1798559417249-1.jpg", "img/1798559421809-2.jpg", "img/1798559426004-3.jpg", "img/1798559430850-4.jpg"],
    "price": 0,
    "d": "A contemporary boutique stay positioned just steps from Galata Tower in Beyoğlu.",
    "amen": ["Rooftop bar", "Galata Tower views", "Modern rooms"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Galata, not the hotel (resized and labelled). Wikimedia Commons: Alexxx1979, CC BY-SA 4.0; GrandEscogriffe, CC BY-SA 4.0; Arild Vågen, CC BY-SA 3.0; Diego Delso, CC BY-SA 4.0; Carlos Delgado, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798559409722-0.jpg": "img/1798559409722-0-t.jpg",
+    "img/1798559417249-1.jpg": "img/1798559417249-1-t.jpg",
+    "img/1798559421809-2.jpg": "img/1798559421809-2-t.jpg",
+    "img/1798559426004-3.jpg": "img/1798559426004-3-t.jpg",
+    "img/1798559430850-4.jpg": "img/1798559430850-4-t.jpg"
+   }
   },
   {
    "id": "the-galata-istanbul-hotel-4-star-wing",
@@ -571,13 +723,20 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559417249-1.jpg",
+   "imgs": ["img/1798559417249-1.jpg", "img/1798559421809-2.jpg", "img/1798559426004-3.jpg", "img/1798559430850-4.jpg", "img/1798559409722-0.jpg"],
    "price": 0,
    "d": "Built around the historic 1720 Çeşme Hammam in Karaköy with easy access to Istiklal Street.",
    "amen": ["Historic Turkish bath", "Rooftop bar", "Spa"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Galata, not the hotel (resized and labelled). Wikimedia Commons: Alexxx1979, CC BY-SA 4.0; GrandEscogriffe, CC BY-SA 4.0; Arild Vågen, CC BY-SA 3.0; Diego Delso, CC BY-SA 4.0; Carlos Delgado, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798559409722-0.jpg": "img/1798559409722-0-t.jpg",
+    "img/1798559417249-1.jpg": "img/1798559417249-1-t.jpg",
+    "img/1798559421809-2.jpg": "img/1798559421809-2-t.jpg",
+    "img/1798559426004-3.jpg": "img/1798559426004-3-t.jpg",
+    "img/1798559430850-4.jpg": "img/1798559430850-4-t.jpg"
+   }
   },
   {
    "id": "hotel-niles-istanbul",
@@ -586,13 +745,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559360433-1.jpg",
+   "imgs": ["img/1798559360433-1.jpg", "img/1798559364652-2.jpg", "img/1798559368547-3.jpg", "img/1798559373265-4.jpg", "img/1798559377559-5.jpg", "img/1798559354600-0.jpg"],
    "price": 0,
    "d": "A family-run 4-star hotel near the Grand Bazaar offering personalized service and Sea of Marmara views.",
    "amen": ["Rooftop breakfast room", "Boutique decor", "Concierge"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Sultanahmet, not the hotel (resized and labelled). Wikimedia Commons: Alexxx1979, CC BY-SA 3.0; kallerna, CC BY-SA 4.0; Alexxx1979, CC BY-SA 4.0; H005, CC BY-SA 3.0; Diego Delso, CC BY-SA 4.0; Kirua, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559354600-0.jpg": "img/1798559354600-0-t.jpg",
+    "img/1798559360433-1.jpg": "img/1798559360433-1-t.jpg",
+    "img/1798559364652-2.jpg": "img/1798559364652-2-t.jpg",
+    "img/1798559368547-3.jpg": "img/1798559368547-3-t.jpg",
+    "img/1798559373265-4.jpg": "img/1798559373265-4-t.jpg",
+    "img/1798559377559-5.jpg": "img/1798559377559-5-t.jpg"
+   }
   },
   {
    "id": "anthemis-hotel",
@@ -601,13 +768,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559364652-2.jpg",
+   "imgs": ["img/1798559364652-2.jpg", "img/1798559368547-3.jpg", "img/1798559373265-4.jpg", "img/1798559377559-5.jpg", "img/1798559354600-0.jpg", "img/1798559360433-1.jpg"],
    "price": 0,
    "d": "A sleek, contemporary 4-star stay situated directly across from the Basilica Cistern.",
    "amen": ["Terrace restaurant", "Modern rooms", "Central Old City"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Sultanahmet, not the hotel (resized and labelled). Wikimedia Commons: Alexxx1979, CC BY-SA 3.0; kallerna, CC BY-SA 4.0; Alexxx1979, CC BY-SA 4.0; H005, CC BY-SA 3.0; Diego Delso, CC BY-SA 4.0; Kirua, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559354600-0.jpg": "img/1798559354600-0-t.jpg",
+    "img/1798559360433-1.jpg": "img/1798559360433-1-t.jpg",
+    "img/1798559364652-2.jpg": "img/1798559364652-2-t.jpg",
+    "img/1798559368547-3.jpg": "img/1798559368547-3-t.jpg",
+    "img/1798559373265-4.jpg": "img/1798559373265-4-t.jpg",
+    "img/1798559377559-5.jpg": "img/1798559377559-5-t.jpg"
+   }
   },
   {
    "id": "golden-horn-istanbul-hotel",
@@ -616,13 +791,20 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559401863-4.jpg",
+   "imgs": ["img/1798559401863-4.jpg", "img/1798559381679-0.jpg", "img/1798559386466-1.jpg", "img/1798559393190-2.jpg", "img/1798559397652-3.jpg"],
    "price": 0,
    "d": "A classic 4-star hotel in Sirkeci offering easy walking access to Topkapı Palace and spice markets.",
    "amen": ["Rooftop terrace", "Bosphorus views", "Airport shuttle"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Sirkeci, not the hotel (resized and labelled). Wikimedia Commons: Till Niermann, CC BY 3.0; H005, CC BY-SA 3.0; Diego Delso, CC BY-SA 4.0; Arild Vågen, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798559381679-0.jpg": "img/1798559381679-0-t.jpg",
+    "img/1798559386466-1.jpg": "img/1798559386466-1-t.jpg",
+    "img/1798559393190-2.jpg": "img/1798559393190-2-t.jpg",
+    "img/1798559397652-3.jpg": "img/1798559397652-3-t.jpg",
+    "img/1798559401863-4.jpg": "img/1798559401863-4-t.jpg"
+   }
   },
   {
    "id": "hammamhane",
@@ -631,13 +813,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559439586-1.jpg",
+   "imgs": ["img/1798559439586-1.jpg", "img/1798559444071-2.jpg", "img/1798559449347-3.jpg", "img/1798559454028-4.jpg", "img/1798559458612-5.jpg", "img/1798559435341-0.jpg"],
    "price": 0,
    "d": "Spacious, design-focused suites located in the antique-shop neighborhood of Çukurcuma.",
    "amen": ["Apartment-style suites", "Historic hammam next door", "Courtyard"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Beyoğlu, not the hotel (resized, labelled, some cropped). Wikimedia Commons: David Berkowitz from New York, NY, USA, CC BY 2.0",
+   "thumbs": {
+    "img/1798559435341-0.jpg": "img/1798559435341-0-t.jpg",
+    "img/1798559439586-1.jpg": "img/1798559439586-1-t.jpg",
+    "img/1798559444071-2.jpg": "img/1798559444071-2-t.jpg",
+    "img/1798559449347-3.jpg": "img/1798559449347-3-t.jpg",
+    "img/1798559454028-4.jpg": "img/1798559454028-4-t.jpg",
+    "img/1798559458612-5.jpg": "img/1798559458612-5-t.jpg"
+   }
   },
   {
    "id": "faik-pasha-hotels",
@@ -646,13 +836,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559444071-2.jpg",
+   "imgs": ["img/1798559444071-2.jpg", "img/1798559449347-3.jpg", "img/1798559454028-4.jpg", "img/1798559458612-5.jpg", "img/1798559435341-0.jpg", "img/1798559439586-1.jpg"],
    "price": 0,
    "d": "A romantic, vintage-styled boutique hotel set in restored 19th-century buildings in Beyoğlu.",
    "amen": ["Antique furnishings", "Cafe", "Spa", "Historic building"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Beyoğlu, not the hotel (resized, labelled, some cropped). Wikimedia Commons: David Berkowitz from New York, NY, USA, CC BY 2.0",
+   "thumbs": {
+    "img/1798559435341-0.jpg": "img/1798559435341-0-t.jpg",
+    "img/1798559439586-1.jpg": "img/1798559439586-1-t.jpg",
+    "img/1798559444071-2.jpg": "img/1798559444071-2-t.jpg",
+    "img/1798559449347-3.jpg": "img/1798559449347-3-t.jpg",
+    "img/1798559454028-4.jpg": "img/1798559454028-4-t.jpg",
+    "img/1798559458612-5.jpg": "img/1798559458612-5-t.jpg"
+   }
   },
   {
    "id": "mr-cas-hotels",
@@ -661,13 +859,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559449347-3.jpg",
+   "imgs": ["img/1798559449347-3.jpg", "img/1798559454028-4.jpg", "img/1798559458612-5.jpg", "img/1798559435341-0.jpg", "img/1798559439586-1.jpg", "img/1798559444071-2.jpg"],
    "price": 0,
    "d": "A restored historic building directly on Istiklal Avenue blending 1920s glamour with modern comfort.",
    "amen": ["Art Deco interiors", "Istiklal Street location", "Restaurant"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Beyoğlu, not the hotel (resized, labelled, some cropped). Wikimedia Commons: David Berkowitz from New York, NY, USA, CC BY 2.0",
+   "thumbs": {
+    "img/1798559435341-0.jpg": "img/1798559435341-0-t.jpg",
+    "img/1798559439586-1.jpg": "img/1798559439586-1-t.jpg",
+    "img/1798559444071-2.jpg": "img/1798559444071-2-t.jpg",
+    "img/1798559449347-3.jpg": "img/1798559449347-3-t.jpg",
+    "img/1798559454028-4.jpg": "img/1798559454028-4-t.jpg",
+    "img/1798559458612-5.jpg": "img/1798559458612-5-t.jpg"
+   }
   },
   {
    "id": "empress-zoe-hotel",
@@ -676,13 +882,21 @@ Object.assign(CONTENT, {
    "stars": 3,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559368547-3.jpg",
+   "imgs": ["img/1798559368547-3.jpg", "img/1798559373265-4.jpg", "img/1798559377559-5.jpg", "img/1798559354600-0.jpg", "img/1798559360433-1.jpg", "img/1798559364652-2.jpg"],
    "price": 0,
    "d": "A charming, bohemian boutique hotel tucked into a quiet Sultanahmet lane beside historic ruins.",
    "amen": ["Lush garden courtyard", "Rooftop terrace", "Antique decor"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Sultanahmet, not the hotel (resized and labelled). Wikimedia Commons: Alexxx1979, CC BY-SA 3.0; kallerna, CC BY-SA 4.0; Alexxx1979, CC BY-SA 4.0; H005, CC BY-SA 3.0; Diego Delso, CC BY-SA 4.0; Kirua, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559354600-0.jpg": "img/1798559354600-0-t.jpg",
+    "img/1798559360433-1.jpg": "img/1798559360433-1-t.jpg",
+    "img/1798559364652-2.jpg": "img/1798559364652-2-t.jpg",
+    "img/1798559368547-3.jpg": "img/1798559368547-3-t.jpg",
+    "img/1798559373265-4.jpg": "img/1798559373265-4-t.jpg",
+    "img/1798559377559-5.jpg": "img/1798559377559-5-t.jpg"
+   }
   },
   {
    "id": "peracenter-hotel",
@@ -691,13 +905,21 @@ Object.assign(CONTENT, {
    "stars": 3,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559454028-4.jpg",
+   "imgs": ["img/1798559454028-4.jpg", "img/1798559458612-5.jpg", "img/1798559435341-0.jpg", "img/1798559439586-1.jpg", "img/1798559444071-2.jpg", "img/1798559449347-3.jpg"],
    "price": 0,
    "d": "A practical, clean boutique option near Taksim Square and Istiklal Avenue for independent travelers.",
    "amen": ["Kitchenettes", "Rooftop terrace", "Central Beyoğlu"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Beyoğlu, not the hotel (resized, labelled, some cropped). Wikimedia Commons: David Berkowitz from New York, NY, USA, CC BY 2.0",
+   "thumbs": {
+    "img/1798559435341-0.jpg": "img/1798559435341-0-t.jpg",
+    "img/1798559439586-1.jpg": "img/1798559439586-1-t.jpg",
+    "img/1798559444071-2.jpg": "img/1798559444071-2-t.jpg",
+    "img/1798559449347-3.jpg": "img/1798559449347-3-t.jpg",
+    "img/1798559454028-4.jpg": "img/1798559454028-4-t.jpg",
+    "img/1798559458612-5.jpg": "img/1798559458612-5-t.jpg"
+   }
   },
   {
    "id": "hotel-perula",
@@ -706,13 +928,21 @@ Object.assign(CONTENT, {
    "stars": 3,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559373265-4.jpg",
+   "imgs": ["img/1798559373265-4.jpg", "img/1798559377559-5.jpg", "img/1798559354600-0.jpg", "img/1798559360433-1.jpg", "img/1798559364652-2.jpg", "img/1798559368547-3.jpg"],
    "price": 0,
    "d": "A reliable, budget-friendly 3-star hotel located right off the historic Hippodrome square.",
    "amen": ["Sauna", "Breakfast buffet", "Sultanahmet location"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Sultanahmet, not the hotel (resized and labelled). Wikimedia Commons: Alexxx1979, CC BY-SA 3.0; kallerna, CC BY-SA 4.0; Alexxx1979, CC BY-SA 4.0; H005, CC BY-SA 3.0; Diego Delso, CC BY-SA 4.0; Kirua, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559354600-0.jpg": "img/1798559354600-0-t.jpg",
+    "img/1798559360433-1.jpg": "img/1798559360433-1-t.jpg",
+    "img/1798559364652-2.jpg": "img/1798559364652-2-t.jpg",
+    "img/1798559368547-3.jpg": "img/1798559368547-3-t.jpg",
+    "img/1798559373265-4.jpg": "img/1798559373265-4-t.jpg",
+    "img/1798559377559-5.jpg": "img/1798559377559-5-t.jpg"
+   }
   },
   {
    "id": "kybele-hotel",
@@ -721,13 +951,21 @@ Object.assign(CONTENT, {
    "stars": 3,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559377559-5.jpg",
+   "imgs": ["img/1798559377559-5.jpg", "img/1798559354600-0.jpg", "img/1798559360433-1.jpg", "img/1798559364652-2.jpg", "img/1798559368547-3.jpg", "img/1798559373265-4.jpg"],
    "price": 0,
    "d": "An eccentric, cozy boutique hotel in Sultanahmet known for its ceiling of hundreds of stained-glass lamps.",
    "amen": ["Colorful lantern decor", "Garden patio", "Antique furnishings"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Sultanahmet, not the hotel (resized and labelled). Wikimedia Commons: Alexxx1979, CC BY-SA 3.0; kallerna, CC BY-SA 4.0; Alexxx1979, CC BY-SA 4.0; H005, CC BY-SA 3.0; Diego Delso, CC BY-SA 4.0; Kirua, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559354600-0.jpg": "img/1798559354600-0-t.jpg",
+    "img/1798559360433-1.jpg": "img/1798559360433-1-t.jpg",
+    "img/1798559364652-2.jpg": "img/1798559364652-2-t.jpg",
+    "img/1798559368547-3.jpg": "img/1798559368547-3-t.jpg",
+    "img/1798559373265-4.jpg": "img/1798559373265-4-t.jpg",
+    "img/1798559377559-5.jpg": "img/1798559377559-5-t.jpg"
+   }
   },
   {
    "id": "stories-hotel-kumbaraci",
@@ -736,13 +974,21 @@ Object.assign(CONTENT, {
    "stars": 3,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559458612-5.jpg",
+   "imgs": ["img/1798559458612-5.jpg", "img/1798559435341-0.jpg", "img/1798559439586-1.jpg", "img/1798559444071-2.jpg", "img/1798559449347-3.jpg", "img/1798559454028-4.jpg"],
    "price": 0,
    "d": "An affordable, stylish boutique property tucked onto a lively historic street in Beyoğlu.",
    "amen": ["Loft-style rooms", "High ceilings", "Central Pera"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Beyoğlu, not the hotel (resized, labelled, some cropped). Wikimedia Commons: David Berkowitz from New York, NY, USA, CC BY 2.0",
+   "thumbs": {
+    "img/1798559435341-0.jpg": "img/1798559435341-0-t.jpg",
+    "img/1798559439586-1.jpg": "img/1798559439586-1-t.jpg",
+    "img/1798559444071-2.jpg": "img/1798559444071-2-t.jpg",
+    "img/1798559449347-3.jpg": "img/1798559449347-3-t.jpg",
+    "img/1798559454028-4.jpg": "img/1798559454028-4-t.jpg",
+    "img/1798559458612-5.jpg": "img/1798559458612-5-t.jpg"
+   }
   },
   {
    "id": "kadikoy-port-hotel",
@@ -751,13 +997,21 @@ Object.assign(CONTENT, {
    "stars": 3,
    "e": "🏨",
    "c": "#f6d365",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559494784-0.jpg",
+   "imgs": ["img/1798559494784-0.jpg", "img/1798559499659-1.jpg", "img/1798559504600-2.jpg", "img/1798559509311-3.jpg", "img/1798559514058-4.jpg", "img/1798559518432-5.jpg"],
    "price": 0,
    "d": "A convenient, value-oriented base on Istanbul's Asian side steps from Kadıköy's food market and ferries.",
    "amen": ["Ferry terminal proximity", "Modern rooms", "Cafe"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Kadıköy, not the hotel (resized and labelled). Wikimedia Commons: Matti Blume, CC BY-SA 4.0; Kadı, CC BY 4.0",
+   "thumbs": {
+    "img/1798559494784-0.jpg": "img/1798559494784-0-t.jpg",
+    "img/1798559499659-1.jpg": "img/1798559499659-1-t.jpg",
+    "img/1798559504600-2.jpg": "img/1798559504600-2-t.jpg",
+    "img/1798559509311-3.jpg": "img/1798559509311-3-t.jpg",
+    "img/1798559514058-4.jpg": "img/1798559514058-4-t.jpg",
+    "img/1798559518432-5.jpg": "img/1798559518432-5-t.jpg"
+   }
   },
   {
    "id": "maxx-royal-belek-golf-resort",
@@ -814,13 +1068,20 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559525290-0.jpg",
+   "imgs": ["img/1798559525290-0.jpg", "img/1798559530651-1.jpg", "img/1798559535592-2.jpg", "img/1798559541424-3.jpg", "img/1798559548626-4.jpg"],
    "price": 0,
    "d": "A modern, sprawling luxury resort on the Belek coast featuring lagoon rooms and extensive dining.",
    "amen": ["36-hole golf course", "Multiple heated pools", "Private beach"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Belek, not the hotel (resized, labelled, some cropped). Wikimedia Commons: Eugene Yakovenko, CC BY-SA 3.0; R-E-AL, CC BY-SA 3.0; Максим Улитин, CC BY 3.0; Sharon Hahn Darlin, CC BY 2.0",
+   "thumbs": {
+    "img/1798559525290-0.jpg": "img/1798559525290-0-t.jpg",
+    "img/1798559530651-1.jpg": "img/1798559530651-1-t.jpg",
+    "img/1798559535592-2.jpg": "img/1798559535592-2-t.jpg",
+    "img/1798559541424-3.jpg": "img/1798559541424-3-t.jpg",
+    "img/1798559548626-4.jpg": "img/1798559548626-4-t.jpg"
+   }
   },
   {
    "id": "the-land-of-legends-kingdom-hotel",
@@ -829,13 +1090,20 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559530651-1.jpg",
+   "imgs": ["img/1798559530651-1.jpg", "img/1798559535592-2.jpg", "img/1798559541424-3.jpg", "img/1798559548626-4.jpg", "img/1798559525290-0.jpg"],
    "price": 0,
    "d": "A vibrant, family-focused resort in Belek designed around a massive amusement and water park complex.",
    "amen": ["Theme park access", "Water park", "Themed rooms", "Spa"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Belek, not the hotel (resized, labelled, some cropped). Wikimedia Commons: Eugene Yakovenko, CC BY-SA 3.0; R-E-AL, CC BY-SA 3.0; Максим Улитин, CC BY 3.0; Sharon Hahn Darlin, CC BY 2.0",
+   "thumbs": {
+    "img/1798559525290-0.jpg": "img/1798559525290-0-t.jpg",
+    "img/1798559530651-1.jpg": "img/1798559530651-1-t.jpg",
+    "img/1798559535592-2.jpg": "img/1798559535592-2-t.jpg",
+    "img/1798559541424-3.jpg": "img/1798559541424-3-t.jpg",
+    "img/1798559548626-4.jpg": "img/1798559548626-4-t.jpg"
+   }
   },
   {
    "id": "rixos-premium-belek",
@@ -867,13 +1135,20 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559535592-2.jpg",
+   "imgs": ["img/1798559535592-2.jpg", "img/1798559541424-3.jpg", "img/1798559548626-4.jpg", "img/1798559525290-0.jpg", "img/1798559530651-1.jpg"],
    "price": 0,
    "d": "A popular, high-energy all-inclusive resort catering equally well to families and couples.",
    "amen": ["Adults-only zones", "Water park", "8 à la carte restaurants"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Belek, not the hotel (resized, labelled, some cropped). Wikimedia Commons: Eugene Yakovenko, CC BY-SA 3.0; R-E-AL, CC BY-SA 3.0; Максим Улитин, CC BY 3.0; Sharon Hahn Darlin, CC BY 2.0",
+   "thumbs": {
+    "img/1798559525290-0.jpg": "img/1798559525290-0-t.jpg",
+    "img/1798559530651-1.jpg": "img/1798559530651-1-t.jpg",
+    "img/1798559535592-2.jpg": "img/1798559535592-2-t.jpg",
+    "img/1798559541424-3.jpg": "img/1798559541424-3-t.jpg",
+    "img/1798559548626-4.jpg": "img/1798559548626-4-t.jpg"
+   }
   },
   {
    "id": "cornelia-diamond-golf-resort-spa",
@@ -904,13 +1179,20 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559541424-3.jpg",
+   "imgs": ["img/1798559541424-3.jpg", "img/1798559548626-4.jpg", "img/1798559525290-0.jpg", "img/1798559530651-1.jpg", "img/1798559535592-2.jpg"],
    "price": 0,
    "d": "An upscale, tranquil resort nestled beside the Acısu River and Mediterranean Sea in Belek.",
    "amen": ["45-hole golf complex", "Private beach pavilions", "Spa"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Belek, not the hotel (resized, labelled, some cropped). Wikimedia Commons: Eugene Yakovenko, CC BY-SA 3.0; R-E-AL, CC BY-SA 3.0; Максим Улитин, CC BY 3.0; Sharon Hahn Darlin, CC BY 2.0",
+   "thumbs": {
+    "img/1798559525290-0.jpg": "img/1798559525290-0-t.jpg",
+    "img/1798559530651-1.jpg": "img/1798559530651-1-t.jpg",
+    "img/1798559535592-2.jpg": "img/1798559535592-2-t.jpg",
+    "img/1798559541424-3.jpg": "img/1798559541424-3-t.jpg",
+    "img/1798559548626-4.jpg": "img/1798559548626-4-t.jpg"
+   }
   },
   {
    "id": "kaya-palazzo-golf-resort",
@@ -919,13 +1201,20 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559548626-4.jpg",
+   "imgs": ["img/1798559548626-4.jpg", "img/1798559525290-0.jpg", "img/1798559530651-1.jpg", "img/1798559535592-2.jpg", "img/1798559541424-3.jpg"],
    "price": 0,
    "d": "A grand, palatial resort in Belek featuring oversized suites and an extensive beachfront.",
    "amen": ["Golf club", "Luxury spa", "Swim-up suites", "Private beach"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Belek, not the hotel (resized, labelled, some cropped). Wikimedia Commons: Eugene Yakovenko, CC BY-SA 3.0; R-E-AL, CC BY-SA 3.0; Максим Улитин, CC BY 3.0; Sharon Hahn Darlin, CC BY 2.0",
+   "thumbs": {
+    "img/1798559525290-0.jpg": "img/1798559525290-0-t.jpg",
+    "img/1798559530651-1.jpg": "img/1798559530651-1-t.jpg",
+    "img/1798559535592-2.jpg": "img/1798559535592-2-t.jpg",
+    "img/1798559541424-3.jpg": "img/1798559541424-3-t.jpg",
+    "img/1798559548626-4.jpg": "img/1798559548626-4-t.jpg"
+   }
   },
   {
    "id": "calista-luxury-resort",
@@ -934,13 +1223,20 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559525290-0.jpg",
+   "imgs": ["img/1798559525290-0.jpg", "img/1798559530651-1.jpg", "img/1798559535592-2.jpg", "img/1798559541424-3.jpg", "img/1798559548626-4.jpg"],
    "price": 0,
    "d": "Recognized for its unique circular architecture set within a protected pine forest in Belek.",
    "amen": ["Eco-friendly design", "Callos Spa", "Private pier"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Belek, not the hotel (resized, labelled, some cropped). Wikimedia Commons: Eugene Yakovenko, CC BY-SA 3.0; R-E-AL, CC BY-SA 3.0; Максим Улитин, CC BY 3.0; Sharon Hahn Darlin, CC BY 2.0",
+   "thumbs": {
+    "img/1798559525290-0.jpg": "img/1798559525290-0-t.jpg",
+    "img/1798559530651-1.jpg": "img/1798559530651-1-t.jpg",
+    "img/1798559535592-2.jpg": "img/1798559535592-2-t.jpg",
+    "img/1798559541424-3.jpg": "img/1798559541424-3-t.jpg",
+    "img/1798559548626-4.jpg": "img/1798559548626-4-t.jpg"
+   }
   },
   {
    "id": "sueno-hotels-deluxe-belek",
@@ -949,13 +1245,20 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559530651-1.jpg",
+   "imgs": ["img/1798559530651-1.jpg", "img/1798559535592-2.jpg", "img/1798559541424-3.jpg", "img/1798559548626-4.jpg", "img/1798559525290-0.jpg"],
    "price": 0,
    "d": "A massive golf and beach resort offering panoramic course and sea views.",
    "amen": ["Two 18-hole golf courses", "Large aquapark", "Indoor/outdoor pools"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Belek, not the hotel (resized, labelled, some cropped). Wikimedia Commons: Eugene Yakovenko, CC BY-SA 3.0; R-E-AL, CC BY-SA 3.0; Максим Улитин, CC BY 3.0; Sharon Hahn Darlin, CC BY 2.0",
+   "thumbs": {
+    "img/1798559525290-0.jpg": "img/1798559525290-0-t.jpg",
+    "img/1798559530651-1.jpg": "img/1798559530651-1-t.jpg",
+    "img/1798559535592-2.jpg": "img/1798559535592-2-t.jpg",
+    "img/1798559541424-3.jpg": "img/1798559541424-3-t.jpg",
+    "img/1798559548626-4.jpg": "img/1798559548626-4-t.jpg"
+   }
   },
   {
    "id": "ela-excellence-resort-belek",
@@ -964,13 +1267,20 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559535592-2.jpg",
+   "imgs": ["img/1798559535592-2.jpg", "img/1798559541424-3.jpg", "img/1798559548626-4.jpg", "img/1798559525290-0.jpg", "img/1798559530651-1.jpg"],
    "price": 0,
    "d": "A family-oriented ultra-all-inclusive resort with dedicated educational play zones for children.",
    "amen": ["Everland Kids World", "Thalasso spa", "Private beach"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Belek, not the hotel (resized, labelled, some cropped). Wikimedia Commons: Eugene Yakovenko, CC BY-SA 3.0; R-E-AL, CC BY-SA 3.0; Максим Улитин, CC BY 3.0; Sharon Hahn Darlin, CC BY 2.0",
+   "thumbs": {
+    "img/1798559525290-0.jpg": "img/1798559525290-0-t.jpg",
+    "img/1798559530651-1.jpg": "img/1798559530651-1-t.jpg",
+    "img/1798559535592-2.jpg": "img/1798559535592-2-t.jpg",
+    "img/1798559541424-3.jpg": "img/1798559541424-3-t.jpg",
+    "img/1798559548626-4.jpg": "img/1798559548626-4-t.jpg"
+   }
   },
   {
    "id": "xanadu-resort-hotel",
@@ -979,13 +1289,20 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559541424-3.jpg",
+   "imgs": ["img/1798559541424-3.jpg", "img/1798559548626-4.jpg", "img/1798559525290-0.jpg", "img/1798559530651-1.jpg", "img/1798559535592-2.jpg"],
    "price": 0,
    "d": "An all-inclusive resort in Belek featuring ancient-inspired pools and riverfront grounds.",
    "amen": ["Roman-style architecture", "Kids' world", "Private pier"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Belek, not the hotel (resized, labelled, some cropped). Wikimedia Commons: Eugene Yakovenko, CC BY-SA 3.0; R-E-AL, CC BY-SA 3.0; Максим Улитин, CC BY 3.0; Sharon Hahn Darlin, CC BY 2.0",
+   "thumbs": {
+    "img/1798559525290-0.jpg": "img/1798559525290-0-t.jpg",
+    "img/1798559530651-1.jpg": "img/1798559530651-1-t.jpg",
+    "img/1798559535592-2.jpg": "img/1798559535592-2-t.jpg",
+    "img/1798559541424-3.jpg": "img/1798559541424-3-t.jpg",
+    "img/1798559548626-4.jpg": "img/1798559548626-4-t.jpg"
+   }
   },
   {
    "id": "granada-luxury-belek",
@@ -994,13 +1311,20 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559548626-4.jpg",
+   "imgs": ["img/1798559548626-4.jpg", "img/1798559525290-0.jpg", "img/1798559530651-1.jpg", "img/1798559535592-2.jpg", "img/1798559541424-3.jpg"],
    "price": 0,
    "d": "A large, lively entertainment resort known for its elaborate pool complexes and family activities.",
    "amen": ["Wonderland aquapark", "Maldives-style villas", "Wave pool"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Belek, not the hotel (resized, labelled, some cropped). Wikimedia Commons: Eugene Yakovenko, CC BY-SA 3.0; R-E-AL, CC BY-SA 3.0; Максим Улитин, CC BY 3.0; Sharon Hahn Darlin, CC BY 2.0",
+   "thumbs": {
+    "img/1798559525290-0.jpg": "img/1798559525290-0-t.jpg",
+    "img/1798559530651-1.jpg": "img/1798559530651-1-t.jpg",
+    "img/1798559535592-2.jpg": "img/1798559535592-2-t.jpg",
+    "img/1798559541424-3.jpg": "img/1798559541424-3-t.jpg",
+    "img/1798559548626-4.jpg": "img/1798559548626-4-t.jpg"
+   }
   },
   {
    "id": "titanic-mardan-palace",
@@ -1056,13 +1380,20 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559553434-0.jpg",
+   "imgs": ["img/1798559553434-0.jpg", "img/1798559559369-1.jpg", "img/1798559565341-2.jpg", "img/1798559570911-3.jpg", "img/1798559576011-4.jpg"],
    "price": 0,
    "d": "A towering, modern resort on Lara Beach packed with family entertainment and dining options.",
    "amen": ["Avant-garde architecture", "Luna park", "Bowling", "Private beach"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Lara, not the hotel (resized, labelled, some cropped). Wikimedia Commons: Bestalex, CC BY-SA 4.0; Jörg Fuhrmann - Intermerker, CC BY-SA 4.0; Saffron Blaze, CC BY 3.0; Sharon Hahn Darlin, CC BY 2.0; Abdullah kıyga, CC BY 3.0",
+   "thumbs": {
+    "img/1798559553434-0.jpg": "img/1798559553434-0-t.jpg",
+    "img/1798559559369-1.jpg": "img/1798559559369-1-t.jpg",
+    "img/1798559565341-2.jpg": "img/1798559565341-2-t.jpg",
+    "img/1798559570911-3.jpg": "img/1798559570911-3-t.jpg",
+    "img/1798559576011-4.jpg": "img/1798559576011-4-t.jpg"
+   }
   },
   {
    "id": "concorde-de-luxe-resort",
@@ -1071,13 +1402,20 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559559369-1.jpg",
+   "imgs": ["img/1798559559369-1.jpg", "img/1798559565341-2.jpg", "img/1798559570911-3.jpg", "img/1798559576011-4.jpg", "img/1798559553434-0.jpg"],
    "price": 0,
    "d": "An ultra-all-inclusive beachfront resort in Lara shaped like the iconic Concorde jet.",
    "amen": ["Airplane-inspired design", "Carpe Diem Spa", "Tennis courts"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Lara, not the hotel (resized, labelled, some cropped). Wikimedia Commons: Bestalex, CC BY-SA 4.0; Jörg Fuhrmann - Intermerker, CC BY-SA 4.0; Saffron Blaze, CC BY 3.0; Sharon Hahn Darlin, CC BY 2.0; Abdullah kıyga, CC BY 3.0",
+   "thumbs": {
+    "img/1798559553434-0.jpg": "img/1798559553434-0-t.jpg",
+    "img/1798559559369-1.jpg": "img/1798559559369-1-t.jpg",
+    "img/1798559565341-2.jpg": "img/1798559565341-2-t.jpg",
+    "img/1798559570911-3.jpg": "img/1798559570911-3-t.jpg",
+    "img/1798559576011-4.jpg": "img/1798559576011-4-t.jpg"
+   }
   },
   {
    "id": "nirvana-cosmopolitan",
@@ -1086,13 +1424,20 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559565341-2.jpg",
+   "imgs": ["img/1798559565341-2.jpg", "img/1798559570911-3.jpg", "img/1798559576011-4.jpg", "img/1798559553434-0.jpg", "img/1798559559369-1.jpg"],
    "price": 0,
    "d": "A contemporary lifestyle resort in Lara blending beach relaxation with high-tech entertainment.",
    "amen": ["Cosmos Theatre", "Sports complex", "City-resort vibe"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Lara, not the hotel (resized, labelled, some cropped). Wikimedia Commons: Bestalex, CC BY-SA 4.0; Jörg Fuhrmann - Intermerker, CC BY-SA 4.0; Saffron Blaze, CC BY 3.0; Sharon Hahn Darlin, CC BY 2.0; Abdullah kıyga, CC BY 3.0",
+   "thumbs": {
+    "img/1798559553434-0.jpg": "img/1798559553434-0-t.jpg",
+    "img/1798559559369-1.jpg": "img/1798559559369-1-t.jpg",
+    "img/1798559565341-2.jpg": "img/1798559565341-2-t.jpg",
+    "img/1798559570911-3.jpg": "img/1798559570911-3-t.jpg",
+    "img/1798559576011-4.jpg": "img/1798559576011-4-t.jpg"
+   }
   },
   {
    "id": "akra-antalya",
@@ -1101,13 +1446,21 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559582540-0.jpg",
+   "imgs": ["img/1798559582540-0.jpg", "img/1798559587686-1.jpg", "img/1798559593117-2.jpg", "img/1798559598747-3.jpg", "img/1798559603866-4.jpg", "img/1798559609054-5.jpg"],
    "price": 0,
    "d": "A modern urban 5-star hotel in central Antalya perched on cliffs overlooking the Mediterranean.",
    "amen": ["Cliffside sea views", "Rooftop restaurant", "Health club"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Antalya, not the hotel (resized and labelled). Wikimedia Commons: Bernard Gagnon, CC BY-SA 3.0; Sharon Hahn Darlin, CC BY 2.0",
+   "thumbs": {
+    "img/1798559582540-0.jpg": "img/1798559582540-0-t.jpg",
+    "img/1798559587686-1.jpg": "img/1798559587686-1-t.jpg",
+    "img/1798559593117-2.jpg": "img/1798559593117-2-t.jpg",
+    "img/1798559598747-3.jpg": "img/1798559598747-3-t.jpg",
+    "img/1798559603866-4.jpg": "img/1798559603866-4-t.jpg",
+    "img/1798559609054-5.jpg": "img/1798559609054-5-t.jpg"
+   }
   },
   {
    "id": "divan-talya",
@@ -1116,13 +1469,21 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559587686-1.jpg",
+   "imgs": ["img/1798559587686-1.jpg", "img/1798559593117-2.jpg", "img/1798559598747-3.jpg", "img/1798559603866-4.jpg", "img/1798559609054-5.jpg", "img/1798559582540-0.jpg"],
    "price": 0,
    "d": "A storied, recently rebuilt luxury city hotel located right along Antalya's coastal cliffs.",
    "amen": ["Private beach platform", "Spa", "Mediterranean views"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Antalya, not the hotel (resized and labelled). Wikimedia Commons: Bernard Gagnon, CC BY-SA 3.0; Sharon Hahn Darlin, CC BY 2.0",
+   "thumbs": {
+    "img/1798559582540-0.jpg": "img/1798559582540-0-t.jpg",
+    "img/1798559587686-1.jpg": "img/1798559587686-1-t.jpg",
+    "img/1798559593117-2.jpg": "img/1798559593117-2-t.jpg",
+    "img/1798559598747-3.jpg": "img/1798559598747-3-t.jpg",
+    "img/1798559603866-4.jpg": "img/1798559603866-4-t.jpg",
+    "img/1798559609054-5.jpg": "img/1798559609054-5-t.jpg"
+   }
   },
   {
    "id": "barut-hemera",
@@ -1131,13 +1492,21 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559614038-0.jpg",
+   "imgs": ["img/1798559614038-0.jpg", "img/1798559622509-1.jpg", "img/1798559626845-2.jpg", "img/1798559631286-3.jpg", "img/1798559635670-4.jpg", "img/1798559640136-5.jpg"],
    "price": 0,
    "d": "A relaxed, mid-sized all-inclusive resort situated along the historic coastline of Side.",
    "amen": ["Botanical gardens", "Beachfront promenade", "Spa"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Side, not the hotel (resized and labelled). Wikimedia Commons: Saffron Blaze, CC BY-SA 3.0; K.ristof, CC BY-SA 3.0; Exocetus, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798559614038-0.jpg": "img/1798559614038-0-t.jpg",
+    "img/1798559622509-1.jpg": "img/1798559622509-1-t.jpg",
+    "img/1798559626845-2.jpg": "img/1798559626845-2-t.jpg",
+    "img/1798559631286-3.jpg": "img/1798559631286-3-t.jpg",
+    "img/1798559635670-4.jpg": "img/1798559635670-4-t.jpg",
+    "img/1798559640136-5.jpg": "img/1798559640136-5-t.jpg"
+   }
   },
   {
    "id": "ali-bey-resort-sorgun",
@@ -1170,13 +1539,20 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559645264-0.jpg",
+   "imgs": ["img/1798559645264-0.jpg", "img/1798559651073-1.jpg", "img/1798559656147-2.jpg", "img/1798559660757-3.jpg", "img/1798559669235-4.jpg"],
    "price": 0,
    "d": "Set between pine-covered Taurus Mountains and secluded coves in Kemer for dramatic scenery.",
    "amen": ["Two private bays", "Azure villas", "Chocolaterie", "Water park"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Kemer, not the hotel (resized, labelled, some cropped). Wikimedia Commons: Emin Başar ÖZDEMİR, CC BY 3.0; Figure, CC BY-SA 3.0; Денис Александров, CC BY 3.0",
+   "thumbs": {
+    "img/1798559645264-0.jpg": "img/1798559645264-0-t.jpg",
+    "img/1798559651073-1.jpg": "img/1798559651073-1-t.jpg",
+    "img/1798559656147-2.jpg": "img/1798559656147-2-t.jpg",
+    "img/1798559660757-3.jpg": "img/1798559660757-3-t.jpg",
+    "img/1798559669235-4.jpg": "img/1798559669235-4-t.jpg"
+   }
   },
   {
    "id": "ng-phaselis-bay",
@@ -1185,13 +1561,20 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559651073-1.jpg",
+   "imgs": ["img/1798559651073-1.jpg", "img/1798559656147-2.jpg", "img/1798559660757-3.jpg", "img/1798559669235-4.jpg", "img/1798559645264-0.jpg"],
    "price": 0,
    "d": "A modern luxury lifestyle resort tucked into a lush bay in Göynük, Kemer.",
    "amen": ["Private coves", "Aliva Spa", "Forest backdrop", "Kids' club"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Kemer, not the hotel (resized, labelled, some cropped). Wikimedia Commons: Emin Başar ÖZDEMİR, CC BY 3.0; Figure, CC BY-SA 3.0; Денис Александров, CC BY 3.0",
+   "thumbs": {
+    "img/1798559645264-0.jpg": "img/1798559645264-0-t.jpg",
+    "img/1798559651073-1.jpg": "img/1798559651073-1-t.jpg",
+    "img/1798559656147-2.jpg": "img/1798559656147-2-t.jpg",
+    "img/1798559660757-3.jpg": "img/1798559660757-3-t.jpg",
+    "img/1798559669235-4.jpg": "img/1798559669235-4-t.jpg"
+   }
   },
   {
    "id": "tuvana-hotel",
@@ -1200,13 +1583,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559593117-2.jpg",
+   "imgs": ["img/1798559593117-2.jpg", "img/1798559598747-3.jpg", "img/1798559603866-4.jpg", "img/1798559609054-5.jpg", "img/1798559582540-0.jpg", "img/1798559587686-1.jpg"],
    "price": 0,
    "d": "A charming boutique hotel spread across restored 18th-century mansions in Antalya's Kaleiçi Old Town.",
    "amen": ["Courtyard pool", "Historic Ottoman mansions", "Fine dining"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Antalya, not the hotel (resized and labelled). Wikimedia Commons: Bernard Gagnon, CC BY-SA 3.0; Sharon Hahn Darlin, CC BY 2.0",
+   "thumbs": {
+    "img/1798559582540-0.jpg": "img/1798559582540-0-t.jpg",
+    "img/1798559587686-1.jpg": "img/1798559587686-1-t.jpg",
+    "img/1798559593117-2.jpg": "img/1798559593117-2-t.jpg",
+    "img/1798559598747-3.jpg": "img/1798559598747-3-t.jpg",
+    "img/1798559603866-4.jpg": "img/1798559603866-4-t.jpg",
+    "img/1798559609054-5.jpg": "img/1798559609054-5-t.jpg"
+   }
   },
   {
    "id": "alp-pasa-hotel",
@@ -1215,13 +1606,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559598747-3.jpg",
+   "imgs": ["img/1798559598747-3.jpg", "img/1798559603866-4.jpg", "img/1798559609054-5.jpg", "img/1798559582540-0.jpg", "img/1798559587686-1.jpg", "img/1798559593117-2.jpg"],
    "price": 0,
    "d": "Set inside restored Ottoman houses in Kaleiçi, offering traditional architecture and central sightseeing access.",
    "amen": ["Outdoor pool", "Historic courtyard", "Museum artifacts"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Antalya, not the hotel (resized and labelled). Wikimedia Commons: Bernard Gagnon, CC BY-SA 3.0; Sharon Hahn Darlin, CC BY 2.0",
+   "thumbs": {
+    "img/1798559582540-0.jpg": "img/1798559582540-0-t.jpg",
+    "img/1798559587686-1.jpg": "img/1798559587686-1-t.jpg",
+    "img/1798559593117-2.jpg": "img/1798559593117-2-t.jpg",
+    "img/1798559598747-3.jpg": "img/1798559598747-3-t.jpg",
+    "img/1798559603866-4.jpg": "img/1798559603866-4-t.jpg",
+    "img/1798559609054-5.jpg": "img/1798559609054-5-t.jpg"
+   }
   },
   {
    "id": "puding-marina-residence",
@@ -1230,13 +1629,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559603866-4.jpg",
+   "imgs": ["img/1798559603866-4.jpg", "img/1798559609054-5.jpg", "img/1798559582540-0.jpg", "img/1798559587686-1.jpg", "img/1798559593117-2.jpg", "img/1798559598747-3.jpg"],
    "price": 0,
    "d": "A boutique complex combining five historic buildings just steps from Antalya's old Roman harbor.",
    "amen": ["Outdoor pool", "Spa", "Kaleiçi marina proximity"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Antalya, not the hotel (resized and labelled). Wikimedia Commons: Bernard Gagnon, CC BY-SA 3.0; Sharon Hahn Darlin, CC BY 2.0",
+   "thumbs": {
+    "img/1798559582540-0.jpg": "img/1798559582540-0-t.jpg",
+    "img/1798559587686-1.jpg": "img/1798559587686-1-t.jpg",
+    "img/1798559593117-2.jpg": "img/1798559593117-2-t.jpg",
+    "img/1798559598747-3.jpg": "img/1798559598747-3-t.jpg",
+    "img/1798559603866-4.jpg": "img/1798559603866-4-t.jpg",
+    "img/1798559609054-5.jpg": "img/1798559609054-5-t.jpg"
+   }
   },
   {
    "id": "ruinadalia-hotel",
@@ -1245,13 +1652,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559609054-5.jpg",
+   "imgs": ["img/1798559609054-5.jpg", "img/1798559582540-0.jpg", "img/1798559587686-1.jpg", "img/1798559593117-2.jpg", "img/1798559598747-3.jpg", "img/1798559603866-4.jpg"],
    "price": 0,
    "d": "An adults-only boutique hotel in Kaleiçi built directly over preserved Roman and Ottoman ruins.",
    "amen": ["Glass-floor archaeological ruins", "Outdoor pool", "Adults-only"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Antalya, not the hotel (resized and labelled). Wikimedia Commons: Bernard Gagnon, CC BY-SA 3.0; Sharon Hahn Darlin, CC BY 2.0",
+   "thumbs": {
+    "img/1798559582540-0.jpg": "img/1798559582540-0-t.jpg",
+    "img/1798559587686-1.jpg": "img/1798559587686-1-t.jpg",
+    "img/1798559593117-2.jpg": "img/1798559593117-2-t.jpg",
+    "img/1798559598747-3.jpg": "img/1798559598747-3-t.jpg",
+    "img/1798559603866-4.jpg": "img/1798559603866-4-t.jpg",
+    "img/1798559609054-5.jpg": "img/1798559609054-5-t.jpg"
+   }
   },
   {
    "id": "best-western-plus-khan-hotel",
@@ -1260,13 +1675,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559582540-0.jpg",
+   "imgs": ["img/1798559582540-0.jpg", "img/1798559587686-1.jpg", "img/1798559593117-2.jpg", "img/1798559598747-3.jpg", "img/1798559603866-4.jpg", "img/1798559609054-5.jpg"],
    "price": 0,
    "d": "A reliable, full-service 4-star city hotel situated just outside Kaleiçi overlooking the harbor.",
    "amen": ["Outdoor pool", "Sauna", "Mediterranean marina views"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Antalya, not the hotel (resized and labelled). Wikimedia Commons: Bernard Gagnon, CC BY-SA 3.0; Sharon Hahn Darlin, CC BY 2.0",
+   "thumbs": {
+    "img/1798559582540-0.jpg": "img/1798559582540-0-t.jpg",
+    "img/1798559587686-1.jpg": "img/1798559587686-1-t.jpg",
+    "img/1798559593117-2.jpg": "img/1798559593117-2-t.jpg",
+    "img/1798559598747-3.jpg": "img/1798559598747-3-t.jpg",
+    "img/1798559603866-4.jpg": "img/1798559603866-4-t.jpg",
+    "img/1798559609054-5.jpg": "img/1798559609054-5-t.jpg"
+   }
   },
   {
    "id": "falcon-hotel",
@@ -1275,13 +1698,20 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559570911-3.jpg",
+   "imgs": ["img/1798559570911-3.jpg", "img/1798559576011-4.jpg", "img/1798559553434-0.jpg", "img/1798559559369-1.jpg", "img/1798559565341-2.jpg"],
    "price": 0,
    "d": "A mid-range, all-inclusive coastal hotel in Antalya's Lara district with direct sea access.",
    "amen": ["Private cliffside beach platform", "Pools", "Tennis court"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Lara, not the hotel (resized, labelled, some cropped). Wikimedia Commons: Bestalex, CC BY-SA 4.0; Jörg Fuhrmann - Intermerker, CC BY-SA 4.0; Saffron Blaze, CC BY 3.0; Sharon Hahn Darlin, CC BY 2.0; Abdullah kıyga, CC BY 3.0",
+   "thumbs": {
+    "img/1798559553434-0.jpg": "img/1798559553434-0-t.jpg",
+    "img/1798559559369-1.jpg": "img/1798559559369-1-t.jpg",
+    "img/1798559565341-2.jpg": "img/1798559565341-2-t.jpg",
+    "img/1798559570911-3.jpg": "img/1798559570911-3-t.jpg",
+    "img/1798559576011-4.jpg": "img/1798559576011-4-t.jpg"
+   }
   },
   {
    "id": "club-hotel-sera-4-star-park-wing",
@@ -1290,13 +1720,20 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559576011-4.jpg",
+   "imgs": ["img/1798559576011-4.jpg", "img/1798559553434-0.jpg", "img/1798559559369-1.jpg", "img/1798559565341-2.jpg", "img/1798559570911-3.jpg"],
    "price": 0,
    "d": "Offers more affordable rooms while sharing beachfront access near Lara's popular sandy shoreline.",
    "amen": ["Private sandy beach access", "Pools", "Spa facilities"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Lara, not the hotel (resized, labelled, some cropped). Wikimedia Commons: Bestalex, CC BY-SA 4.0; Jörg Fuhrmann - Intermerker, CC BY-SA 4.0; Saffron Blaze, CC BY 3.0; Sharon Hahn Darlin, CC BY 2.0; Abdullah kıyga, CC BY 3.0",
+   "thumbs": {
+    "img/1798559553434-0.jpg": "img/1798559553434-0-t.jpg",
+    "img/1798559559369-1.jpg": "img/1798559559369-1-t.jpg",
+    "img/1798559565341-2.jpg": "img/1798559565341-2-t.jpg",
+    "img/1798559570911-3.jpg": "img/1798559570911-3-t.jpg",
+    "img/1798559576011-4.jpg": "img/1798559576011-4-t.jpg"
+   }
   },
   {
    "id": "klas-more-beach-hotel",
@@ -1305,13 +1742,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559676199-0.jpg",
+   "imgs": ["img/1798559676199-0.jpg", "img/1798559681031-1.jpg", "img/1798559685662-2.jpg", "img/1798559690533-3.jpg", "img/1798559694694-4.jpg", "img/1798559699351-5.jpg"],
    "price": 0,
    "d": "A budget-friendly, all-inclusive beachfront hotel located in Mahmutlar, Alanya.",
    "amen": ["Private beach tunnel", "Outdoor pool", "All-inclusive dining"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Alanya, not the hotel (resized and labelled). Wikimedia Commons: kallerna, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798559676199-0.jpg": "img/1798559676199-0-t.jpg",
+    "img/1798559681031-1.jpg": "img/1798559681031-1-t.jpg",
+    "img/1798559685662-2.jpg": "img/1798559685662-2-t.jpg",
+    "img/1798559690533-3.jpg": "img/1798559690533-3-t.jpg",
+    "img/1798559694694-4.jpg": "img/1798559694694-4-t.jpg",
+    "img/1798559699351-5.jpg": "img/1798559699351-5-t.jpg"
+   }
   },
   {
    "id": "kleopatra-ramira-hotel",
@@ -1320,13 +1765,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559681031-1.jpg",
+   "imgs": ["img/1798559681031-1.jpg", "img/1798559685662-2.jpg", "img/1798559690533-3.jpg", "img/1798559694694-4.jpg", "img/1798559699351-5.jpg", "img/1798559676199-0.jpg"],
    "price": 0,
    "d": "A popular, value-focused all-inclusive hotel in Alanya situated near famous Cleopatra Beach.",
    "amen": ["Cleopatra Beach shuttle", "Pools", "Turkish bath"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Alanya, not the hotel (resized and labelled). Wikimedia Commons: kallerna, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798559676199-0.jpg": "img/1798559676199-0-t.jpg",
+    "img/1798559681031-1.jpg": "img/1798559681031-1-t.jpg",
+    "img/1798559685662-2.jpg": "img/1798559685662-2-t.jpg",
+    "img/1798559690533-3.jpg": "img/1798559690533-3-t.jpg",
+    "img/1798559694694-4.jpg": "img/1798559694694-4-t.jpg",
+    "img/1798559699351-5.jpg": "img/1798559699351-5-t.jpg"
+   }
   },
   {
    "id": "panorama-hotel-alanya",
@@ -1335,13 +1788,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559685662-2.jpg",
+   "imgs": ["img/1798559685662-2.jpg", "img/1798559690533-3.jpg", "img/1798559694694-4.jpg", "img/1798559699351-5.jpg", "img/1798559676199-0.jpg", "img/1798559681031-1.jpg"],
    "price": 0,
    "d": "One of Alanya's classic 4-star beachfront resorts offering easy walking access to the town center.",
    "amen": ["Direct beachfront", "Lush gardens", "Outdoor pool"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Alanya, not the hotel (resized and labelled). Wikimedia Commons: kallerna, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798559676199-0.jpg": "img/1798559676199-0-t.jpg",
+    "img/1798559681031-1.jpg": "img/1798559681031-1-t.jpg",
+    "img/1798559685662-2.jpg": "img/1798559685662-2-t.jpg",
+    "img/1798559690533-3.jpg": "img/1798559690533-3-t.jpg",
+    "img/1798559694694-4.jpg": "img/1798559694694-4-t.jpg",
+    "img/1798559699351-5.jpg": "img/1798559699351-5-t.jpg"
+   }
   },
   {
    "id": "grand-zaman-beach-hotel",
@@ -1350,13 +1811,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559690533-3.jpg",
+   "imgs": ["img/1798559690533-3.jpg", "img/1798559694694-4.jpg", "img/1798559699351-5.jpg", "img/1798559676199-0.jpg", "img/1798559681031-1.jpg", "img/1798559685662-2.jpg"],
    "price": 0,
    "d": "Situated right across from Cleopatra Beach in Alanya, ideal for travelers wanting sand and city access.",
    "amen": ["Beachfront location", "Outdoor pool", "Spa & hammam"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Alanya, not the hotel (resized and labelled). Wikimedia Commons: kallerna, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798559676199-0.jpg": "img/1798559676199-0-t.jpg",
+    "img/1798559681031-1.jpg": "img/1798559681031-1-t.jpg",
+    "img/1798559685662-2.jpg": "img/1798559685662-2-t.jpg",
+    "img/1798559690533-3.jpg": "img/1798559690533-3-t.jpg",
+    "img/1798559694694-4.jpg": "img/1798559694694-4-t.jpg",
+    "img/1798559699351-5.jpg": "img/1798559699351-5-t.jpg"
+   }
   },
   {
    "id": "sailor-s-beach-club-4-star",
@@ -1365,13 +1834,20 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559656147-2.jpg",
+   "imgs": ["img/1798559656147-2.jpg", "img/1798559660757-3.jpg", "img/1798559669235-4.jpg", "img/1798559645264-0.jpg", "img/1798559651073-1.jpg"],
    "price": 0,
    "d": "A lively, family-friendly 4-star all-inclusive resort located along the coast in Kiriş, Kemer.",
    "amen": ["Private pebble beach", "Water slides", "Kids' club"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Kemer, not the hotel (resized, labelled, some cropped). Wikimedia Commons: Emin Başar ÖZDEMİR, CC BY 3.0; Figure, CC BY-SA 3.0; Денис Александров, CC BY 3.0",
+   "thumbs": {
+    "img/1798559645264-0.jpg": "img/1798559645264-0-t.jpg",
+    "img/1798559651073-1.jpg": "img/1798559651073-1-t.jpg",
+    "img/1798559656147-2.jpg": "img/1798559656147-2-t.jpg",
+    "img/1798559660757-3.jpg": "img/1798559660757-3-t.jpg",
+    "img/1798559669235-4.jpg": "img/1798559669235-4-t.jpg"
+   }
   },
   {
    "id": "viking-nona-beach",
@@ -1380,13 +1856,20 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559660757-3.jpg",
+   "imgs": ["img/1798559660757-3.jpg", "img/1798559669235-4.jpg", "img/1798559645264-0.jpg", "img/1798559651073-1.jpg", "img/1798559656147-2.jpg"],
    "price": 0,
    "d": "A well-located 4-star beachfront hotel in central Kemer with mountain views and easy town access.",
    "amen": ["Beachfront promenade", "Outdoor pool", "Spa"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Kemer, not the hotel (resized, labelled, some cropped). Wikimedia Commons: Emin Başar ÖZDEMİR, CC BY 3.0; Figure, CC BY-SA 3.0; Денис Александров, CC BY 3.0",
+   "thumbs": {
+    "img/1798559645264-0.jpg": "img/1798559645264-0-t.jpg",
+    "img/1798559651073-1.jpg": "img/1798559651073-1-t.jpg",
+    "img/1798559656147-2.jpg": "img/1798559656147-2-t.jpg",
+    "img/1798559660757-3.jpg": "img/1798559660757-3-t.jpg",
+    "img/1798559669235-4.jpg": "img/1798559669235-4-t.jpg"
+   }
   },
   {
    "id": "grand-viking-hotel",
@@ -1395,13 +1878,20 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559669235-4.jpg",
+   "imgs": ["img/1798559669235-4.jpg", "img/1798559645264-0.jpg", "img/1798559651073-1.jpg", "img/1798559656147-2.jpg", "img/1798559660757-3.jpg"],
    "price": 0,
    "d": "A quiet, budget-conscious 4-star all-inclusive option set slightly back from Kemer's main beach.",
    "amen": ["Beach shuttle", "Outdoor pools", "Turkish bath"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Kemer, not the hotel (resized, labelled, some cropped). Wikimedia Commons: Emin Başar ÖZDEMİR, CC BY 3.0; Figure, CC BY-SA 3.0; Денис Александров, CC BY 3.0",
+   "thumbs": {
+    "img/1798559645264-0.jpg": "img/1798559645264-0-t.jpg",
+    "img/1798559651073-1.jpg": "img/1798559651073-1-t.jpg",
+    "img/1798559656147-2.jpg": "img/1798559656147-2-t.jpg",
+    "img/1798559660757-3.jpg": "img/1798559660757-3-t.jpg",
+    "img/1798559669235-4.jpg": "img/1798559669235-4-t.jpg"
+   }
   },
   {
    "id": "side-star-beach-hotel",
@@ -1410,13 +1900,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559622509-1.jpg",
+   "imgs": ["img/1798559622509-1.jpg", "img/1798559626845-2.jpg", "img/1798559631286-3.jpg", "img/1798559635670-4.jpg", "img/1798559640136-5.jpg", "img/1798559614038-0.jpg"],
    "price": 0,
    "d": "A comfortable 4-star coastal hotel within walking distance of Side's ancient theater and ruins.",
    "amen": ["Sandy beach access", "Pools", "Wellness center"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Side, not the hotel (resized and labelled). Wikimedia Commons: Saffron Blaze, CC BY-SA 3.0; K.ristof, CC BY-SA 3.0; Exocetus, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798559614038-0.jpg": "img/1798559614038-0-t.jpg",
+    "img/1798559622509-1.jpg": "img/1798559622509-1-t.jpg",
+    "img/1798559626845-2.jpg": "img/1798559626845-2-t.jpg",
+    "img/1798559631286-3.jpg": "img/1798559631286-3-t.jpg",
+    "img/1798559635670-4.jpg": "img/1798559635670-4-t.jpg",
+    "img/1798559640136-5.jpg": "img/1798559640136-5-t.jpg"
+   }
   },
   {
    "id": "likya-residence-hotel-spa",
@@ -1425,13 +1923,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559704108-0.jpg",
+   "imgs": ["img/1798559704108-0.jpg", "img/1798559709456-1.jpg", "img/1798559713787-2.jpg", "img/1798559718276-3.jpg", "img/1798559722483-4.jpg", "img/1798559726985-5.jpg"],
    "price": 0,
    "d": "A refined 4-star hillside boutique hotel overlooking Kaş harbor and the Greek island of Meis.",
    "amen": ["Adults-only", "Infinity pool", "Sea views", "Spa"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Kaş, not the hotel (resized and labelled). Wikimedia Commons: Tutku Çetinel, CC BY 3.0; Esginmurat, CC BY-SA 4.0; Tugceeakgunn91, CC BY-SA 4.0; Kadı, CC BY 4.0; vshioshvili (Flickr), CC BY-SA 2.0",
+   "thumbs": {
+    "img/1798559704108-0.jpg": "img/1798559704108-0-t.jpg",
+    "img/1798559709456-1.jpg": "img/1798559709456-1-t.jpg",
+    "img/1798559713787-2.jpg": "img/1798559713787-2-t.jpg",
+    "img/1798559718276-3.jpg": "img/1798559718276-3-t.jpg",
+    "img/1798559722483-4.jpg": "img/1798559722483-4-t.jpg",
+    "img/1798559726985-5.jpg": "img/1798559726985-5-t.jpg"
+   }
   },
   {
    "id": "hotel-patara-prince",
@@ -1440,13 +1946,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559731424-0.jpg",
+   "imgs": ["img/1798559731424-0.jpg", "img/1798559736042-1.jpg", "img/1798559740448-2.jpg", "img/1798559746595-3.jpg", "img/1798559751414-4.jpg", "img/1798559755719-5.jpg"],
    "price": 0,
    "d": "A scenic, village-style 4-star resort set on the cliffs overlooking Kalkan Bay.",
    "amen": ["Private sea platforms", "Terraced gardens", "Diving center"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Kalkan, not the hotel (resized and labelled). Wikimedia Commons: Cooty16, CC BY-SA 4.0; Babbsack, CC BY-SA 3.0; Kitkatcrazy, Public domain; Mustafa yumrutaş, CC BY-SA 4.0; Sinan Şahin, CC BY 3.0; Alexey Komarov, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559731424-0.jpg": "img/1798559731424-0-t.jpg",
+    "img/1798559736042-1.jpg": "img/1798559736042-1-t.jpg",
+    "img/1798559740448-2.jpg": "img/1798559740448-2-t.jpg",
+    "img/1798559746595-3.jpg": "img/1798559746595-3-t.jpg",
+    "img/1798559751414-4.jpg": "img/1798559751414-4-t.jpg",
+    "img/1798559755719-5.jpg": "img/1798559755719-5-t.jpg"
+   }
   },
   {
    "id": "hotel-twenty",
@@ -1455,13 +1969,21 @@ Object.assign(CONTENT, {
    "stars": 3,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559587686-1.jpg",
+   "imgs": ["img/1798559587686-1.jpg", "img/1798559593117-2.jpg", "img/1798559598747-3.jpg", "img/1798559603866-4.jpg", "img/1798559609054-5.jpg", "img/1798559582540-0.jpg"],
    "price": 0,
    "d": "A clean, budget-friendly boutique stay located right inside Kaleiçi's pedestrian streets.",
    "amen": ["Rooftop terrace", "Central Old Town location", "Free Wi-Fi"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Antalya, not the hotel (resized and labelled). Wikimedia Commons: Bernard Gagnon, CC BY-SA 3.0; Sharon Hahn Darlin, CC BY 2.0",
+   "thumbs": {
+    "img/1798559582540-0.jpg": "img/1798559582540-0-t.jpg",
+    "img/1798559587686-1.jpg": "img/1798559587686-1-t.jpg",
+    "img/1798559593117-2.jpg": "img/1798559593117-2-t.jpg",
+    "img/1798559598747-3.jpg": "img/1798559598747-3-t.jpg",
+    "img/1798559603866-4.jpg": "img/1798559603866-4-t.jpg",
+    "img/1798559609054-5.jpg": "img/1798559609054-5-t.jpg"
+   }
   },
   {
    "id": "dogan-hotel",
@@ -1470,13 +1992,21 @@ Object.assign(CONTENT, {
    "stars": 3,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559593117-2.jpg",
+   "imgs": ["img/1798559593117-2.jpg", "img/1798559598747-3.jpg", "img/1798559603866-4.jpg", "img/1798559609054-5.jpg", "img/1798559582540-0.jpg", "img/1798559587686-1.jpg"],
    "price": 0,
    "d": "A peaceful, family-run heritage hotel in Kaleiçi with direct access to the nearby cliffside beach.",
    "amen": ["Orange-tree garden", "Outdoor pool", "Mermerli Beach access"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Antalya, not the hotel (resized and labelled). Wikimedia Commons: Bernard Gagnon, CC BY-SA 3.0; Sharon Hahn Darlin, CC BY 2.0",
+   "thumbs": {
+    "img/1798559582540-0.jpg": "img/1798559582540-0-t.jpg",
+    "img/1798559587686-1.jpg": "img/1798559587686-1-t.jpg",
+    "img/1798559593117-2.jpg": "img/1798559593117-2-t.jpg",
+    "img/1798559598747-3.jpg": "img/1798559598747-3-t.jpg",
+    "img/1798559603866-4.jpg": "img/1798559603866-4-t.jpg",
+    "img/1798559609054-5.jpg": "img/1798559609054-5-t.jpg"
+   }
   },
   {
    "id": "blue-sea-garden",
@@ -1485,13 +2015,21 @@ Object.assign(CONTENT, {
    "stars": 3,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559598747-3.jpg",
+   "imgs": ["img/1798559598747-3.jpg", "img/1798559603866-4.jpg", "img/1798559609054-5.jpg", "img/1798559582540-0.jpg", "img/1798559587686-1.jpg", "img/1798559593117-2.jpg"],
    "price": 0,
    "d": "A simple, relaxed pension-style 3-star hotel tucked into a quiet lane of Antalya's Old Town.",
    "amen": ["Garden terrace", "Central Kaleiçi", "Breakfast included"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Antalya, not the hotel (resized and labelled). Wikimedia Commons: Bernard Gagnon, CC BY-SA 3.0; Sharon Hahn Darlin, CC BY 2.0",
+   "thumbs": {
+    "img/1798559582540-0.jpg": "img/1798559582540-0-t.jpg",
+    "img/1798559587686-1.jpg": "img/1798559587686-1-t.jpg",
+    "img/1798559593117-2.jpg": "img/1798559593117-2-t.jpg",
+    "img/1798559598747-3.jpg": "img/1798559598747-3-t.jpg",
+    "img/1798559603866-4.jpg": "img/1798559603866-4-t.jpg",
+    "img/1798559609054-5.jpg": "img/1798559609054-5-t.jpg"
+   }
   },
   {
    "id": "side-lowe-hotel",
@@ -1500,13 +2038,21 @@ Object.assign(CONTENT, {
    "stars": 3,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559626845-2.jpg",
+   "imgs": ["img/1798559626845-2.jpg", "img/1798559631286-3.jpg", "img/1798559635670-4.jpg", "img/1798559640136-5.jpg", "img/1798559614038-0.jpg", "img/1798559622509-1.jpg"],
    "price": 0,
    "d": "A small, friendly 3-star all-inclusive hotel offering solid value for budget travelers in Side.",
    "amen": ["Outdoor pool", "Beach shuttle", "Family rooms"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Side, not the hotel (resized and labelled). Wikimedia Commons: Saffron Blaze, CC BY-SA 3.0; K.ristof, CC BY-SA 3.0; Exocetus, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798559614038-0.jpg": "img/1798559614038-0-t.jpg",
+    "img/1798559622509-1.jpg": "img/1798559622509-1-t.jpg",
+    "img/1798559626845-2.jpg": "img/1798559626845-2-t.jpg",
+    "img/1798559631286-3.jpg": "img/1798559631286-3-t.jpg",
+    "img/1798559635670-4.jpg": "img/1798559635670-4-t.jpg",
+    "img/1798559640136-5.jpg": "img/1798559640136-5-t.jpg"
+   }
   },
   {
    "id": "villa-tamara-hotel",
@@ -1515,13 +2061,21 @@ Object.assign(CONTENT, {
    "stars": 3,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559709456-1.jpg",
+   "imgs": ["img/1798559709456-1.jpg", "img/1798559713787-2.jpg", "img/1798559718276-3.jpg", "img/1798559722483-4.jpg", "img/1798559726985-5.jpg", "img/1798559704108-0.jpg"],
    "price": 0,
    "d": "A relaxed, bohemian 3-star boutique hotel set on Kaş's scenic Çukurbağ Peninsula.",
    "amen": ["Infinity pool", "Panoramic sea views", "Peninsula location"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Kaş, not the hotel (resized and labelled). Wikimedia Commons: Tutku Çetinel, CC BY 3.0; Esginmurat, CC BY-SA 4.0; Tugceeakgunn91, CC BY-SA 4.0; Kadı, CC BY 4.0; vshioshvili (Flickr), CC BY-SA 2.0",
+   "thumbs": {
+    "img/1798559704108-0.jpg": "img/1798559704108-0-t.jpg",
+    "img/1798559709456-1.jpg": "img/1798559709456-1-t.jpg",
+    "img/1798559713787-2.jpg": "img/1798559713787-2-t.jpg",
+    "img/1798559718276-3.jpg": "img/1798559718276-3-t.jpg",
+    "img/1798559722483-4.jpg": "img/1798559722483-4-t.jpg",
+    "img/1798559726985-5.jpg": "img/1798559726985-5-t.jpg"
+   }
   },
   {
    "id": "hotel-sonne",
@@ -1530,13 +2084,21 @@ Object.assign(CONTENT, {
    "stars": 3,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559713787-2.jpg",
+   "imgs": ["img/1798559713787-2.jpg", "img/1798559718276-3.jpg", "img/1798559722483-4.jpg", "img/1798559726985-5.jpg", "img/1798559704108-0.jpg", "img/1798559709456-1.jpg"],
    "price": 0,
    "d": "An intimate, stylish 3-star boutique hotel located a short walk from Kaş's marina and cafes.",
    "amen": ["Adults-only", "Rooftop terrace", "Central Kaş harbor"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Kaş, not the hotel (resized and labelled). Wikimedia Commons: Tutku Çetinel, CC BY 3.0; Esginmurat, CC BY-SA 4.0; Tugceeakgunn91, CC BY-SA 4.0; Kadı, CC BY 4.0; vshioshvili (Flickr), CC BY-SA 2.0",
+   "thumbs": {
+    "img/1798559704108-0.jpg": "img/1798559704108-0-t.jpg",
+    "img/1798559709456-1.jpg": "img/1798559709456-1-t.jpg",
+    "img/1798559713787-2.jpg": "img/1798559713787-2-t.jpg",
+    "img/1798559718276-3.jpg": "img/1798559718276-3-t.jpg",
+    "img/1798559722483-4.jpg": "img/1798559722483-4-t.jpg",
+    "img/1798559726985-5.jpg": "img/1798559726985-5-t.jpg"
+   }
   },
   {
    "id": "hideaway-hotel-kas",
@@ -1545,13 +2107,21 @@ Object.assign(CONTENT, {
    "stars": 3,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559718276-3.jpg",
+   "imgs": ["img/1798559718276-3.jpg", "img/1798559722483-4.jpg", "img/1798559726985-5.jpg", "img/1798559704108-0.jpg", "img/1798559709456-1.jpg", "img/1798559713787-2.jpg"],
    "price": 0,
    "d": "A welcoming, family-run 3-star hotel in central Kaş known for its Mediterranean terrace views.",
    "amen": ["Rooftop breakfast", "Sea-view balconies", "Central town"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Kaş, not the hotel (resized and labelled). Wikimedia Commons: Tutku Çetinel, CC BY 3.0; Esginmurat, CC BY-SA 4.0; Tugceeakgunn91, CC BY-SA 4.0; Kadı, CC BY 4.0; vshioshvili (Flickr), CC BY-SA 2.0",
+   "thumbs": {
+    "img/1798559704108-0.jpg": "img/1798559704108-0-t.jpg",
+    "img/1798559709456-1.jpg": "img/1798559709456-1-t.jpg",
+    "img/1798559713787-2.jpg": "img/1798559713787-2-t.jpg",
+    "img/1798559718276-3.jpg": "img/1798559718276-3-t.jpg",
+    "img/1798559722483-4.jpg": "img/1798559722483-4-t.jpg",
+    "img/1798559726985-5.jpg": "img/1798559726985-5-t.jpg"
+   }
   },
   {
    "id": "korsan-ada-hotel",
@@ -1560,13 +2130,21 @@ Object.assign(CONTENT, {
    "stars": 3,
    "e": "🏨",
    "c": "#7be8d6",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559736042-1.jpg",
+   "imgs": ["img/1798559736042-1.jpg", "img/1798559740448-2.jpg", "img/1798559746595-3.jpg", "img/1798559751414-4.jpg", "img/1798559755719-5.jpg", "img/1798559731424-0.jpg"],
    "price": 0,
    "d": "A laid-back, Mediterranean-style 3-star hotel tucked along the rocky shoreline of Kalkan.",
    "amen": ["Seafront swimming platforms", "Gardens", "Quiet bay"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Kalkan, not the hotel (resized and labelled). Wikimedia Commons: Cooty16, CC BY-SA 4.0; Babbsack, CC BY-SA 3.0; Kitkatcrazy, Public domain; Mustafa yumrutaş, CC BY-SA 4.0; Sinan Şahin, CC BY 3.0; Alexey Komarov, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559731424-0.jpg": "img/1798559731424-0-t.jpg",
+    "img/1798559736042-1.jpg": "img/1798559736042-1-t.jpg",
+    "img/1798559740448-2.jpg": "img/1798559740448-2-t.jpg",
+    "img/1798559746595-3.jpg": "img/1798559746595-3-t.jpg",
+    "img/1798559751414-4.jpg": "img/1798559751414-4-t.jpg",
+    "img/1798559755719-5.jpg": "img/1798559755719-5-t.jpg"
+   }
   },
   {
    "id": "mandarin-oriental-bodrum",
@@ -1575,13 +2153,22 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559760417-0.jpg",
+   "imgs": ["img/1798559760417-0.jpg", "img/1798559765601-1.jpg", "img/1798559770520-2.jpg", "img/1798559775184-3.jpg", "img/1798559779829-4.jpg", "img/1798559786363-5.jpg", "img/1798559790805-6.jpg"],
    "price": 0,
    "d": "A sprawling luxury resort in Cennet Koyu (Paradise Bay) offering panoramic Aegean views and private villas.",
    "amen": ["Two private beaches", "Holistic spa", "Multiple pools"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Bodrum, not the hotel (resized and labelled). Wikimedia Commons: Serhio Magpie, CC BY 4.0; Hamdigumus, CC0; Antoloji, CC BY-SA 4.0; Güldem Üstün, CC BY 2.0; CeeGee, CC0; Chris Mitchell, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559760417-0.jpg": "img/1798559760417-0-t.jpg",
+    "img/1798559765601-1.jpg": "img/1798559765601-1-t.jpg",
+    "img/1798559770520-2.jpg": "img/1798559770520-2-t.jpg",
+    "img/1798559775184-3.jpg": "img/1798559775184-3-t.jpg",
+    "img/1798559779829-4.jpg": "img/1798559779829-4-t.jpg",
+    "img/1798559786363-5.jpg": "img/1798559786363-5-t.jpg",
+    "img/1798559790805-6.jpg": "img/1798559790805-6-t.jpg"
+   }
   },
   {
    "id": "amanruya",
@@ -1590,13 +2177,22 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559765601-1.jpg",
+   "imgs": ["img/1798559765601-1.jpg", "img/1798559770520-2.jpg", "img/1798559775184-3.jpg", "img/1798559779829-4.jpg", "img/1798559786363-5.jpg", "img/1798559790805-6.jpg", "img/1798559760417-0.jpg"],
    "price": 0,
    "d": "A secluded, village-style luxury retreat set amid olive groves and pine forests in Göltürkbükü.",
    "amen": ["Private pebble beach", "Marble infinity pool", "Pavilions"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Bodrum, not the hotel (resized and labelled). Wikimedia Commons: Serhio Magpie, CC BY 4.0; Hamdigumus, CC0; Antoloji, CC BY-SA 4.0; Güldem Üstün, CC BY 2.0; CeeGee, CC0; Chris Mitchell, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559760417-0.jpg": "img/1798559760417-0-t.jpg",
+    "img/1798559765601-1.jpg": "img/1798559765601-1-t.jpg",
+    "img/1798559770520-2.jpg": "img/1798559770520-2-t.jpg",
+    "img/1798559775184-3.jpg": "img/1798559775184-3-t.jpg",
+    "img/1798559779829-4.jpg": "img/1798559779829-4-t.jpg",
+    "img/1798559786363-5.jpg": "img/1798559786363-5-t.jpg",
+    "img/1798559790805-6.jpg": "img/1798559790805-6-t.jpg"
+   }
   },
   {
    "id": "the-bodrum-edition",
@@ -1605,13 +2201,20 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559795820-0.jpg",
+   "imgs": ["img/1798559795820-0.jpg", "img/1798559801044-1.jpg", "img/1798559805853-2.jpg", "img/1798559811728-3.jpg", "img/1798559816275-4.jpg"],
    "price": 0,
    "d": "A sleek, contemporary boutique resort in Yalıkavak known for its vibrant beach club and sunset views.",
    "amen": ["Infinity pool", "Beach club", "Spa", "Nightlife"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Yalıkavak, not the hotel (resized and labelled). Wikimedia Commons: Yilmaz Oevuenc from Frankfurt, Germany, CC BY 2.0; Yilmaz Oevuenc from Frankfurt, Germany, CC BY-SA 2.0; Tirebolu, CC BY-SA 4.0; CeeGee, CC0",
+   "thumbs": {
+    "img/1798559795820-0.jpg": "img/1798559795820-0-t.jpg",
+    "img/1798559801044-1.jpg": "img/1798559801044-1-t.jpg",
+    "img/1798559805853-2.jpg": "img/1798559805853-2-t.jpg",
+    "img/1798559811728-3.jpg": "img/1798559811728-3-t.jpg",
+    "img/1798559816275-4.jpg": "img/1798559816275-4-t.jpg"
+   }
   },
   {
    "id": "macakizi-hotel",
@@ -1620,13 +2223,22 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559770520-2.jpg",
+   "imgs": ["img/1798559770520-2.jpg", "img/1798559775184-3.jpg", "img/1798559779829-4.jpg", "img/1798559786363-5.jpg", "img/1798559790805-6.jpg", "img/1798559760417-0.jpg", "img/1798559765601-1.jpg"],
    "price": 0,
    "d": "An iconic luxury hideaway in Türkbükü celebrated for its lively waterfront sun deck and culinary scene.",
    "amen": ["Famous beach deck", "Fine dining", "Boutique spa"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Bodrum, not the hotel (resized and labelled). Wikimedia Commons: Serhio Magpie, CC BY 4.0; Hamdigumus, CC0; Antoloji, CC BY-SA 4.0; Güldem Üstün, CC BY 2.0; CeeGee, CC0; Chris Mitchell, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559760417-0.jpg": "img/1798559760417-0-t.jpg",
+    "img/1798559765601-1.jpg": "img/1798559765601-1-t.jpg",
+    "img/1798559770520-2.jpg": "img/1798559770520-2-t.jpg",
+    "img/1798559775184-3.jpg": "img/1798559775184-3-t.jpg",
+    "img/1798559779829-4.jpg": "img/1798559779829-4-t.jpg",
+    "img/1798559786363-5.jpg": "img/1798559786363-5-t.jpg",
+    "img/1798559790805-6.jpg": "img/1798559790805-6-t.jpg"
+   }
   },
   {
    "id": "caresse-a-luxury-collection-resort-spa",
@@ -1635,13 +2247,22 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559775184-3.jpg",
+   "imgs": ["img/1798559775184-3.jpg", "img/1798559779829-4.jpg", "img/1798559786363-5.jpg", "img/1798559790805-6.jpg", "img/1798559760417-0.jpg", "img/1798559765601-1.jpg", "img/1798559770520-2.jpg"],
    "price": 0,
    "d": "Situated in a quiet bay between Bodrum and Bitez with contemporary rooms and yacht mooring access.",
    "amen": ["Private sandy beach", "Overwater cabanas", "Spa"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Bodrum, not the hotel (resized and labelled). Wikimedia Commons: Serhio Magpie, CC BY 4.0; Hamdigumus, CC0; Antoloji, CC BY-SA 4.0; Güldem Üstün, CC BY 2.0; CeeGee, CC0; Chris Mitchell, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559760417-0.jpg": "img/1798559760417-0-t.jpg",
+    "img/1798559765601-1.jpg": "img/1798559765601-1-t.jpg",
+    "img/1798559770520-2.jpg": "img/1798559770520-2-t.jpg",
+    "img/1798559775184-3.jpg": "img/1798559775184-3-t.jpg",
+    "img/1798559779829-4.jpg": "img/1798559779829-4-t.jpg",
+    "img/1798559786363-5.jpg": "img/1798559786363-5-t.jpg",
+    "img/1798559790805-6.jpg": "img/1798559790805-6-t.jpg"
+   }
   },
   {
    "id": "lujo-hotel-bodrum",
@@ -1650,13 +2271,22 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559779829-4.jpg",
+   "imgs": ["img/1798559779829-4.jpg", "img/1798559786363-5.jpg", "img/1798559790805-6.jpg", "img/1798559760417-0.jpg", "img/1798559765601-1.jpg", "img/1798559770520-2.jpg", "img/1798559775184-3.jpg"],
    "price": 0,
    "d": "An upscale all-inclusive resort in Güvercinlik offering à la carte dining and extensive family facilities.",
    "amen": ["Water park", "Private sandy beach", "Art & joy concept"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Bodrum, not the hotel (resized and labelled). Wikimedia Commons: Serhio Magpie, CC BY 4.0; Hamdigumus, CC0; Antoloji, CC BY-SA 4.0; Güldem Üstün, CC BY 2.0; CeeGee, CC0; Chris Mitchell, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559760417-0.jpg": "img/1798559760417-0-t.jpg",
+    "img/1798559765601-1.jpg": "img/1798559765601-1-t.jpg",
+    "img/1798559770520-2.jpg": "img/1798559770520-2-t.jpg",
+    "img/1798559775184-3.jpg": "img/1798559775184-3-t.jpg",
+    "img/1798559779829-4.jpg": "img/1798559779829-4-t.jpg",
+    "img/1798559786363-5.jpg": "img/1798559786363-5-t.jpg",
+    "img/1798559790805-6.jpg": "img/1798559790805-6-t.jpg"
+   }
   },
   {
    "id": "titanic-luxury-collection-bodrum",
@@ -1665,13 +2295,22 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559786363-5.jpg",
+   "imgs": ["img/1798559786363-5.jpg", "img/1798559790805-6.jpg", "img/1798559760417-0.jpg", "img/1798559765601-1.jpg", "img/1798559770520-2.jpg", "img/1798559775184-3.jpg", "img/1798559779829-4.jpg"],
    "price": 0,
    "d": "Set along a secluded peninsula in Güvercinlik with spacious suites, villas, and ultra-all-inclusive service.",
    "amen": ["Private bay", "Multiple pools", "Kids' club", "Spa"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Bodrum, not the hotel (resized and labelled). Wikimedia Commons: Serhio Magpie, CC BY 4.0; Hamdigumus, CC0; Antoloji, CC BY-SA 4.0; Güldem Üstün, CC BY 2.0; CeeGee, CC0; Chris Mitchell, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559760417-0.jpg": "img/1798559760417-0-t.jpg",
+    "img/1798559765601-1.jpg": "img/1798559765601-1-t.jpg",
+    "img/1798559770520-2.jpg": "img/1798559770520-2-t.jpg",
+    "img/1798559775184-3.jpg": "img/1798559775184-3-t.jpg",
+    "img/1798559779829-4.jpg": "img/1798559779829-4-t.jpg",
+    "img/1798559786363-5.jpg": "img/1798559786363-5-t.jpg",
+    "img/1798559790805-6.jpg": "img/1798559790805-6-t.jpg"
+   }
   },
   {
    "id": "maxx-royal-bodrum-resort",
@@ -1680,13 +2319,22 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559790805-6.jpg",
+   "imgs": ["img/1798559790805-6.jpg", "img/1798559760417-0.jpg", "img/1798559765601-1.jpg", "img/1798559770520-2.jpg", "img/1798559775184-3.jpg", "img/1798559779829-4.jpg", "img/1798559786363-5.jpg"],
    "price": 0,
    "d": "A flagship ultra-luxury resort in Göltürkbükü blending high-end gastronomy, art, and coastal living.",
    "amen": ["Private beach", "Scorpios beach club", "Wellness center"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Bodrum, not the hotel (resized and labelled). Wikimedia Commons: Serhio Magpie, CC BY 4.0; Hamdigumus, CC0; Antoloji, CC BY-SA 4.0; Güldem Üstün, CC BY 2.0; CeeGee, CC0; Chris Mitchell, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559760417-0.jpg": "img/1798559760417-0-t.jpg",
+    "img/1798559765601-1.jpg": "img/1798559765601-1-t.jpg",
+    "img/1798559770520-2.jpg": "img/1798559770520-2-t.jpg",
+    "img/1798559775184-3.jpg": "img/1798559775184-3-t.jpg",
+    "img/1798559779829-4.jpg": "img/1798559779829-4-t.jpg",
+    "img/1798559786363-5.jpg": "img/1798559786363-5-t.jpg",
+    "img/1798559790805-6.jpg": "img/1798559790805-6-t.jpg"
+   }
   },
   {
    "id": "kempinski-hotel-barbaros-bay",
@@ -1695,13 +2343,22 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559760417-0.jpg",
+   "imgs": ["img/1798559760417-0.jpg", "img/1798559765601-1.jpg", "img/1798559770520-2.jpg", "img/1798559775184-3.jpg", "img/1798559779829-4.jpg", "img/1798559786363-5.jpg", "img/1798559790805-6.jpg"],
    "price": 0,
    "d": "Perched on cliffs overlooking Gökova Bay, offering a peaceful retreat away from Bodrum's busier towns.",
    "amen": ["Private Blue Flag bay", "Six Senses Spa", "Infinity pool"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Bodrum, not the hotel (resized and labelled). Wikimedia Commons: Serhio Magpie, CC BY 4.0; Hamdigumus, CC0; Antoloji, CC BY-SA 4.0; Güldem Üstün, CC BY 2.0; CeeGee, CC0; Chris Mitchell, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559760417-0.jpg": "img/1798559760417-0-t.jpg",
+    "img/1798559765601-1.jpg": "img/1798559765601-1-t.jpg",
+    "img/1798559770520-2.jpg": "img/1798559770520-2-t.jpg",
+    "img/1798559775184-3.jpg": "img/1798559775184-3-t.jpg",
+    "img/1798559779829-4.jpg": "img/1798559779829-4-t.jpg",
+    "img/1798559786363-5.jpg": "img/1798559786363-5-t.jpg",
+    "img/1798559790805-6.jpg": "img/1798559790805-6-t.jpg"
+   }
   },
   {
    "id": "susona-bodrum-lxr-hotels-resorts",
@@ -1710,13 +2367,22 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559765601-1.jpg",
+   "imgs": ["img/1798559765601-1.jpg", "img/1798559770520-2.jpg", "img/1798559775184-3.jpg", "img/1798559779829-4.jpg", "img/1798559786363-5.jpg", "img/1798559790805-6.jpg", "img/1798559760417-0.jpg"],
    "price": 0,
    "d": "A modern waterfront property in Torba featuring floor-to-ceiling sea views and private pool suites.",
    "amen": ["Private jetties", "Nikki Beach nearby", "Spa"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Bodrum, not the hotel (resized and labelled). Wikimedia Commons: Serhio Magpie, CC BY 4.0; Hamdigumus, CC0; Antoloji, CC BY-SA 4.0; Güldem Üstün, CC BY 2.0; CeeGee, CC0; Chris Mitchell, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559760417-0.jpg": "img/1798559760417-0-t.jpg",
+    "img/1798559765601-1.jpg": "img/1798559765601-1-t.jpg",
+    "img/1798559770520-2.jpg": "img/1798559770520-2-t.jpg",
+    "img/1798559775184-3.jpg": "img/1798559775184-3-t.jpg",
+    "img/1798559779829-4.jpg": "img/1798559779829-4-t.jpg",
+    "img/1798559786363-5.jpg": "img/1798559786363-5-t.jpg",
+    "img/1798559790805-6.jpg": "img/1798559790805-6-t.jpg"
+   }
   },
   {
    "id": "rixos-premium-bodrum",
@@ -1725,13 +2391,22 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559770520-2.jpg",
+   "imgs": ["img/1798559770520-2.jpg", "img/1798559775184-3.jpg", "img/1798559779829-4.jpg", "img/1798559786363-5.jpg", "img/1798559790805-6.jpg", "img/1798559760417-0.jpg", "img/1798559765601-1.jpg"],
    "price": 0,
    "d": "An all-inclusive resort set on a lush peninsula in Zeytinlikahve with calm, sheltered waters.",
    "amen": ["Private island", "Water sports", "Kids' club", "Spa"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Bodrum, not the hotel (resized and labelled). Wikimedia Commons: Serhio Magpie, CC BY 4.0; Hamdigumus, CC0; Antoloji, CC BY-SA 4.0; Güldem Üstün, CC BY 2.0; CeeGee, CC0; Chris Mitchell, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559760417-0.jpg": "img/1798559760417-0-t.jpg",
+    "img/1798559765601-1.jpg": "img/1798559765601-1-t.jpg",
+    "img/1798559770520-2.jpg": "img/1798559770520-2-t.jpg",
+    "img/1798559775184-3.jpg": "img/1798559775184-3-t.jpg",
+    "img/1798559779829-4.jpg": "img/1798559779829-4-t.jpg",
+    "img/1798559786363-5.jpg": "img/1798559786363-5-t.jpg",
+    "img/1798559790805-6.jpg": "img/1798559790805-6-t.jpg"
+   }
   },
   {
    "id": "vogue-hotel-supreme-bodrum",
@@ -1740,13 +2415,22 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559775184-3.jpg",
+   "imgs": ["img/1798559775184-3.jpg", "img/1798559779829-4.jpg", "img/1798559786363-5.jpg", "img/1798559790805-6.jpg", "img/1798559760417-0.jpg", "img/1798559765601-1.jpg", "img/1798559770520-2.jpg"],
    "price": 0,
    "d": "A family-focused all-inclusive resort in Torba packed with water slides and entertainment.",
    "amen": ["Large aquapark", "Candyland theme park", "Private beach"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Bodrum, not the hotel (resized and labelled). Wikimedia Commons: Serhio Magpie, CC BY 4.0; Hamdigumus, CC0; Antoloji, CC BY-SA 4.0; Güldem Üstün, CC BY 2.0; CeeGee, CC0; Chris Mitchell, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559760417-0.jpg": "img/1798559760417-0-t.jpg",
+    "img/1798559765601-1.jpg": "img/1798559765601-1-t.jpg",
+    "img/1798559770520-2.jpg": "img/1798559770520-2-t.jpg",
+    "img/1798559775184-3.jpg": "img/1798559775184-3-t.jpg",
+    "img/1798559779829-4.jpg": "img/1798559779829-4-t.jpg",
+    "img/1798559786363-5.jpg": "img/1798559786363-5-t.jpg",
+    "img/1798559790805-6.jpg": "img/1798559790805-6-t.jpg"
+   }
   },
   {
    "id": "six-senses-kaplankaya",
@@ -1755,13 +2439,22 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559779829-4.jpg",
+   "imgs": ["img/1798559779829-4.jpg", "img/1798559786363-5.jpg", "img/1798559790805-6.jpg", "img/1798559760417-0.jpg", "img/1798559765601-1.jpg", "img/1798559770520-2.jpg", "img/1798559775184-3.jpg"],
    "price": 0,
    "d": "Located north of Bodrum in Milas, focused on holistic wellness, sustainability, and coastal seclusion.",
    "amen": ["Massive wellness spa", "Three private beaches", "Helipad"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Bodrum, not the hotel (resized and labelled). Wikimedia Commons: Serhio Magpie, CC BY 4.0; Hamdigumus, CC0; Antoloji, CC BY-SA 4.0; Güldem Üstün, CC BY 2.0; CeeGee, CC0; Chris Mitchell, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559760417-0.jpg": "img/1798559760417-0-t.jpg",
+    "img/1798559765601-1.jpg": "img/1798559765601-1-t.jpg",
+    "img/1798559770520-2.jpg": "img/1798559770520-2-t.jpg",
+    "img/1798559775184-3.jpg": "img/1798559775184-3-t.jpg",
+    "img/1798559779829-4.jpg": "img/1798559779829-4-t.jpg",
+    "img/1798559786363-5.jpg": "img/1798559786363-5-t.jpg",
+    "img/1798559790805-6.jpg": "img/1798559790805-6-t.jpg"
+   }
   },
   {
    "id": "mett-hotel-beach-resort-bodrum",
@@ -1770,13 +2463,22 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559786363-5.jpg",
+   "imgs": ["img/1798559786363-5.jpg", "img/1798559790805-6.jpg", "img/1798559760417-0.jpg", "img/1798559765601-1.jpg", "img/1798559770520-2.jpg", "img/1798559775184-3.jpg", "img/1798559779829-4.jpg"],
    "price": 0,
    "d": "A laid-back, lifestyle-oriented resort in Haremtan Cove close to Bodrum Marina and town center.",
    "amen": ["Beach club", "Outdoor pool", "Spa", "Mediterranean dining"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Bodrum, not the hotel (resized and labelled). Wikimedia Commons: Serhio Magpie, CC BY 4.0; Hamdigumus, CC0; Antoloji, CC BY-SA 4.0; Güldem Üstün, CC BY 2.0; CeeGee, CC0; Chris Mitchell, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559760417-0.jpg": "img/1798559760417-0-t.jpg",
+    "img/1798559765601-1.jpg": "img/1798559765601-1-t.jpg",
+    "img/1798559770520-2.jpg": "img/1798559770520-2-t.jpg",
+    "img/1798559775184-3.jpg": "img/1798559775184-3-t.jpg",
+    "img/1798559779829-4.jpg": "img/1798559779829-4-t.jpg",
+    "img/1798559786363-5.jpg": "img/1798559786363-5-t.jpg",
+    "img/1798559790805-6.jpg": "img/1798559790805-6-t.jpg"
+   }
   },
   {
    "id": "allium-bodrum-resort-spa",
@@ -1785,13 +2487,20 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559801044-1.jpg",
+   "imgs": ["img/1798559801044-1.jpg", "img/1798559805853-2.jpg", "img/1798559811728-3.jpg", "img/1798559816275-4.jpg", "img/1798559795820-0.jpg"],
    "price": 0,
    "d": "An intimate, adults-oriented luxury boutique hotel in Yalıkavak with sunset views over the Greek islands.",
    "amen": ["Infinity pool", "Private beach deck", "Boutique spa"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Yalıkavak, not the hotel (resized and labelled). Wikimedia Commons: Yilmaz Oevuenc from Frankfurt, Germany, CC BY 2.0; Yilmaz Oevuenc from Frankfurt, Germany, CC BY-SA 2.0; Tirebolu, CC BY-SA 4.0; CeeGee, CC0",
+   "thumbs": {
+    "img/1798559795820-0.jpg": "img/1798559795820-0-t.jpg",
+    "img/1798559801044-1.jpg": "img/1798559801044-1-t.jpg",
+    "img/1798559805853-2.jpg": "img/1798559805853-2-t.jpg",
+    "img/1798559811728-3.jpg": "img/1798559811728-3-t.jpg",
+    "img/1798559816275-4.jpg": "img/1798559816275-4-t.jpg"
+   }
   },
   {
    "id": "the-marmara-bodrum",
@@ -1800,13 +2509,22 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559790805-6.jpg",
+   "imgs": ["img/1798559790805-6.jpg", "img/1798559760417-0.jpg", "img/1798559765601-1.jpg", "img/1798559770520-2.jpg", "img/1798559775184-3.jpg", "img/1798559779829-4.jpg", "img/1798559786363-5.jpg"],
    "price": 0,
    "d": "An adults-only boutique hotel perched on a hill overlooking Bodrum Castle and Kos Island.",
    "amen": ["Panoramic hilltop pool", "Spa", "Art collection"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Bodrum, not the hotel (resized and labelled). Wikimedia Commons: Serhio Magpie, CC BY 4.0; Hamdigumus, CC0; Antoloji, CC BY-SA 4.0; Güldem Üstün, CC BY 2.0; CeeGee, CC0; Chris Mitchell, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559760417-0.jpg": "img/1798559760417-0-t.jpg",
+    "img/1798559765601-1.jpg": "img/1798559765601-1-t.jpg",
+    "img/1798559770520-2.jpg": "img/1798559770520-2-t.jpg",
+    "img/1798559775184-3.jpg": "img/1798559775184-3-t.jpg",
+    "img/1798559779829-4.jpg": "img/1798559779829-4-t.jpg",
+    "img/1798559786363-5.jpg": "img/1798559786363-5-t.jpg",
+    "img/1798559790805-6.jpg": "img/1798559790805-6-t.jpg"
+   }
   },
   {
    "id": "swissotel-resort-spa-cesme",
@@ -1815,13 +2533,20 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559820873-0.jpg",
+   "imgs": ["img/1798559820873-0.jpg", "img/1798559825929-1.jpg", "img/1798559831511-2.jpg", "img/1798559835595-3.jpg", "img/1798559840793-4.jpg"],
    "price": 0,
    "d": "Situated on Ilıca Beach in Çeşme, famous for its shallow, turquoise thermal-fed waters.",
    "amen": ["Thermal spa pools", "Private beach", "Windsurf access"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Çeşme, not the hotel (resized and labelled). Wikimedia Commons: Bir_Ege_Hikayesi, CC BY 3.0; mertaydogdu, CC BY 3.0",
+   "thumbs": {
+    "img/1798559820873-0.jpg": "img/1798559820873-0-t.jpg",
+    "img/1798559825929-1.jpg": "img/1798559825929-1-t.jpg",
+    "img/1798559831511-2.jpg": "img/1798559831511-2-t.jpg",
+    "img/1798559835595-3.jpg": "img/1798559835595-3-t.jpg",
+    "img/1798559840793-4.jpg": "img/1798559840793-4-t.jpg"
+   }
   },
   {
    "id": "reges-a-luxury-collection-resort-spa-cesme",
@@ -1830,13 +2555,20 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559825929-1.jpg",
+   "imgs": ["img/1798559825929-1.jpg", "img/1798559831511-2.jpg", "img/1798559835595-3.jpg", "img/1798559840793-4.jpg", "img/1798559820873-0.jpg"],
    "price": 0,
    "d": "An upscale coastal resort in Çeşme offering refined rooms and easy access to Alaçatı.",
    "amen": ["Sea-view pools", "Private beach", "Full-service spa"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Çeşme, not the hotel (resized and labelled). Wikimedia Commons: Bir_Ege_Hikayesi, CC BY 3.0; mertaydogdu, CC BY 3.0",
+   "thumbs": {
+    "img/1798559820873-0.jpg": "img/1798559820873-0-t.jpg",
+    "img/1798559825929-1.jpg": "img/1798559825929-1-t.jpg",
+    "img/1798559831511-2.jpg": "img/1798559831511-2-t.jpg",
+    "img/1798559835595-3.jpg": "img/1798559835595-3-t.jpg",
+    "img/1798559840793-4.jpg": "img/1798559840793-4-t.jpg"
+   }
   },
   {
    "id": "biblos-resort-alacati",
@@ -1845,13 +2577,20 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559845321-0.jpg",
+   "imgs": ["img/1798559845321-0.jpg", "img/1798559849798-1.jpg", "img/1798559855701-2.jpg", "img/1798559860741-3.jpg", "img/1798559865691-4.jpg"],
    "price": 0,
    "d": "A stylish beachfront resort near Alaçatı catering to wellness travelers and water sports enthusiasts.",
    "amen": ["Thermal spa", "Private beach", "Windsurfing school"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Alaçatı, not the hotel (resized, labelled, some cropped). Wikimedia Commons: OscarKosy, Public domain; Bir_Ege_Hikayesi, CC BY 3.0; Kadı, CC BY-SA 4.0; bynyalcin, CC BY 3.0",
+   "thumbs": {
+    "img/1798559845321-0.jpg": "img/1798559845321-0-t.jpg",
+    "img/1798559849798-1.jpg": "img/1798559849798-1-t.jpg",
+    "img/1798559855701-2.jpg": "img/1798559855701-2-t.jpg",
+    "img/1798559860741-3.jpg": "img/1798559860741-3-t.jpg",
+    "img/1798559865691-4.jpg": "img/1798559865691-4-t.jpg"
+   }
   },
   {
    "id": "grand-hyatt-izmir-istinyepark",
@@ -1860,13 +2599,21 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559870351-0.jpg",
+   "imgs": ["img/1798559870351-0.jpg", "img/1798559874651-1.jpg", "img/1798559879113-2.jpg", "img/1798559883851-3.jpg", "img/1798559890270-4.jpg", "img/1798559895266-5.jpg"],
    "price": 0,
    "d": "A modern urban luxury hotel in İzmir's Balçova district overlooking the Gulf of İzmir.",
    "amen": ["Outdoor pool", "Spa", "Direct mall access", "Sea views"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of İzmir, not the hotel (resized and labelled). Wikimedia Commons: Ferit BAYCUMAN, CC BY-SA 4.0; 1508857, CC0; HALUK COMERTEL, CC BY 3.0; Bernard Gagnon, CC BY-SA 3.0; Maarten Sepp, CC BY-SA 3.0; Gargarapalvin, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559870351-0.jpg": "img/1798559870351-0-t.jpg",
+    "img/1798559874651-1.jpg": "img/1798559874651-1-t.jpg",
+    "img/1798559879113-2.jpg": "img/1798559879113-2-t.jpg",
+    "img/1798559883851-3.jpg": "img/1798559883851-3-t.jpg",
+    "img/1798559890270-4.jpg": "img/1798559890270-4-t.jpg",
+    "img/1798559895266-5.jpg": "img/1798559895266-5-t.jpg"
+   }
   },
   {
    "id": "d-maris-bay",
@@ -1875,13 +2622,20 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559901302-0.jpg",
+   "imgs": ["img/1798559901302-0.jpg", "img/1798559905919-1.jpg", "img/1798559910565-2.jpg", "img/1798559917160-3.jpg", "img/1798559922045-4.jpg"],
    "price": 0,
    "d": "Tucked into a nature reserve on the Datça Peninsula with dramatic mountain-meets-sea scenery.",
    "amen": ["Five private beaches", "Water sports", "Luxury dining"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Datça, not the hotel (resized and labelled). Wikimedia Commons: Semih Ekinci, CC BY-SA 3.0; Abdullah kıyga, CC BY 3.0; Christian1311, CC BY-SA 4.0; Dostonunsakali, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559901302-0.jpg": "img/1798559901302-0-t.jpg",
+    "img/1798559905919-1.jpg": "img/1798559905919-1-t.jpg",
+    "img/1798559910565-2.jpg": "img/1798559910565-2-t.jpg",
+    "img/1798559917160-3.jpg": "img/1798559917160-3-t.jpg",
+    "img/1798559922045-4.jpg": "img/1798559922045-4-t.jpg"
+   }
   },
   {
    "id": "hillside-beach-club",
@@ -1890,13 +2644,20 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559926358-0.jpg",
+   "imgs": ["img/1798559926358-0.jpg", "img/1798559932936-1.jpg", "img/1798559937522-2.jpg", "img/1798559944703-3.jpg", "img/1798559949105-4.jpg"],
    "price": 0,
    "d": "A renowned resort near Fethiye surrounded by pine forests with an active, activity-rich atmosphere.",
    "amen": ["Private Kalemya Bay", "Adults-only beaches", "Water sports"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Fethiye, not the hotel (resized and labelled). Wikimedia Commons: Nikodem Nijaki, CC BY-SA 3.0; Selçuk AKBAŞ, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798559926358-0.jpg": "img/1798559926358-0-t.jpg",
+    "img/1798559932936-1.jpg": "img/1798559932936-1-t.jpg",
+    "img/1798559937522-2.jpg": "img/1798559937522-2-t.jpg",
+    "img/1798559944703-3.jpg": "img/1798559944703-3-t.jpg",
+    "img/1798559949105-4.jpg": "img/1798559949105-4-t.jpg"
+   }
   },
   {
    "id": "liberty-lykia",
@@ -1905,13 +2666,21 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559955264-0.jpg",
+   "imgs": ["img/1798559955264-0.jpg", "img/1798559959922-1.jpg", "img/1798559965419-2.jpg", "img/1798559970220-3.jpg", "img/1798559974998-4.jpg", "img/1798559979863-5.jpg"],
    "price": 0,
    "d": "A massive family-friendly resort set at the foot of Babadağ Mountain near Ölüdeniz.",
    "amen": ["Extensive pools", "Kids' paradise", "Private beach", "Golf"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Ölüdeniz, not the hotel (resized and labelled). Wikimedia Commons: Dan Taylor, CC BY 2.0; Hsuparneeuq, CC BY-SA 4.0; Kaan Yavuz, CC BY-SA 4.0; Sean Glossop, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559955264-0.jpg": "img/1798559955264-0-t.jpg",
+    "img/1798559959922-1.jpg": "img/1798559959922-1-t.jpg",
+    "img/1798559965419-2.jpg": "img/1798559965419-2-t.jpg",
+    "img/1798559970220-3.jpg": "img/1798559970220-3-t.jpg",
+    "img/1798559974998-4.jpg": "img/1798559974998-4-t.jpg",
+    "img/1798559979863-5.jpg": "img/1798559979863-5-t.jpg"
+   }
   },
   {
    "id": "club-hotel-letoonia",
@@ -1920,13 +2689,20 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559932936-1.jpg",
+   "imgs": ["img/1798559932936-1.jpg", "img/1798559937522-2.jpg", "img/1798559944703-3.jpg", "img/1798559949105-4.jpg", "img/1798559926358-0.jpg"],
    "price": 0,
    "d": "Occupying a lush private peninsula in Fethiye with panoramic views of the town and marina.",
    "amen": ["Private peninsula", "Three beaches", "Water slides"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Fethiye, not the hotel (resized and labelled). Wikimedia Commons: Nikodem Nijaki, CC BY-SA 3.0; Selçuk AKBAŞ, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798559926358-0.jpg": "img/1798559926358-0-t.jpg",
+    "img/1798559932936-1.jpg": "img/1798559932936-1-t.jpg",
+    "img/1798559937522-2.jpg": "img/1798559937522-2-t.jpg",
+    "img/1798559944703-3.jpg": "img/1798559944703-3-t.jpg",
+    "img/1798559949105-4.jpg": "img/1798559949105-4-t.jpg"
+   }
   },
   {
    "id": "alavya-hotel",
@@ -1935,13 +2711,20 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559849798-1.jpg",
+   "imgs": ["img/1798559849798-1.jpg", "img/1798559855701-2.jpg", "img/1798559860741-3.jpg", "img/1798559865691-4.jpg", "img/1798559845321-0.jpg"],
    "price": 0,
    "d": "A charming collection of restored stone houses in the heart of Alaçatı's cobblestone streets.",
    "amen": ["Courtyard pool", "Yoga studio", "Artisan bakery"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Alaçatı, not the hotel (resized, labelled, some cropped). Wikimedia Commons: OscarKosy, Public domain; Bir_Ege_Hikayesi, CC BY 3.0; Kadı, CC BY-SA 4.0; bynyalcin, CC BY 3.0",
+   "thumbs": {
+    "img/1798559845321-0.jpg": "img/1798559845321-0-t.jpg",
+    "img/1798559849798-1.jpg": "img/1798559849798-1-t.jpg",
+    "img/1798559855701-2.jpg": "img/1798559855701-2-t.jpg",
+    "img/1798559860741-3.jpg": "img/1798559860741-3-t.jpg",
+    "img/1798559865691-4.jpg": "img/1798559865691-4-t.jpg"
+   }
   },
   {
    "id": "el-vino-hotel-suites",
@@ -1950,13 +2733,22 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559760417-0.jpg",
+   "imgs": ["img/1798559760417-0.jpg", "img/1798559765601-1.jpg", "img/1798559770520-2.jpg", "img/1798559775184-3.jpg", "img/1798559779829-4.jpg", "img/1798559786363-5.jpg", "img/1798559790805-6.jpg"],
    "price": 0,
    "d": "A romantic, wine-focused boutique hotel tucked into a quiet hillside in Bodrum town.",
    "amen": ["Rooftop vineyard restaurant", "Outdoor pool", "Castle views"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Bodrum, not the hotel (resized and labelled). Wikimedia Commons: Serhio Magpie, CC BY 4.0; Hamdigumus, CC0; Antoloji, CC BY-SA 4.0; Güldem Üstün, CC BY 2.0; CeeGee, CC0; Chris Mitchell, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559760417-0.jpg": "img/1798559760417-0-t.jpg",
+    "img/1798559765601-1.jpg": "img/1798559765601-1-t.jpg",
+    "img/1798559770520-2.jpg": "img/1798559770520-2-t.jpg",
+    "img/1798559775184-3.jpg": "img/1798559775184-3-t.jpg",
+    "img/1798559779829-4.jpg": "img/1798559779829-4-t.jpg",
+    "img/1798559786363-5.jpg": "img/1798559786363-5-t.jpg",
+    "img/1798559790805-6.jpg": "img/1798559790805-6-t.jpg"
+   }
   },
   {
    "id": "costa-maya-bodrum",
@@ -1965,13 +2757,22 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559765601-1.jpg",
+   "imgs": ["img/1798559765601-1.jpg", "img/1798559770520-2.jpg", "img/1798559775184-3.jpg", "img/1798559779829-4.jpg", "img/1798559786363-5.jpg", "img/1798559790805-6.jpg", "img/1798559760417-0.jpg"],
    "price": 0,
    "d": "A clean, contemporary 4-star boutique hotel within walking distance of Bodrum Marina and beaches.",
    "amen": ["Outdoor pool", "Central town location", "Modern rooms"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Bodrum, not the hotel (resized and labelled). Wikimedia Commons: Serhio Magpie, CC BY 4.0; Hamdigumus, CC0; Antoloji, CC BY-SA 4.0; Güldem Üstün, CC BY 2.0; CeeGee, CC0; Chris Mitchell, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559760417-0.jpg": "img/1798559760417-0-t.jpg",
+    "img/1798559765601-1.jpg": "img/1798559765601-1-t.jpg",
+    "img/1798559770520-2.jpg": "img/1798559770520-2-t.jpg",
+    "img/1798559775184-3.jpg": "img/1798559775184-3-t.jpg",
+    "img/1798559779829-4.jpg": "img/1798559779829-4-t.jpg",
+    "img/1798559786363-5.jpg": "img/1798559786363-5-t.jpg",
+    "img/1798559790805-6.jpg": "img/1798559790805-6-t.jpg"
+   }
   },
   {
    "id": "manastir-hotel-suites",
@@ -1980,13 +2781,22 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559770520-2.jpg",
+   "imgs": ["img/1798559770520-2.jpg", "img/1798559775184-3.jpg", "img/1798559779829-4.jpg", "img/1798559786363-5.jpg", "img/1798559790805-6.jpg", "img/1798559760417-0.jpg", "img/1798559765601-1.jpg"],
    "price": 0,
    "d": "Perched on a hill above Bodrum Bay, offering sweeping views over the castle and Aegean Sea.",
    "amen": ["Panoramic bay views", "Outdoor pool", "Terraced gardens"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Bodrum, not the hotel (resized and labelled). Wikimedia Commons: Serhio Magpie, CC BY 4.0; Hamdigumus, CC0; Antoloji, CC BY-SA 4.0; Güldem Üstün, CC BY 2.0; CeeGee, CC0; Chris Mitchell, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559760417-0.jpg": "img/1798559760417-0-t.jpg",
+    "img/1798559765601-1.jpg": "img/1798559765601-1-t.jpg",
+    "img/1798559770520-2.jpg": "img/1798559770520-2-t.jpg",
+    "img/1798559775184-3.jpg": "img/1798559775184-3-t.jpg",
+    "img/1798559779829-4.jpg": "img/1798559779829-4-t.jpg",
+    "img/1798559786363-5.jpg": "img/1798559786363-5-t.jpg",
+    "img/1798559790805-6.jpg": "img/1798559790805-6-t.jpg"
+   }
   },
   {
    "id": "marina-vista-bodrum",
@@ -1995,13 +2805,22 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559775184-3.jpg",
+   "imgs": ["img/1798559775184-3.jpg", "img/1798559779829-4.jpg", "img/1798559786363-5.jpg", "img/1798559790805-6.jpg", "img/1798559760417-0.jpg", "img/1798559765601-1.jpg", "img/1798559770520-2.jpg"],
    "price": 0,
    "d": "A convenient, full-service 4-star hotel ideal for travelers looking to explore the town on foot.",
    "amen": ["Outdoor pool", "Sauna", "Across from Bodrum Marina"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Bodrum, not the hotel (resized and labelled). Wikimedia Commons: Serhio Magpie, CC BY 4.0; Hamdigumus, CC0; Antoloji, CC BY-SA 4.0; Güldem Üstün, CC BY 2.0; CeeGee, CC0; Chris Mitchell, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559760417-0.jpg": "img/1798559760417-0-t.jpg",
+    "img/1798559765601-1.jpg": "img/1798559765601-1-t.jpg",
+    "img/1798559770520-2.jpg": "img/1798559770520-2-t.jpg",
+    "img/1798559775184-3.jpg": "img/1798559775184-3-t.jpg",
+    "img/1798559779829-4.jpg": "img/1798559779829-4-t.jpg",
+    "img/1798559786363-5.jpg": "img/1798559786363-5-t.jpg",
+    "img/1798559790805-6.jpg": "img/1798559790805-6-t.jpg"
+   }
   },
   {
    "id": "parkim-ayaz-hotel",
@@ -2010,13 +2829,22 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559779829-4.jpg",
+   "imgs": ["img/1798559779829-4.jpg", "img/1798559786363-5.jpg", "img/1798559790805-6.jpg", "img/1798559760417-0.jpg", "img/1798559765601-1.jpg", "img/1798559770520-2.jpg", "img/1798559775184-3.jpg"],
    "price": 0,
    "d": "A lively, family-friendly 4-star beachfront resort situated right on Gümbet Bay near Bodrum.",
    "amen": ["Direct sandy beach", "Water slides", "Beachfront dining"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Bodrum, not the hotel (resized and labelled). Wikimedia Commons: Serhio Magpie, CC BY 4.0; Hamdigumus, CC0; Antoloji, CC BY-SA 4.0; Güldem Üstün, CC BY 2.0; CeeGee, CC0; Chris Mitchell, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559760417-0.jpg": "img/1798559760417-0-t.jpg",
+    "img/1798559765601-1.jpg": "img/1798559765601-1-t.jpg",
+    "img/1798559770520-2.jpg": "img/1798559770520-2-t.jpg",
+    "img/1798559775184-3.jpg": "img/1798559775184-3-t.jpg",
+    "img/1798559779829-4.jpg": "img/1798559779829-4-t.jpg",
+    "img/1798559786363-5.jpg": "img/1798559786363-5-t.jpg",
+    "img/1798559790805-6.jpg": "img/1798559790805-6-t.jpg"
+   }
   },
   {
    "id": "bodrum-bay-resort-4-star",
@@ -2025,13 +2853,22 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559786363-5.jpg",
+   "imgs": ["img/1798559786363-5.jpg", "img/1798559790805-6.jpg", "img/1798559760417-0.jpg", "img/1798559765601-1.jpg", "img/1798559770520-2.jpg", "img/1798559775184-3.jpg", "img/1798559779829-4.jpg"],
    "price": 0,
    "d": "Set on a peninsula between Bodrum and Gümbet with dramatic views over the Aegean coastline.",
    "amen": ["Infinity pool", "Cliffside sea access", "Adults-only"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Bodrum, not the hotel (resized and labelled). Wikimedia Commons: Serhio Magpie, CC BY 4.0; Hamdigumus, CC0; Antoloji, CC BY-SA 4.0; Güldem Üstün, CC BY 2.0; CeeGee, CC0; Chris Mitchell, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559760417-0.jpg": "img/1798559760417-0-t.jpg",
+    "img/1798559765601-1.jpg": "img/1798559765601-1-t.jpg",
+    "img/1798559770520-2.jpg": "img/1798559770520-2-t.jpg",
+    "img/1798559775184-3.jpg": "img/1798559775184-3-t.jpg",
+    "img/1798559779829-4.jpg": "img/1798559779829-4-t.jpg",
+    "img/1798559786363-5.jpg": "img/1798559786363-5-t.jpg",
+    "img/1798559790805-6.jpg": "img/1798559790805-6-t.jpg"
+   }
   },
   {
    "id": "alacati-kapari-hotel",
@@ -2040,13 +2877,20 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559855701-2.jpg",
+   "imgs": ["img/1798559855701-2.jpg", "img/1798559860741-3.jpg", "img/1798559865691-4.jpg", "img/1798559845321-0.jpg", "img/1798559849798-1.jpg"],
    "price": 0,
    "d": "A charming, traditional stone boutique hotel located in a quiet corner of Alaçatı.",
    "amen": ["Stone architecture", "Courtyard pool", "Organic breakfast"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Alaçatı, not the hotel (resized, labelled, some cropped). Wikimedia Commons: OscarKosy, Public domain; Bir_Ege_Hikayesi, CC BY 3.0; Kadı, CC BY-SA 4.0; bynyalcin, CC BY 3.0",
+   "thumbs": {
+    "img/1798559845321-0.jpg": "img/1798559845321-0-t.jpg",
+    "img/1798559849798-1.jpg": "img/1798559849798-1-t.jpg",
+    "img/1798559855701-2.jpg": "img/1798559855701-2-t.jpg",
+    "img/1798559860741-3.jpg": "img/1798559860741-3-t.jpg",
+    "img/1798559865691-4.jpg": "img/1798559865691-4-t.jpg"
+   }
   },
   {
    "id": "ilica-hotel-spa-wellness-4-star-boutique-wing",
@@ -2055,13 +2899,20 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559831511-2.jpg",
+   "imgs": ["img/1798559831511-2.jpg", "img/1798559835595-3.jpg", "img/1798559840793-4.jpg", "img/1798559820873-0.jpg", "img/1798559825929-1.jpg"],
    "price": 0,
    "d": "Offers comfortable mid-range accommodations near Çeşme's famous thermal spring waters and sandy beach.",
    "amen": ["Thermal water access", "Beach proximity", "Spa"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Çeşme, not the hotel (resized and labelled). Wikimedia Commons: Bir_Ege_Hikayesi, CC BY 3.0; mertaydogdu, CC BY 3.0",
+   "thumbs": {
+    "img/1798559820873-0.jpg": "img/1798559820873-0-t.jpg",
+    "img/1798559825929-1.jpg": "img/1798559825929-1-t.jpg",
+    "img/1798559831511-2.jpg": "img/1798559831511-2-t.jpg",
+    "img/1798559835595-3.jpg": "img/1798559835595-3-t.jpg",
+    "img/1798559840793-4.jpg": "img/1798559840793-4-t.jpg"
+   }
   },
   {
    "id": "yacht-classic-hotel",
@@ -2070,13 +2921,20 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559937522-2.jpg",
+   "imgs": ["img/1798559937522-2.jpg", "img/1798559944703-3.jpg", "img/1798559949105-4.jpg", "img/1798559926358-0.jpg", "img/1798559932936-1.jpg"],
    "price": 0,
    "d": "A stylish, nautical-themed 4-star boutique hotel set directly on Fethiye's yacht harbor.",
    "amen": ["Waterfront pool", "Marina views", "Boutique spa"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Fethiye, not the hotel (resized and labelled). Wikimedia Commons: Nikodem Nijaki, CC BY-SA 3.0; Selçuk AKBAŞ, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798559926358-0.jpg": "img/1798559926358-0-t.jpg",
+    "img/1798559932936-1.jpg": "img/1798559932936-1-t.jpg",
+    "img/1798559937522-2.jpg": "img/1798559937522-2-t.jpg",
+    "img/1798559944703-3.jpg": "img/1798559944703-3-t.jpg",
+    "img/1798559949105-4.jpg": "img/1798559949105-4-t.jpg"
+   }
   },
   {
    "id": "yacht-boheme-hotel",
@@ -2085,13 +2943,20 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559944703-3.jpg",
+   "imgs": ["img/1798559944703-3.jpg", "img/1798559949105-4.jpg", "img/1798559926358-0.jpg", "img/1798559932936-1.jpg", "img/1798559937522-2.jpg"],
    "price": 0,
    "d": "A vibrant, design-forward 4-star boutique hotel overlooking the marina in Fethiye.",
    "amen": ["Adults-only", "Colorful bohemian decor", "Outdoor pool"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Fethiye, not the hotel (resized and labelled). Wikimedia Commons: Nikodem Nijaki, CC BY-SA 3.0; Selçuk AKBAŞ, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798559926358-0.jpg": "img/1798559926358-0-t.jpg",
+    "img/1798559932936-1.jpg": "img/1798559932936-1-t.jpg",
+    "img/1798559937522-2.jpg": "img/1798559937522-2-t.jpg",
+    "img/1798559944703-3.jpg": "img/1798559944703-3-t.jpg",
+    "img/1798559949105-4.jpg": "img/1798559949105-4-t.jpg"
+   }
   },
   {
    "id": "hotel-unique",
@@ -2100,13 +2965,20 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559949105-4.jpg",
+   "imgs": ["img/1798559949105-4.jpg", "img/1798559926358-0.jpg", "img/1798559932936-1.jpg", "img/1798559937522-2.jpg", "img/1798559944703-3.jpg"],
    "price": 0,
    "d": "A chic, hillside 4-star boutique hotel in Fethiye known for sunset views over the harbor.",
    "amen": ["Adults-only", "Panoramic bay views", "Rooftop bar"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Fethiye, not the hotel (resized and labelled). Wikimedia Commons: Nikodem Nijaki, CC BY-SA 3.0; Selçuk AKBAŞ, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798559926358-0.jpg": "img/1798559926358-0-t.jpg",
+    "img/1798559932936-1.jpg": "img/1798559932936-1-t.jpg",
+    "img/1798559937522-2.jpg": "img/1798559937522-2-t.jpg",
+    "img/1798559944703-3.jpg": "img/1798559944703-3-t.jpg",
+    "img/1798559949105-4.jpg": "img/1798559949105-4-t.jpg"
+   }
   },
   {
    "id": "belcekiz-beach-club-4-star",
@@ -2115,13 +2987,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559959922-1.jpg",
+   "imgs": ["img/1798559959922-1.jpg", "img/1798559965419-2.jpg", "img/1798559970220-3.jpg", "img/1798559974998-4.jpg", "img/1798559979863-5.jpg", "img/1798559955264-0.jpg"],
    "price": 0,
    "d": "Located right across from Ölüdeniz's famous Blue Lagoon beach promenade with lush grounds.",
    "amen": ["Steps from Ölüdeniz Beach", "Multiple pools", "Gardens"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Ölüdeniz, not the hotel (resized and labelled). Wikimedia Commons: Dan Taylor, CC BY 2.0; Hsuparneeuq, CC BY-SA 4.0; Kaan Yavuz, CC BY-SA 4.0; Sean Glossop, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559955264-0.jpg": "img/1798559955264-0-t.jpg",
+    "img/1798559959922-1.jpg": "img/1798559959922-1-t.jpg",
+    "img/1798559965419-2.jpg": "img/1798559965419-2-t.jpg",
+    "img/1798559970220-3.jpg": "img/1798559970220-3-t.jpg",
+    "img/1798559974998-4.jpg": "img/1798559974998-4-t.jpg",
+    "img/1798559979863-5.jpg": "img/1798559979863-5-t.jpg"
+   }
   },
   {
    "id": "oyster-residences",
@@ -2130,13 +3010,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559965419-2.jpg",
+   "imgs": ["img/1798559965419-2.jpg", "img/1798559970220-3.jpg", "img/1798559974998-4.jpg", "img/1798559979863-5.jpg", "img/1798559955264-0.jpg", "img/1798559959922-1.jpg"],
    "price": 0,
    "d": "An intimate, upscale 4-star boutique stay situated directly along Ölüdeniz's pebble beach.",
    "amen": ["Adults-only", "Beachfront access", "Courtyard pool"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Ölüdeniz, not the hotel (resized and labelled). Wikimedia Commons: Dan Taylor, CC BY 2.0; Hsuparneeuq, CC BY-SA 4.0; Kaan Yavuz, CC BY-SA 4.0; Sean Glossop, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559955264-0.jpg": "img/1798559955264-0-t.jpg",
+    "img/1798559959922-1.jpg": "img/1798559959922-1-t.jpg",
+    "img/1798559965419-2.jpg": "img/1798559965419-2-t.jpg",
+    "img/1798559970220-3.jpg": "img/1798559970220-3-t.jpg",
+    "img/1798559974998-4.jpg": "img/1798559974998-4-t.jpg",
+    "img/1798559979863-5.jpg": "img/1798559979863-5-t.jpg"
+   }
   },
   {
    "id": "dalyan-resort",
@@ -2145,13 +3033,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559984092-0.jpg",
+   "imgs": ["img/1798559984092-0.jpg", "img/1798559989183-1.jpg", "img/1798559993734-2.jpg", "img/1798559998268-3.jpg", "img/1798560002741-4.jpg", "img/1798560007405-5.jpg"],
    "price": 0,
    "d": "Set along the peaceful Dalyan River with direct views of ancient cliffside tombs across the water.",
    "amen": ["Riverside pool", "Views of Lycian rock tombs", "Spa"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Dalyan, not the hotel (resized and labelled). Wikimedia Commons: jako jet, CC BY-SA 3.0; ilknrern, CC BY-SA 4.0; Kenanwiki0, CC BY-SA 4.0; karel291, CC BY 3.0; Satirdan kahraman, CC0",
+   "thumbs": {
+    "img/1798559984092-0.jpg": "img/1798559984092-0-t.jpg",
+    "img/1798559989183-1.jpg": "img/1798559989183-1-t.jpg",
+    "img/1798559993734-2.jpg": "img/1798559993734-2-t.jpg",
+    "img/1798559998268-3.jpg": "img/1798559998268-3-t.jpg",
+    "img/1798560002741-4.jpg": "img/1798560002741-4-t.jpg",
+    "img/1798560007405-5.jpg": "img/1798560007405-5-t.jpg"
+   }
   },
   {
    "id": "bc-spa-hotel-dalyan",
@@ -2160,13 +3056,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559989183-1.jpg",
+   "imgs": ["img/1798559989183-1.jpg", "img/1798559993734-2.jpg", "img/1798559998268-3.jpg", "img/1798560002741-4.jpg", "img/1798560007405-5.jpg", "img/1798559984092-0.jpg"],
    "price": 0,
    "d": "A tranquil 4-star retreat in Dalyan offering easy boat access to İztuzu (Turtle) Beach.",
    "amen": ["Outdoor pool", "Wellness spa", "Riverfront gardens"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Dalyan, not the hotel (resized and labelled). Wikimedia Commons: jako jet, CC BY-SA 3.0; ilknrern, CC BY-SA 4.0; Kenanwiki0, CC BY-SA 4.0; karel291, CC BY 3.0; Satirdan kahraman, CC0",
+   "thumbs": {
+    "img/1798559984092-0.jpg": "img/1798559984092-0-t.jpg",
+    "img/1798559989183-1.jpg": "img/1798559989183-1-t.jpg",
+    "img/1798559993734-2.jpg": "img/1798559993734-2-t.jpg",
+    "img/1798559998268-3.jpg": "img/1798559998268-3-t.jpg",
+    "img/1798560002741-4.jpg": "img/1798560002741-4-t.jpg",
+    "img/1798560007405-5.jpg": "img/1798560007405-5-t.jpg"
+   }
   },
   {
    "id": "ilayda-avantgarde-hotel",
@@ -2175,13 +3079,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560013322-0.jpg",
+   "imgs": ["img/1798560013322-0.jpg", "img/1798560017881-1.jpg", "img/1798560022831-2.jpg", "img/1798560027248-3.jpg", "img/1798560031734-4.jpg", "img/1798560036567-5.jpg"],
    "price": 0,
    "d": "A modern, centrally located 4-star hotel overlooking Kuşadası's waterfront and Pigeon Island.",
    "amen": ["Rooftop pool", "Sea views", "Central promenade"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Kuşadası, not the hotel (resized and labelled). Wikimedia Commons: Boris Kasimov, CC BY 2.0; HaleYesil, CC BY-SA 4.0; Finnfrog99, CC BY-SA 4.0; Bpierreb, CC BY-SA 3.0; Julian Lupyan, CC0; collage bird's eye v…, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798560013322-0.jpg": "img/1798560013322-0-t.jpg",
+    "img/1798560017881-1.jpg": "img/1798560017881-1-t.jpg",
+    "img/1798560022831-2.jpg": "img/1798560022831-2-t.jpg",
+    "img/1798560027248-3.jpg": "img/1798560027248-3-t.jpg",
+    "img/1798560031734-4.jpg": "img/1798560031734-4-t.jpg",
+    "img/1798560036567-5.jpg": "img/1798560036567-5-t.jpg"
+   }
   },
   {
    "id": "neopol-hotel-deluxe",
@@ -2190,13 +3102,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560017881-1.jpg",
+   "imgs": ["img/1798560017881-1.jpg", "img/1798560022831-2.jpg", "img/1798560027248-3.jpg", "img/1798560031734-4.jpg", "img/1798560036567-5.jpg", "img/1798560013322-0.jpg"],
    "price": 0,
    "d": "A clean, comfortable 4-star hotel set on a breezy hill overlooking Kuşadası Bay.",
    "amen": ["Sea-view terrace", "Outdoor pool", "Quiet peninsula"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Kuşadası, not the hotel (resized and labelled). Wikimedia Commons: Boris Kasimov, CC BY 2.0; HaleYesil, CC BY-SA 4.0; Finnfrog99, CC BY-SA 4.0; Bpierreb, CC BY-SA 3.0; Julian Lupyan, CC0; collage bird's eye v…, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798560013322-0.jpg": "img/1798560013322-0-t.jpg",
+    "img/1798560017881-1.jpg": "img/1798560017881-1-t.jpg",
+    "img/1798560022831-2.jpg": "img/1798560022831-2-t.jpg",
+    "img/1798560027248-3.jpg": "img/1798560027248-3-t.jpg",
+    "img/1798560031734-4.jpg": "img/1798560031734-4-t.jpg",
+    "img/1798560036567-5.jpg": "img/1798560036567-5-t.jpg"
+   }
   },
   {
    "id": "key-hotel-izmir",
@@ -2205,13 +3125,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559874651-1.jpg",
+   "imgs": ["img/1798559874651-1.jpg", "img/1798559879113-2.jpg", "img/1798559883851-3.jpg", "img/1798559890270-4.jpg", "img/1798559895266-5.jpg", "img/1798559870351-0.jpg"],
    "price": 0,
    "d": "A sleek, contemporary 4-star boutique hotel set in a restored historic building on İzmir's seafront.",
    "amen": ["Waterfront Kordon location", "Modern design", "Wine cellar"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of İzmir, not the hotel (resized and labelled). Wikimedia Commons: Ferit BAYCUMAN, CC BY-SA 4.0; 1508857, CC0; HALUK COMERTEL, CC BY 3.0; Bernard Gagnon, CC BY-SA 3.0; Maarten Sepp, CC BY-SA 3.0; Gargarapalvin, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559870351-0.jpg": "img/1798559870351-0-t.jpg",
+    "img/1798559874651-1.jpg": "img/1798559874651-1-t.jpg",
+    "img/1798559879113-2.jpg": "img/1798559879113-2-t.jpg",
+    "img/1798559883851-3.jpg": "img/1798559883851-3-t.jpg",
+    "img/1798559890270-4.jpg": "img/1798559890270-4-t.jpg",
+    "img/1798559895266-5.jpg": "img/1798559895266-5-t.jpg"
+   }
   },
   {
    "id": "park-inn-by-radisson-izmir",
@@ -2220,13 +3148,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559879113-2.jpg",
+   "imgs": ["img/1798559879113-2.jpg", "img/1798559883851-3.jpg", "img/1798559890270-4.jpg", "img/1798559895266-5.jpg", "img/1798559870351-0.jpg", "img/1798559874651-1.jpg"],
    "price": 0,
    "d": "A dependable, modern 4-star city hotel steps from İzmir's seaside promenade and ferry piers.",
    "amen": ["Seafront views", "Fitness center", "Central Konak"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of İzmir, not the hotel (resized and labelled). Wikimedia Commons: Ferit BAYCUMAN, CC BY-SA 4.0; 1508857, CC0; HALUK COMERTEL, CC BY 3.0; Bernard Gagnon, CC BY-SA 3.0; Maarten Sepp, CC BY-SA 3.0; Gargarapalvin, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559870351-0.jpg": "img/1798559870351-0-t.jpg",
+    "img/1798559874651-1.jpg": "img/1798559874651-1-t.jpg",
+    "img/1798559879113-2.jpg": "img/1798559879113-2-t.jpg",
+    "img/1798559883851-3.jpg": "img/1798559883851-3-t.jpg",
+    "img/1798559890270-4.jpg": "img/1798559890270-4-t.jpg",
+    "img/1798559895266-5.jpg": "img/1798559895266-5-t.jpg"
+   }
   },
   {
    "id": "su-hotel-bodrum",
@@ -2235,13 +3171,22 @@ Object.assign(CONTENT, {
    "stars": 3,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559790805-6.jpg",
+   "imgs": ["img/1798559790805-6.jpg", "img/1798559760417-0.jpg", "img/1798559765601-1.jpg", "img/1798559770520-2.jpg", "img/1798559775184-3.jpg", "img/1798559779829-4.jpg", "img/1798559786363-5.jpg"],
    "price": 0,
    "d": "A peaceful, whitewashed 3-star boutique hotel set just off Bodrum's lively marina promenade.",
    "amen": ["Courtyard pool", "Mediterranean gardens", "Quiet lane"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Bodrum, not the hotel (resized and labelled). Wikimedia Commons: Serhio Magpie, CC BY 4.0; Hamdigumus, CC0; Antoloji, CC BY-SA 4.0; Güldem Üstün, CC BY 2.0; CeeGee, CC0; Chris Mitchell, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559760417-0.jpg": "img/1798559760417-0-t.jpg",
+    "img/1798559765601-1.jpg": "img/1798559765601-1-t.jpg",
+    "img/1798559770520-2.jpg": "img/1798559770520-2-t.jpg",
+    "img/1798559775184-3.jpg": "img/1798559775184-3-t.jpg",
+    "img/1798559779829-4.jpg": "img/1798559779829-4-t.jpg",
+    "img/1798559786363-5.jpg": "img/1798559786363-5-t.jpg",
+    "img/1798559790805-6.jpg": "img/1798559790805-6-t.jpg"
+   }
   },
   {
    "id": "tas-otel-alacati",
@@ -2250,13 +3195,20 @@ Object.assign(CONTENT, {
    "stars": 3,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559860741-3.jpg",
+   "imgs": ["img/1798559860741-3.jpg", "img/1798559865691-4.jpg", "img/1798559845321-0.jpg", "img/1798559849798-1.jpg", "img/1798559855701-2.jpg"],
    "price": 0,
    "d": "One of Alaçatı's original boutique hotels, celebrated for its authentic restoration and serene garden.",
    "amen": ["Lush garden", "Outdoor pool", "Historic 19th-century stone house"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Alaçatı, not the hotel (resized, labelled, some cropped). Wikimedia Commons: OscarKosy, Public domain; Bir_Ege_Hikayesi, CC BY 3.0; Kadı, CC BY-SA 4.0; bynyalcin, CC BY 3.0",
+   "thumbs": {
+    "img/1798559845321-0.jpg": "img/1798559845321-0-t.jpg",
+    "img/1798559849798-1.jpg": "img/1798559849798-1-t.jpg",
+    "img/1798559855701-2.jpg": "img/1798559855701-2-t.jpg",
+    "img/1798559860741-3.jpg": "img/1798559860741-3-t.jpg",
+    "img/1798559865691-4.jpg": "img/1798559865691-4-t.jpg"
+   }
   },
   {
    "id": "kamer-suites-hotel",
@@ -2265,13 +3217,20 @@ Object.assign(CONTENT, {
    "stars": 3,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559865691-4.jpg",
+   "imgs": ["img/1798559865691-4.jpg", "img/1798559845321-0.jpg", "img/1798559849798-1.jpg", "img/1798559855701-2.jpg", "img/1798559860741-3.jpg"],
    "price": 0,
    "d": "A welcoming, budget-friendly 3-star boutique stay right in the heart of Alaçatı's dining district.",
    "amen": ["Central cobblestone street", "Courtyard cafe", "Cozy rooms"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Alaçatı, not the hotel (resized, labelled, some cropped). Wikimedia Commons: OscarKosy, Public domain; Bir_Ege_Hikayesi, CC BY 3.0; Kadı, CC BY-SA 4.0; bynyalcin, CC BY 3.0",
+   "thumbs": {
+    "img/1798559845321-0.jpg": "img/1798559845321-0-t.jpg",
+    "img/1798559849798-1.jpg": "img/1798559849798-1-t.jpg",
+    "img/1798559855701-2.jpg": "img/1798559855701-2-t.jpg",
+    "img/1798559860741-3.jpg": "img/1798559860741-3-t.jpg",
+    "img/1798559865691-4.jpg": "img/1798559865691-4-t.jpg"
+   }
   },
   {
    "id": "tonoz-beach-hotel",
@@ -2280,13 +3239,21 @@ Object.assign(CONTENT, {
    "stars": 3,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798559970220-3.jpg",
+   "imgs": ["img/1798559970220-3.jpg", "img/1798559974998-4.jpg", "img/1798559979863-5.jpg", "img/1798559955264-0.jpg", "img/1798559959922-1.jpg", "img/1798559965419-2.jpg"],
    "price": 0,
    "d": "A reliable, affordable 3-star hotel just a two-minute walk from Ölüdeniz beach and shops.",
    "amen": ["Outdoor pool", "Turkish bath", "Central Ölüdeniz"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Ölüdeniz, not the hotel (resized and labelled). Wikimedia Commons: Dan Taylor, CC BY 2.0; Hsuparneeuq, CC BY-SA 4.0; Kaan Yavuz, CC BY-SA 4.0; Sean Glossop, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798559955264-0.jpg": "img/1798559955264-0-t.jpg",
+    "img/1798559959922-1.jpg": "img/1798559959922-1-t.jpg",
+    "img/1798559965419-2.jpg": "img/1798559965419-2-t.jpg",
+    "img/1798559970220-3.jpg": "img/1798559970220-3-t.jpg",
+    "img/1798559974998-4.jpg": "img/1798559974998-4-t.jpg",
+    "img/1798559979863-5.jpg": "img/1798559979863-5-t.jpg"
+   }
   },
   {
    "id": "celsus-boutique-hotel",
@@ -2295,13 +3262,21 @@ Object.assign(CONTENT, {
    "stars": 3,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560040990-0.jpg",
+   "imgs": ["img/1798560040990-0.jpg", "img/1798560046390-1.jpg", "img/1798560052392-2.jpg", "img/1798560057225-3.jpg", "img/1798560063490-4.jpg", "img/1798560068715-5.jpg"],
    "price": 0,
    "d": "A charming, family-run 3-star stone hotel in Selçuk located minutes from the ruins of Ephesus.",
    "amen": ["Outdoor pool", "Garden courtyard", "Ephesus proximity"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Selçuk and Ephesus, not the hotel (resized and labelled). Wikimedia Commons: Bernard Gagnon, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798560040990-0.jpg": "img/1798560040990-0-t.jpg",
+    "img/1798560046390-1.jpg": "img/1798560046390-1-t.jpg",
+    "img/1798560052392-2.jpg": "img/1798560052392-2-t.jpg",
+    "img/1798560057225-3.jpg": "img/1798560057225-3-t.jpg",
+    "img/1798560063490-4.jpg": "img/1798560063490-4-t.jpg",
+    "img/1798560068715-5.jpg": "img/1798560068715-5-t.jpg"
+   }
   },
   {
    "id": "akanthus-hotel-ephesus",
@@ -2310,13 +3285,21 @@ Object.assign(CONTENT, {
    "stars": 3,
    "e": "🏨",
    "c": "#96e6a1",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560046390-1.jpg",
+   "imgs": ["img/1798560046390-1.jpg", "img/1798560052392-2.jpg", "img/1798560057225-3.jpg", "img/1798560063490-4.jpg", "img/1798560068715-5.jpg", "img/1798560040990-0.jpg"],
    "price": 0,
    "d": "A welcoming 3-star boutique hotel in Selçuk offering great value for sightseeing near Ephesus.",
    "amen": ["Rooftop terrace", "Basilica of St. John views", "Free breakfast"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Selçuk and Ephesus, not the hotel (resized and labelled). Wikimedia Commons: Bernard Gagnon, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798560040990-0.jpg": "img/1798560040990-0-t.jpg",
+    "img/1798560046390-1.jpg": "img/1798560046390-1-t.jpg",
+    "img/1798560052392-2.jpg": "img/1798560052392-2-t.jpg",
+    "img/1798560057225-3.jpg": "img/1798560057225-3-t.jpg",
+    "img/1798560063490-4.jpg": "img/1798560063490-4-t.jpg",
+    "img/1798560068715-5.jpg": "img/1798560068715-5-t.jpg"
+   }
   },
   {
    "id": "museum-hotel",
@@ -2325,13 +3308,22 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#fbc2eb",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560122283-0.jpg",
+   "imgs": ["img/1798560122283-0.jpg", "img/1798560136222-1.jpg", "img/1798560150950-2.jpg", "img/1798560156312-3.jpg", "img/1798560161613-4.jpg", "img/1798560167438-5.jpg", "img/1798560172839-6.jpg"],
    "price": 0,
    "d": "A Relais & Châteaux boutique cave hotel in Uçhisar decorated with priceless historical artifacts.",
    "amen": ["Heated Roman pool", "Antique collection", "Valley views"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Uçhisar, not the hotel (resized and labelled). Wikimedia Commons: Bernard Gagnon, CC BY-SA 3.0; Zeynel Cebeci, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798560122283-0.jpg": "img/1798560122283-0-t.jpg",
+    "img/1798560136222-1.jpg": "img/1798560136222-1-t.jpg",
+    "img/1798560150950-2.jpg": "img/1798560150950-2-t.jpg",
+    "img/1798560156312-3.jpg": "img/1798560156312-3-t.jpg",
+    "img/1798560161613-4.jpg": "img/1798560161613-4-t.jpg",
+    "img/1798560167438-5.jpg": "img/1798560167438-5-t.jpg",
+    "img/1798560172839-6.jpg": "img/1798560172839-6-t.jpg"
+   }
   },
   {
    "id": "argos-in-cappadocia",
@@ -2340,13 +3332,22 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#fbc2eb",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560136222-1.jpg",
+   "imgs": ["img/1798560136222-1.jpg", "img/1798560150950-2.jpg", "img/1798560156312-3.jpg", "img/1798560161613-4.jpg", "img/1798560167438-5.jpg", "img/1798560172839-6.jpg", "img/1798560122283-0.jpg"],
    "price": 0,
    "d": "Built into the ruins of an ancient monastery in Uçhisar with sweeping views of Pigeon Valley.",
    "amen": ["Underground wine cellar", "Private pools", "Monastery halls"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Uçhisar, not the hotel (resized and labelled). Wikimedia Commons: Bernard Gagnon, CC BY-SA 3.0; Zeynel Cebeci, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798560122283-0.jpg": "img/1798560122283-0-t.jpg",
+    "img/1798560136222-1.jpg": "img/1798560136222-1-t.jpg",
+    "img/1798560150950-2.jpg": "img/1798560150950-2-t.jpg",
+    "img/1798560156312-3.jpg": "img/1798560156312-3-t.jpg",
+    "img/1798560161613-4.jpg": "img/1798560161613-4-t.jpg",
+    "img/1798560167438-5.jpg": "img/1798560167438-5-t.jpg",
+    "img/1798560172839-6.jpg": "img/1798560172839-6-t.jpg"
+   }
   },
   {
    "id": "kayakapi-premium-caves",
@@ -2355,13 +3356,21 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#fbc2eb",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560178416-0.jpg",
+   "imgs": ["img/1798560178416-0.jpg", "img/1798560182727-1.jpg", "img/1798560188584-2.jpg", "img/1798560203967-3.jpg", "img/1798560209514-4.jpg", "img/1798560214195-5.jpg"],
    "price": 0,
    "d": "A restored historical hillside neighborhood in Ürgüp featuring luxury cave suites and mansions.",
    "amen": ["Cave spa", "Outdoor pool", "Historic neighborhood setting"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Ürgüp, not the hotel (resized and labelled). Wikimedia Commons: aletfk, CC BY-SA 4.0; Vikiçizer, CC BY-SA 4.0; İmmortalance, CC0; Alexey Komarov, CC BY 3.0; Bernard Gagnon, CC BY-SA 3.0; Murat Erendil, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798560178416-0.jpg": "img/1798560178416-0-t.jpg",
+    "img/1798560182727-1.jpg": "img/1798560182727-1-t.jpg",
+    "img/1798560188584-2.jpg": "img/1798560188584-2-t.jpg",
+    "img/1798560203967-3.jpg": "img/1798560203967-3-t.jpg",
+    "img/1798560209514-4.jpg": "img/1798560209514-4-t.jpg",
+    "img/1798560214195-5.jpg": "img/1798560214195-5-t.jpg"
+   }
   },
   {
    "id": "ariana-sustainable-luxury-lodge",
@@ -2370,13 +3379,22 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#fbc2eb",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560150950-2.jpg",
+   "imgs": ["img/1798560150950-2.jpg", "img/1798560156312-3.jpg", "img/1798560161613-4.jpg", "img/1798560167438-5.jpg", "img/1798560172839-6.jpg", "img/1798560122283-0.jpg", "img/1798560136222-1.jpg"],
    "price": 0,
    "d": "A contemporary, eco-conscious boutique lodge perched atop Uçhisar Valley.",
    "amen": ["Panoramic terrace", "Organic dining", "Private gardens"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Uçhisar, not the hotel (resized and labelled). Wikimedia Commons: Bernard Gagnon, CC BY-SA 3.0; Zeynel Cebeci, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798560122283-0.jpg": "img/1798560122283-0-t.jpg",
+    "img/1798560136222-1.jpg": "img/1798560136222-1-t.jpg",
+    "img/1798560150950-2.jpg": "img/1798560150950-2-t.jpg",
+    "img/1798560156312-3.jpg": "img/1798560156312-3-t.jpg",
+    "img/1798560161613-4.jpg": "img/1798560161613-4-t.jpg",
+    "img/1798560167438-5.jpg": "img/1798560167438-5-t.jpg",
+    "img/1798560172839-6.jpg": "img/1798560172839-6-t.jpg"
+   }
   },
   {
    "id": "sacred-house",
@@ -2410,13 +3428,21 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#fbc2eb",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560182727-1.jpg",
+   "imgs": ["img/1798560182727-1.jpg", "img/1798560188584-2.jpg", "img/1798560203967-3.jpg", "img/1798560209514-4.jpg", "img/1798560214195-5.jpg", "img/1798560178416-0.jpg"],
    "price": 0,
    "d": "A sprawling, family-friendly luxury property in Mustafapaşa showcasing traditional Seljuk craftsmanship.",
    "amen": ["Private zoo/farm", "Seljuk architecture", "Indoor pool"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Ürgüp, not the hotel (resized and labelled). Wikimedia Commons: aletfk, CC BY-SA 4.0; Vikiçizer, CC BY-SA 4.0; İmmortalance, CC0; Alexey Komarov, CC BY 3.0; Bernard Gagnon, CC BY-SA 3.0; Murat Erendil, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798560178416-0.jpg": "img/1798560178416-0-t.jpg",
+    "img/1798560182727-1.jpg": "img/1798560182727-1-t.jpg",
+    "img/1798560188584-2.jpg": "img/1798560188584-2-t.jpg",
+    "img/1798560203967-3.jpg": "img/1798560203967-3-t.jpg",
+    "img/1798560209514-4.jpg": "img/1798560209514-4-t.jpg",
+    "img/1798560214195-5.jpg": "img/1798560214195-5-t.jpg"
+   }
   },
   {
    "id": "sultan-cave-suites",
@@ -2425,13 +3451,22 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#fbc2eb",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560076027-0.jpg",
+   "imgs": ["img/1798560076027-0.jpg", "img/1798560080980-1.jpg", "img/1798560085826-2.jpg", "img/1798560090912-3.jpg", "img/1798560095579-4.jpg", "img/1798560100524-5.jpg", "img/1798560117736-0.jpg"],
    "price": 0,
    "d": "Famous in Göreme for its panoramic rooftop terrace overlooking morning hot air balloons.",
    "amen": ["Iconic sunrise terrace", "Cave rooms", "Traditional hammam"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Göreme, not the hotel (resized and labelled). Wikimedia Commons: Diego Delso, CC BY-SA 4.0; Bernard Gagnon, CC BY-SA 3.0; José Luiz, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798560076027-0.jpg": "img/1798560076027-0-t.jpg",
+    "img/1798560080980-1.jpg": "img/1798560080980-1-t.jpg",
+    "img/1798560085826-2.jpg": "img/1798560085826-2-t.jpg",
+    "img/1798560090912-3.jpg": "img/1798560090912-3-t.jpg",
+    "img/1798560095579-4.jpg": "img/1798560095579-4-t.jpg",
+    "img/1798560100524-5.jpg": "img/1798560100524-5-t.jpg",
+    "img/1798560117736-0.jpg": "img/1798560117736-0-t.jpg"
+   }
   },
   {
    "id": "mithra-cave-hotel",
@@ -2440,13 +3475,22 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#fbc2eb",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560080980-1.jpg",
+   "imgs": ["img/1798560080980-1.jpg", "img/1798560085826-2.jpg", "img/1798560090912-3.jpg", "img/1798560095579-4.jpg", "img/1798560100524-5.jpg", "img/1798560117736-0.jpg", "img/1798560076027-0.jpg"],
    "price": 0,
    "d": "A popular hilltop cave hotel in Göreme offering unobstructed views of fairy chimneys.",
    "amen": ["Multi-level terraces", "Greek and Ottoman rooms", "Spa"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Göreme, not the hotel (resized and labelled). Wikimedia Commons: Diego Delso, CC BY-SA 4.0; Bernard Gagnon, CC BY-SA 3.0; José Luiz, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798560076027-0.jpg": "img/1798560076027-0-t.jpg",
+    "img/1798560080980-1.jpg": "img/1798560080980-1-t.jpg",
+    "img/1798560085826-2.jpg": "img/1798560085826-2-t.jpg",
+    "img/1798560090912-3.jpg": "img/1798560090912-3-t.jpg",
+    "img/1798560095579-4.jpg": "img/1798560095579-4-t.jpg",
+    "img/1798560100524-5.jpg": "img/1798560100524-5-t.jpg",
+    "img/1798560117736-0.jpg": "img/1798560117736-0-t.jpg"
+   }
   },
   {
    "id": "yunak-evleri-cappadocia",
@@ -2455,13 +3499,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#fbc2eb",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560188584-2.jpg",
+   "imgs": ["img/1798560188584-2.jpg", "img/1798560203967-3.jpg", "img/1798560209514-4.jpg", "img/1798560214195-5.jpg", "img/1798560178416-0.jpg", "img/1798560182727-1.jpg"],
    "price": 0,
    "d": "A cliffside cave hotel in Ürgüp combining carved rock dwellings with a 19th-century Greek mansion.",
    "amen": ["5th-century cliff caves", "Outdoor pool", "Terrace dining"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Ürgüp, not the hotel (resized and labelled). Wikimedia Commons: aletfk, CC BY-SA 4.0; Vikiçizer, CC BY-SA 4.0; İmmortalance, CC0; Alexey Komarov, CC BY 3.0; Bernard Gagnon, CC BY-SA 3.0; Murat Erendil, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798560178416-0.jpg": "img/1798560178416-0-t.jpg",
+    "img/1798560182727-1.jpg": "img/1798560182727-1-t.jpg",
+    "img/1798560188584-2.jpg": "img/1798560188584-2-t.jpg",
+    "img/1798560203967-3.jpg": "img/1798560203967-3-t.jpg",
+    "img/1798560209514-4.jpg": "img/1798560209514-4-t.jpg",
+    "img/1798560214195-5.jpg": "img/1798560214195-5-t.jpg"
+   }
   },
   {
    "id": "taskonaklar-hotel",
@@ -2470,13 +3522,22 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#fbc2eb",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560156312-3.jpg",
+   "imgs": ["img/1798560156312-3.jpg", "img/1798560161613-4.jpg", "img/1798560167438-5.jpg", "img/1798560172839-6.jpg", "img/1798560122283-0.jpg", "img/1798560136222-1.jpg", "img/1798560150950-2.jpg"],
    "price": 0,
    "d": "An intimate, quiet boutique cave hotel tucked into the lower slopes of Uçhisar.",
    "amen": ["Private hot tubs", "Valley terraces", "Fireplace suites"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Uçhisar, not the hotel (resized and labelled). Wikimedia Commons: Bernard Gagnon, CC BY-SA 3.0; Zeynel Cebeci, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798560122283-0.jpg": "img/1798560122283-0-t.jpg",
+    "img/1798560136222-1.jpg": "img/1798560136222-1-t.jpg",
+    "img/1798560150950-2.jpg": "img/1798560150950-2-t.jpg",
+    "img/1798560156312-3.jpg": "img/1798560156312-3-t.jpg",
+    "img/1798560161613-4.jpg": "img/1798560161613-4-t.jpg",
+    "img/1798560167438-5.jpg": "img/1798560167438-5-t.jpg",
+    "img/1798560172839-6.jpg": "img/1798560172839-6-t.jpg"
+   }
   },
   {
    "id": "rox-cappadocia",
@@ -2485,13 +3546,22 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#fbc2eb",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560161613-4.jpg",
+   "imgs": ["img/1798560161613-4.jpg", "img/1798560167438-5.jpg", "img/1798560172839-6.jpg", "img/1798560122283-0.jpg", "img/1798560136222-1.jpg", "img/1798560150950-2.jpg", "img/1798560156312-3.jpg"],
    "price": 0,
    "d": "A small, charming boutique stay situated right beside Uçhisar Castle.",
    "amen": ["Rooftop breakfast terrace", "Stone rooms", "Castle views"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Uçhisar, not the hotel (resized and labelled). Wikimedia Commons: Bernard Gagnon, CC BY-SA 3.0; Zeynel Cebeci, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798560122283-0.jpg": "img/1798560122283-0-t.jpg",
+    "img/1798560136222-1.jpg": "img/1798560136222-1-t.jpg",
+    "img/1798560150950-2.jpg": "img/1798560150950-2-t.jpg",
+    "img/1798560156312-3.jpg": "img/1798560156312-3-t.jpg",
+    "img/1798560161613-4.jpg": "img/1798560161613-4-t.jpg",
+    "img/1798560167438-5.jpg": "img/1798560167438-5-t.jpg",
+    "img/1798560172839-6.jpg": "img/1798560172839-6-t.jpg"
+   }
   },
   {
    "id": "kelebek-special-cave-hotel",
@@ -2500,13 +3570,22 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#fbc2eb",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560085826-2.jpg",
+   "imgs": ["img/1798560085826-2.jpg", "img/1798560090912-3.jpg", "img/1798560095579-4.jpg", "img/1798560100524-5.jpg", "img/1798560117736-0.jpg", "img/1798560076027-0.jpg", "img/1798560080980-1.jpg"],
    "price": 0,
    "d": "A family-run heritage cave hotel in Göreme featuring carved fairy chimney rooms.",
    "amen": ["Turkish bath", "Outdoor pool", "Traditional cave suites"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Göreme, not the hotel (resized and labelled). Wikimedia Commons: Diego Delso, CC BY-SA 4.0; Bernard Gagnon, CC BY-SA 3.0; José Luiz, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798560076027-0.jpg": "img/1798560076027-0-t.jpg",
+    "img/1798560080980-1.jpg": "img/1798560080980-1-t.jpg",
+    "img/1798560085826-2.jpg": "img/1798560085826-2-t.jpg",
+    "img/1798560090912-3.jpg": "img/1798560090912-3-t.jpg",
+    "img/1798560095579-4.jpg": "img/1798560095579-4-t.jpg",
+    "img/1798560100524-5.jpg": "img/1798560100524-5-t.jpg",
+    "img/1798560117736-0.jpg": "img/1798560117736-0-t.jpg"
+   }
   },
   {
    "id": "artemis-cave-suites",
@@ -2515,13 +3594,22 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#fbc2eb",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560090912-3.jpg",
+   "imgs": ["img/1798560090912-3.jpg", "img/1798560095579-4.jpg", "img/1798560100524-5.jpg", "img/1798560117736-0.jpg", "img/1798560076027-0.jpg", "img/1798560080980-1.jpg", "img/1798560085826-2.jpg"],
    "price": 0,
    "d": "An adults-only cave hotel in Göreme blending traditional stonework with serene gardens.",
    "amen": ["Garden courtyard", "Sunrise terrace", "Spa"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Göreme, not the hotel (resized and labelled). Wikimedia Commons: Diego Delso, CC BY-SA 4.0; Bernard Gagnon, CC BY-SA 3.0; José Luiz, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798560076027-0.jpg": "img/1798560076027-0-t.jpg",
+    "img/1798560080980-1.jpg": "img/1798560080980-1-t.jpg",
+    "img/1798560085826-2.jpg": "img/1798560085826-2-t.jpg",
+    "img/1798560090912-3.jpg": "img/1798560090912-3-t.jpg",
+    "img/1798560095579-4.jpg": "img/1798560095579-4-t.jpg",
+    "img/1798560100524-5.jpg": "img/1798560100524-5-t.jpg",
+    "img/1798560117736-0.jpg": "img/1798560117736-0-t.jpg"
+   }
   },
   {
    "id": "terra-cave-hotel",
@@ -2530,13 +3618,22 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#fbc2eb",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560095579-4.jpg",
+   "imgs": ["img/1798560095579-4.jpg", "img/1798560100524-5.jpg", "img/1798560117736-0.jpg", "img/1798560076027-0.jpg", "img/1798560080980-1.jpg", "img/1798560085826-2.jpg", "img/1798560090912-3.jpg"],
    "price": 0,
    "d": "A cozy, authentic boutique hotel built into a historic volcanic rock dwelling in Göreme.",
    "amen": ["Carved volcanic rooms", "Central Göreme location", "Patio"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Göreme, not the hotel (resized and labelled). Wikimedia Commons: Diego Delso, CC BY-SA 4.0; Bernard Gagnon, CC BY-SA 3.0; José Luiz, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798560076027-0.jpg": "img/1798560076027-0-t.jpg",
+    "img/1798560080980-1.jpg": "img/1798560080980-1-t.jpg",
+    "img/1798560085826-2.jpg": "img/1798560085826-2-t.jpg",
+    "img/1798560090912-3.jpg": "img/1798560090912-3-t.jpg",
+    "img/1798560095579-4.jpg": "img/1798560095579-4-t.jpg",
+    "img/1798560100524-5.jpg": "img/1798560100524-5-t.jpg",
+    "img/1798560117736-0.jpg": "img/1798560117736-0-t.jpg"
+   }
   },
   {
    "id": "cappadocia-cave-suites",
@@ -2545,13 +3642,22 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#fbc2eb",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560100524-5.jpg",
+   "imgs": ["img/1798560100524-5.jpg", "img/1798560117736-0.jpg", "img/1798560076027-0.jpg", "img/1798560080980-1.jpg", "img/1798560085826-2.jpg", "img/1798560090912-3.jpg", "img/1798560095579-4.jpg"],
    "price": 0,
    "d": "Located in central Göreme, offering rooms carved directly into natural rock formations.",
    "amen": ["Fairy chimney suites", "Terrace restaurant", "Spa"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Göreme, not the hotel (resized and labelled). Wikimedia Commons: Diego Delso, CC BY-SA 4.0; Bernard Gagnon, CC BY-SA 3.0; José Luiz, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798560076027-0.jpg": "img/1798560076027-0-t.jpg",
+    "img/1798560080980-1.jpg": "img/1798560080980-1-t.jpg",
+    "img/1798560085826-2.jpg": "img/1798560085826-2-t.jpg",
+    "img/1798560090912-3.jpg": "img/1798560090912-3-t.jpg",
+    "img/1798560095579-4.jpg": "img/1798560095579-4-t.jpg",
+    "img/1798560100524-5.jpg": "img/1798560100524-5-t.jpg",
+    "img/1798560117736-0.jpg": "img/1798560117736-0-t.jpg"
+   }
   },
   {
    "id": "carus-cappadocia",
@@ -2560,13 +3666,22 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#fbc2eb",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560117736-0.jpg",
+   "imgs": ["img/1798560117736-0.jpg", "img/1798560076027-0.jpg", "img/1798560080980-1.jpg", "img/1798560085826-2.jpg", "img/1798560090912-3.jpg", "img/1798560095579-4.jpg", "img/1798560100524-5.jpg"],
    "price": 0,
    "d": "A modern, upscale 4-star cave hotel blending contemporary design with historic rock-carved architecture.",
    "amen": ["Heated indoor cave pool", "Rooftop terrace", "Central Göreme"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Göreme, not the hotel (resized and labelled). Wikimedia Commons: Diego Delso, CC BY-SA 4.0; Bernard Gagnon, CC BY-SA 3.0; José Luiz, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798560076027-0.jpg": "img/1798560076027-0-t.jpg",
+    "img/1798560080980-1.jpg": "img/1798560080980-1-t.jpg",
+    "img/1798560085826-2.jpg": "img/1798560085826-2-t.jpg",
+    "img/1798560090912-3.jpg": "img/1798560090912-3-t.jpg",
+    "img/1798560095579-4.jpg": "img/1798560095579-4-t.jpg",
+    "img/1798560100524-5.jpg": "img/1798560100524-5-t.jpg",
+    "img/1798560117736-0.jpg": "img/1798560117736-0-t.jpg"
+   }
   },
   {
    "id": "luvi-cave-hotel",
@@ -2575,13 +3690,22 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#fbc2eb",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560076027-0.jpg",
+   "imgs": ["img/1798560076027-0.jpg", "img/1798560080980-1.jpg", "img/1798560085826-2.jpg", "img/1798560090912-3.jpg", "img/1798560095579-4.jpg", "img/1798560100524-5.jpg", "img/1798560117736-0.jpg"],
    "price": 0,
    "d": "A chic, stylish 4-star boutique cave property in Göreme featuring bohemian-meets-traditional interiors.",
    "amen": ["Heated outdoor pool", "Balloon-view terrace", "Spa"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Göreme, not the hotel (resized and labelled). Wikimedia Commons: Diego Delso, CC BY-SA 4.0; Bernard Gagnon, CC BY-SA 3.0; José Luiz, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798560076027-0.jpg": "img/1798560076027-0-t.jpg",
+    "img/1798560080980-1.jpg": "img/1798560080980-1-t.jpg",
+    "img/1798560085826-2.jpg": "img/1798560085826-2-t.jpg",
+    "img/1798560090912-3.jpg": "img/1798560090912-3-t.jpg",
+    "img/1798560095579-4.jpg": "img/1798560095579-4-t.jpg",
+    "img/1798560100524-5.jpg": "img/1798560100524-5-t.jpg",
+    "img/1798560117736-0.jpg": "img/1798560117736-0-t.jpg"
+   }
   },
   {
    "id": "aza-cave-cappadocia",
@@ -2590,13 +3714,22 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#fbc2eb",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560080980-1.jpg",
+   "imgs": ["img/1798560080980-1.jpg", "img/1798560085826-2.jpg", "img/1798560090912-3.jpg", "img/1798560095579-4.jpg", "img/1798560100524-5.jpg", "img/1798560117736-0.jpg", "img/1798560076027-0.jpg"],
    "price": 0,
    "d": "An upscale 4-star cave hotel in Göreme known for its spacious courtyard pool and sunrise views.",
    "amen": ["Outdoor pool", "Spa", "Fairy chimney rooms", "Adults-only"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Göreme, not the hotel (resized and labelled). Wikimedia Commons: Diego Delso, CC BY-SA 4.0; Bernard Gagnon, CC BY-SA 3.0; José Luiz, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798560076027-0.jpg": "img/1798560076027-0-t.jpg",
+    "img/1798560080980-1.jpg": "img/1798560080980-1-t.jpg",
+    "img/1798560085826-2.jpg": "img/1798560085826-2-t.jpg",
+    "img/1798560090912-3.jpg": "img/1798560090912-3-t.jpg",
+    "img/1798560095579-4.jpg": "img/1798560095579-4-t.jpg",
+    "img/1798560100524-5.jpg": "img/1798560100524-5-t.jpg",
+    "img/1798560117736-0.jpg": "img/1798560117736-0-t.jpg"
+   }
   },
   {
    "id": "millstone-cave-suites",
@@ -2605,13 +3738,22 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#fbc2eb",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560167438-5.jpg",
+   "imgs": ["img/1798560167438-5.jpg", "img/1798560172839-6.jpg", "img/1798560122283-0.jpg", "img/1798560136222-1.jpg", "img/1798560150950-2.jpg", "img/1798560156312-3.jpg", "img/1798560161613-4.jpg"],
    "price": 0,
    "d": "Perched on a hillside in Uçhisar with sweeping views over Pigeon Valley and Erciyes Mountain.",
    "amen": ["Panoramic valley terrace", "Fireplace suites", "Restaurant"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Uçhisar, not the hotel (resized and labelled). Wikimedia Commons: Bernard Gagnon, CC BY-SA 3.0; Zeynel Cebeci, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798560122283-0.jpg": "img/1798560122283-0-t.jpg",
+    "img/1798560136222-1.jpg": "img/1798560136222-1-t.jpg",
+    "img/1798560150950-2.jpg": "img/1798560150950-2-t.jpg",
+    "img/1798560156312-3.jpg": "img/1798560156312-3-t.jpg",
+    "img/1798560161613-4.jpg": "img/1798560161613-4-t.jpg",
+    "img/1798560167438-5.jpg": "img/1798560167438-5-t.jpg",
+    "img/1798560172839-6.jpg": "img/1798560172839-6-t.jpg"
+   }
   },
   {
    "id": "eyes-of-cappadocia-cave-hotel",
@@ -2620,13 +3762,22 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#fbc2eb",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560172839-6.jpg",
+   "imgs": ["img/1798560172839-6.jpg", "img/1798560122283-0.jpg", "img/1798560136222-1.jpg", "img/1798560150950-2.jpg", "img/1798560156312-3.jpg", "img/1798560161613-4.jpg", "img/1798560167438-5.jpg"],
    "price": 0,
    "d": "A quiet, well-appointed 4-star cave hotel in Uçhisar offering unobstructed sunrise vistas.",
    "amen": ["Valley-view balconies", "Boutique cave suites", "Concierge"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Uçhisar, not the hotel (resized and labelled). Wikimedia Commons: Bernard Gagnon, CC BY-SA 3.0; Zeynel Cebeci, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798560122283-0.jpg": "img/1798560122283-0-t.jpg",
+    "img/1798560136222-1.jpg": "img/1798560136222-1-t.jpg",
+    "img/1798560150950-2.jpg": "img/1798560150950-2-t.jpg",
+    "img/1798560156312-3.jpg": "img/1798560156312-3-t.jpg",
+    "img/1798560161613-4.jpg": "img/1798560161613-4-t.jpg",
+    "img/1798560167438-5.jpg": "img/1798560167438-5-t.jpg",
+    "img/1798560172839-6.jpg": "img/1798560172839-6-t.jpg"
+   }
   },
   {
    "id": "dere-suites-cappadocia",
@@ -2660,13 +3811,22 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#fbc2eb",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560085826-2.jpg",
+   "imgs": ["img/1798560085826-2.jpg", "img/1798560090912-3.jpg", "img/1798560095579-4.jpg", "img/1798560100524-5.jpg", "img/1798560117736-0.jpg", "img/1798560076027-0.jpg", "img/1798560080980-1.jpg"],
    "price": 0,
    "d": "A distinctive 4-star cave hotel in Göreme built into ancient rock dwellings with extensive spa facilities.",
    "amen": ["Indoor/outdoor pools", "Roman-style spa", "Wine fountain"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Göreme, not the hotel (resized and labelled). Wikimedia Commons: Diego Delso, CC BY-SA 4.0; Bernard Gagnon, CC BY-SA 3.0; José Luiz, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798560076027-0.jpg": "img/1798560076027-0-t.jpg",
+    "img/1798560080980-1.jpg": "img/1798560080980-1-t.jpg",
+    "img/1798560085826-2.jpg": "img/1798560085826-2-t.jpg",
+    "img/1798560090912-3.jpg": "img/1798560090912-3-t.jpg",
+    "img/1798560095579-4.jpg": "img/1798560095579-4-t.jpg",
+    "img/1798560100524-5.jpg": "img/1798560100524-5-t.jpg",
+    "img/1798560117736-0.jpg": "img/1798560117736-0-t.jpg"
+   }
   },
   {
    "id": "local-cave-house-hotel",
@@ -2675,13 +3835,22 @@ Object.assign(CONTENT, {
    "stars": 3,
    "e": "🏨",
    "c": "#fbc2eb",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560090912-3.jpg",
+   "imgs": ["img/1798560090912-3.jpg", "img/1798560095579-4.jpg", "img/1798560100524-5.jpg", "img/1798560117736-0.jpg", "img/1798560076027-0.jpg", "img/1798560080980-1.jpg", "img/1798560085826-2.jpg"],
    "price": 0,
    "d": "A popular, photogenic 3-star cave hotel in Göreme offering great value and unique rock formations.",
    "amen": ["Outdoor pool framed by fairy chimneys", "Sunrise terrace"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Göreme, not the hotel (resized and labelled). Wikimedia Commons: Diego Delso, CC BY-SA 4.0; Bernard Gagnon, CC BY-SA 3.0; José Luiz, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798560076027-0.jpg": "img/1798560076027-0-t.jpg",
+    "img/1798560080980-1.jpg": "img/1798560080980-1-t.jpg",
+    "img/1798560085826-2.jpg": "img/1798560085826-2-t.jpg",
+    "img/1798560090912-3.jpg": "img/1798560090912-3-t.jpg",
+    "img/1798560095579-4.jpg": "img/1798560095579-4-t.jpg",
+    "img/1798560100524-5.jpg": "img/1798560100524-5-t.jpg",
+    "img/1798560117736-0.jpg": "img/1798560117736-0-t.jpg"
+   }
   },
   {
    "id": "koza-cave-hotel",
@@ -2690,13 +3859,22 @@ Object.assign(CONTENT, {
    "stars": 3,
    "e": "🏨",
    "c": "#fbc2eb",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560095579-4.jpg",
+   "imgs": ["img/1798560095579-4.jpg", "img/1798560100524-5.jpg", "img/1798560117736-0.jpg", "img/1798560076027-0.jpg", "img/1798560080980-1.jpg", "img/1798560085826-2.jpg", "img/1798560090912-3.jpg"],
    "price": 0,
    "d": "An intimate, family-run 3-star cave hotel set on one of Göreme's highest viewpoints.",
    "amen": ["Panoramic rooftop terrace", "Eco-friendly design", "Antique rugs"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Göreme, not the hotel (resized and labelled). Wikimedia Commons: Diego Delso, CC BY-SA 4.0; Bernard Gagnon, CC BY-SA 3.0; José Luiz, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798560076027-0.jpg": "img/1798560076027-0-t.jpg",
+    "img/1798560080980-1.jpg": "img/1798560080980-1-t.jpg",
+    "img/1798560085826-2.jpg": "img/1798560085826-2-t.jpg",
+    "img/1798560090912-3.jpg": "img/1798560090912-3-t.jpg",
+    "img/1798560095579-4.jpg": "img/1798560095579-4-t.jpg",
+    "img/1798560100524-5.jpg": "img/1798560100524-5-t.jpg",
+    "img/1798560117736-0.jpg": "img/1798560117736-0-t.jpg"
+   }
   },
   {
    "id": "henna-hotel",
@@ -2705,13 +3883,22 @@ Object.assign(CONTENT, {
    "stars": 3,
    "e": "🏨",
    "c": "#fbc2eb",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560100524-5.jpg",
+   "imgs": ["img/1798560100524-5.jpg", "img/1798560117736-0.jpg", "img/1798560076027-0.jpg", "img/1798560080980-1.jpg", "img/1798560085826-2.jpg", "img/1798560090912-3.jpg", "img/1798560095579-4.jpg"],
    "price": 0,
    "d": "A warm, welcoming 3-star boutique stone hotel within easy walking distance of Göreme's shops and cafes.",
    "amen": ["Traditional Ottoman decor", "Rooftop terrace", "Central Göreme"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Göreme, not the hotel (resized and labelled). Wikimedia Commons: Diego Delso, CC BY-SA 4.0; Bernard Gagnon, CC BY-SA 3.0; José Luiz, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798560076027-0.jpg": "img/1798560076027-0-t.jpg",
+    "img/1798560080980-1.jpg": "img/1798560080980-1-t.jpg",
+    "img/1798560085826-2.jpg": "img/1798560085826-2-t.jpg",
+    "img/1798560090912-3.jpg": "img/1798560090912-3-t.jpg",
+    "img/1798560095579-4.jpg": "img/1798560095579-4-t.jpg",
+    "img/1798560100524-5.jpg": "img/1798560100524-5-t.jpg",
+    "img/1798560117736-0.jpg": "img/1798560117736-0-t.jpg"
+   }
   },
   {
    "id": "divan-cave-house",
@@ -2720,13 +3907,22 @@ Object.assign(CONTENT, {
    "stars": 3,
    "e": "🏨",
    "c": "#fbc2eb",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560117736-0.jpg",
+   "imgs": ["img/1798560117736-0.jpg", "img/1798560076027-0.jpg", "img/1798560080980-1.jpg", "img/1798560085826-2.jpg", "img/1798560090912-3.jpg", "img/1798560095579-4.jpg", "img/1798560100524-5.jpg"],
    "price": 0,
    "d": "A cozy, mid-range 3-star cave stay in Göreme praised for its hospitality and balloon-watching deck.",
    "amen": ["Rooftop terrace", "Stone and cave rooms", "Turkish breakfast"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Göreme, not the hotel (resized and labelled). Wikimedia Commons: Diego Delso, CC BY-SA 4.0; Bernard Gagnon, CC BY-SA 3.0; José Luiz, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798560076027-0.jpg": "img/1798560076027-0-t.jpg",
+    "img/1798560080980-1.jpg": "img/1798560080980-1-t.jpg",
+    "img/1798560085826-2.jpg": "img/1798560085826-2-t.jpg",
+    "img/1798560090912-3.jpg": "img/1798560090912-3-t.jpg",
+    "img/1798560095579-4.jpg": "img/1798560095579-4-t.jpg",
+    "img/1798560100524-5.jpg": "img/1798560100524-5-t.jpg",
+    "img/1798560117736-0.jpg": "img/1798560117736-0-t.jpg"
+   }
   },
   {
    "id": "4oda-cave-house",
@@ -2735,13 +3931,21 @@ Object.assign(CONTENT, {
    "stars": 3,
    "e": "🏨",
    "c": "#fbc2eb",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560203967-3.jpg",
+   "imgs": ["img/1798560203967-3.jpg", "img/1798560209514-4.jpg", "img/1798560214195-5.jpg", "img/1798560178416-0.jpg", "img/1798560182727-1.jpg", "img/1798560188584-2.jpg"],
    "price": 0,
    "d": "A quiet, authentic 3-star boutique cave stay in Ürgüp ideal for travelers seeking privacy.",
    "amen": ["Intimate 4-room setting", "Garden patio", "Organic breakfast"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Ürgüp, not the hotel (resized and labelled). Wikimedia Commons: aletfk, CC BY-SA 4.0; Vikiçizer, CC BY-SA 4.0; İmmortalance, CC0; Alexey Komarov, CC BY 3.0; Bernard Gagnon, CC BY-SA 3.0; Murat Erendil, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798560178416-0.jpg": "img/1798560178416-0-t.jpg",
+    "img/1798560182727-1.jpg": "img/1798560182727-1-t.jpg",
+    "img/1798560188584-2.jpg": "img/1798560188584-2-t.jpg",
+    "img/1798560203967-3.jpg": "img/1798560203967-3-t.jpg",
+    "img/1798560209514-4.jpg": "img/1798560209514-4-t.jpg",
+    "img/1798560214195-5.jpg": "img/1798560214195-5-t.jpg"
+   }
   },
   {
    "id": "shoestring-cave-house",
@@ -2750,13 +3954,22 @@ Object.assign(CONTENT, {
    "stars": 3,
    "e": "🏨",
    "c": "#fbc2eb",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560076027-0.jpg",
+   "imgs": ["img/1798560076027-0.jpg", "img/1798560080980-1.jpg", "img/1798560085826-2.jpg", "img/1798560090912-3.jpg", "img/1798560095579-4.jpg", "img/1798560100524-5.jpg", "img/1798560117736-0.jpg"],
    "price": 0,
    "d": "A lively, affordable 3-star cave hotel in central Göreme popular with solo travelers and couples.",
    "amen": ["Outdoor pool", "Cave rooms", "Budget-friendly"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Göreme, not the hotel (resized and labelled). Wikimedia Commons: Diego Delso, CC BY-SA 4.0; Bernard Gagnon, CC BY-SA 3.0; José Luiz, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798560076027-0.jpg": "img/1798560076027-0-t.jpg",
+    "img/1798560080980-1.jpg": "img/1798560080980-1-t.jpg",
+    "img/1798560085826-2.jpg": "img/1798560085826-2-t.jpg",
+    "img/1798560090912-3.jpg": "img/1798560090912-3-t.jpg",
+    "img/1798560095579-4.jpg": "img/1798560095579-4-t.jpg",
+    "img/1798560100524-5.jpg": "img/1798560100524-5-t.jpg",
+    "img/1798560117736-0.jpg": "img/1798560117736-0-t.jpg"
+   }
   },
   {
    "id": "jw-marriott-hotel-ankara",
@@ -2765,13 +3978,22 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#e3d9f7",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560218727-0.jpg",
+   "imgs": ["img/1798560218727-0.jpg", "img/1798560223175-1.jpg", "img/1798560228085-2.jpg", "img/1798560232268-3.jpg", "img/1798560238155-4.jpg", "img/1798560242452-5.jpg", "img/1798560247123-6.jpg"],
    "price": 0,
    "d": "A flagship contemporary luxury tower in Ankara's Söğütözü business and diplomatic district.",
    "amen": ["Sky Vue lounge", "Outdoor pool", "Karma Spa"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Ankara, not the hotel (resized and labelled). Wikimedia Commons: Diego Delso, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798560218727-0.jpg": "img/1798560218727-0-t.jpg",
+    "img/1798560223175-1.jpg": "img/1798560223175-1-t.jpg",
+    "img/1798560228085-2.jpg": "img/1798560228085-2-t.jpg",
+    "img/1798560232268-3.jpg": "img/1798560232268-3-t.jpg",
+    "img/1798560238155-4.jpg": "img/1798560238155-4-t.jpg",
+    "img/1798560242452-5.jpg": "img/1798560242452-5-t.jpg",
+    "img/1798560247123-6.jpg": "img/1798560247123-6-t.jpg"
+   }
   },
   {
    "id": "lugal-a-luxury-collection-hotel-ankara",
@@ -2780,13 +4002,22 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#e3d9f7",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560223175-1.jpg",
+   "imgs": ["img/1798560223175-1.jpg", "img/1798560228085-2.jpg", "img/1798560232268-3.jpg", "img/1798560238155-4.jpg", "img/1798560242452-5.jpg", "img/1798560247123-6.jpg", "img/1798560218727-0.jpg"],
    "price": 0,
    "d": "An upscale boutique-style luxury hotel located in Ankara's leafy Kavaklıdere neighborhood.",
    "amen": ["Indoor pool", "Tennis courts", "Butler service"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Ankara, not the hotel (resized and labelled). Wikimedia Commons: Diego Delso, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798560218727-0.jpg": "img/1798560218727-0-t.jpg",
+    "img/1798560223175-1.jpg": "img/1798560223175-1-t.jpg",
+    "img/1798560228085-2.jpg": "img/1798560228085-2-t.jpg",
+    "img/1798560232268-3.jpg": "img/1798560232268-3-t.jpg",
+    "img/1798560238155-4.jpg": "img/1798560238155-4-t.jpg",
+    "img/1798560242452-5.jpg": "img/1798560242452-5-t.jpg",
+    "img/1798560247123-6.jpg": "img/1798560247123-6-t.jpg"
+   }
   },
   {
    "id": "swissotel-uludag-bursa",
@@ -2795,13 +4026,21 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#e3d9f7",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560280473-0.jpg",
+   "imgs": ["img/1798560280473-0.jpg", "img/1798560284774-1.jpg", "img/1798560288985-2.jpg", "img/1798560294368-3.jpg", "img/1798560298719-4.jpg", "img/1798560303099-5.jpg"],
    "price": 0,
    "d": "Located in Bursa's Uludağ National Park inside a restored historic sanatorium complex.",
    "amen": ["Thermal spa", "Mountain forest setting", "Indoor/outdoor pools"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Uludağ, not the hotel (resized and labelled). Wikimedia Commons: Kartal Arikan, CC BY-SA 4.0; Duyguceltikli, CC BY-SA 4.0; Omer Sirkeci, CC BY-SA 4.0; Kaan Yavuz, CC BY-SA 4.0; Julian Nyča, CC BY-SA 4.0; GrandEscogriffe, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798560280473-0.jpg": "img/1798560280473-0-t.jpg",
+    "img/1798560284774-1.jpg": "img/1798560284774-1-t.jpg",
+    "img/1798560288985-2.jpg": "img/1798560288985-2-t.jpg",
+    "img/1798560294368-3.jpg": "img/1798560294368-3-t.jpg",
+    "img/1798560298719-4.jpg": "img/1798560298719-4-t.jpg",
+    "img/1798560303099-5.jpg": "img/1798560303099-5-t.jpg"
+   }
   },
   {
    "id": "almira-hotel-thermal-spa-convention",
@@ -2810,13 +4049,21 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#e3d9f7",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560251487-0.jpg",
+   "imgs": ["img/1798560251487-0.jpg", "img/1798560257637-1.jpg", "img/1798560261940-2.jpg", "img/1798560267590-3.jpg", "img/1798560272048-4.jpg", "img/1798560276213-5.jpg"],
    "price": 0,
    "d": "A premier city and thermal wellness hotel in central Bursa fed by natural mineral springs.",
    "amen": ["Natural thermal pools", "Extensive spa", "Rooftop restaurant"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Bursa, not the hotel (resized, labelled, some cropped). Wikimedia Commons: Derbrauni, CC BY 4.0; Dosseman, CC BY-SA 4.0; Canercangul, CC BY-SA 4.0; Karelj, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798560251487-0.jpg": "img/1798560251487-0-t.jpg",
+    "img/1798560257637-1.jpg": "img/1798560257637-1-t.jpg",
+    "img/1798560261940-2.jpg": "img/1798560261940-2-t.jpg",
+    "img/1798560267590-3.jpg": "img/1798560267590-3-t.jpg",
+    "img/1798560272048-4.jpg": "img/1798560272048-4-t.jpg",
+    "img/1798560276213-5.jpg": "img/1798560276213-5-t.jpg"
+   }
   },
   {
    "id": "doga-thermal-health-spa",
@@ -2825,13 +4072,21 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#e3d9f7",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560307966-0.jpg",
+   "imgs": ["img/1798560307966-0.jpg", "img/1798560312649-1.jpg", "img/1798560318754-2.jpg", "img/1798560323292-3.jpg", "img/1798560328308-4.jpg", "img/1798560333112-5.jpg"],
    "price": 0,
    "d": "Situated in Karahayıt near Pamukkale, specializing in mineral-rich thermal wellness stays.",
    "amen": ["Red thermal water pools", "Physiotherapy center", "Spa"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Pamukkale, not the hotel (resized, labelled, some cropped). Wikimedia Commons: Biologg, CC BY-SA 4.0; Antoine Taveneaux, CC BY-SA 3.0; Bernard Gagnon, CC BY-SA 3.0; Carole Raddato from FRANKFURT, Germany, CC BY-SA 2.0",
+   "thumbs": {
+    "img/1798560307966-0.jpg": "img/1798560307966-0-t.jpg",
+    "img/1798560312649-1.jpg": "img/1798560312649-1-t.jpg",
+    "img/1798560318754-2.jpg": "img/1798560318754-2-t.jpg",
+    "img/1798560323292-3.jpg": "img/1798560323292-3-t.jpg",
+    "img/1798560328308-4.jpg": "img/1798560328308-4-t.jpg",
+    "img/1798560333112-5.jpg": "img/1798560333112-5-t.jpg"
+   }
   },
   {
    "id": "richmond-pamukkale-thermal",
@@ -2840,13 +4095,21 @@ Object.assign(CONTENT, {
    "stars": 5,
    "e": "🏨",
    "c": "#e3d9f7",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560312649-1.jpg",
+   "imgs": ["img/1798560312649-1.jpg", "img/1798560318754-2.jpg", "img/1798560323292-3.jpg", "img/1798560328308-4.jpg", "img/1798560333112-5.jpg", "img/1798560307966-0.jpg"],
    "price": 0,
    "d": "A resort-style thermal hotel located minutes from Pamukkale's famous white travertine terraces.",
    "amen": ["Thermal baths", "Pine forest gardens", "Spa facilities"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Pamukkale, not the hotel (resized, labelled, some cropped). Wikimedia Commons: Biologg, CC BY-SA 4.0; Antoine Taveneaux, CC BY-SA 3.0; Bernard Gagnon, CC BY-SA 3.0; Carole Raddato from FRANKFURT, Germany, CC BY-SA 2.0",
+   "thumbs": {
+    "img/1798560307966-0.jpg": "img/1798560307966-0-t.jpg",
+    "img/1798560312649-1.jpg": "img/1798560312649-1-t.jpg",
+    "img/1798560318754-2.jpg": "img/1798560318754-2-t.jpg",
+    "img/1798560323292-3.jpg": "img/1798560323292-3-t.jpg",
+    "img/1798560328308-4.jpg": "img/1798560328308-4-t.jpg",
+    "img/1798560333112-5.jpg": "img/1798560333112-5-t.jpg"
+   }
   },
   {
    "id": "museum-hotel-antakya",
@@ -2879,13 +4142,22 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#e3d9f7",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560228085-2.jpg",
+   "imgs": ["img/1798560228085-2.jpg", "img/1798560232268-3.jpg", "img/1798560238155-4.jpg", "img/1798560242452-5.jpg", "img/1798560247123-6.jpg", "img/1798560218727-0.jpg", "img/1798560223175-1.jpg"],
    "price": 0,
    "d": "Set inside a restored 16th-century Ottoman inn right across from Ankara Castle.",
    "amen": ["Historic caravanserai setting", "Museum proximity", "Brasserie"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Ankara, not the hotel (resized and labelled). Wikimedia Commons: Diego Delso, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798560218727-0.jpg": "img/1798560218727-0-t.jpg",
+    "img/1798560223175-1.jpg": "img/1798560223175-1-t.jpg",
+    "img/1798560228085-2.jpg": "img/1798560228085-2-t.jpg",
+    "img/1798560232268-3.jpg": "img/1798560232268-3-t.jpg",
+    "img/1798560238155-4.jpg": "img/1798560238155-4-t.jpg",
+    "img/1798560242452-5.jpg": "img/1798560242452-5-t.jpg",
+    "img/1798560247123-6.jpg": "img/1798560247123-6-t.jpg"
+   }
   },
   {
    "id": "mardius-tarihi-konak",
@@ -2894,13 +4166,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#e3d9f7",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560338659-0.jpg",
+   "imgs": ["img/1798560338659-0.jpg", "img/1798560344895-1.jpg", "img/1798560349230-2.jpg", "img/1798560353251-3.jpg", "img/1798560358057-4.jpg", "img/1798560362039-5.jpg"],
    "price": 0,
    "d": "A restored 14th-century stone mansion in Old Mardin with sweeping views over northern Mesopotamia.",
    "amen": ["Mesopotamian plains views", "Stone mansion", "Regional dining"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Mardin, not the hotel (resized and labelled). Wikimedia Commons: MSinjari, CC BY-SA 4.0; Nevit Dilmen, CC BY-SA 3.0; Kaya Elifnur 72, CC BY-SA 4.0; Florian Koch French translation by Yolan Chériaux, CC BY-SA 2.0; Ben Bender, CC BY-SA 3.0; Abdullah Alzowiny, CC BY 4.0",
+   "thumbs": {
+    "img/1798560338659-0.jpg": "img/1798560338659-0-t.jpg",
+    "img/1798560344895-1.jpg": "img/1798560344895-1-t.jpg",
+    "img/1798560349230-2.jpg": "img/1798560349230-2-t.jpg",
+    "img/1798560353251-3.jpg": "img/1798560353251-3-t.jpg",
+    "img/1798560358057-4.jpg": "img/1798560358057-4-t.jpg",
+    "img/1798560362039-5.jpg": "img/1798560362039-5-t.jpg"
+   }
   },
   {
    "id": "izala-hotel",
@@ -2909,13 +4189,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#e3d9f7",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560344895-1.jpg",
+   "imgs": ["img/1798560344895-1.jpg", "img/1798560349230-2.jpg", "img/1798560353251-3.jpg", "img/1798560358057-4.jpg", "img/1798560362039-5.jpg", "img/1798560338659-0.jpg"],
    "price": 0,
    "d": "A traditional yellow-limestone boutique hotel overlooking the historic skyline of Mardin.",
    "amen": ["Stone terrace", "Historic architecture", "Central Old City"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Mardin, not the hotel (resized and labelled). Wikimedia Commons: MSinjari, CC BY-SA 4.0; Nevit Dilmen, CC BY-SA 3.0; Kaya Elifnur 72, CC BY-SA 4.0; Florian Koch French translation by Yolan Chériaux, CC BY-SA 2.0; Ben Bender, CC BY-SA 3.0; Abdullah Alzowiny, CC BY 4.0",
+   "thumbs": {
+    "img/1798560338659-0.jpg": "img/1798560338659-0-t.jpg",
+    "img/1798560344895-1.jpg": "img/1798560344895-1-t.jpg",
+    "img/1798560349230-2.jpg": "img/1798560349230-2-t.jpg",
+    "img/1798560353251-3.jpg": "img/1798560353251-3-t.jpg",
+    "img/1798560358057-4.jpg": "img/1798560358057-4-t.jpg",
+    "img/1798560362039-5.jpg": "img/1798560362039-5-t.jpg"
+   }
   },
   {
    "id": "hotel-ickale",
@@ -2924,13 +4212,22 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#e3d9f7",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560232268-3.jpg",
+   "imgs": ["img/1798560232268-3.jpg", "img/1798560238155-4.jpg", "img/1798560242452-5.jpg", "img/1798560247123-6.jpg", "img/1798560218727-0.jpg", "img/1798560223175-1.jpg", "img/1798560228085-2.jpg"],
    "price": 0,
    "d": "A classic, reliable 4-star business and city hotel situated near Anıtkabir in central Ankara.",
    "amen": ["Indoor pool", "Sauna", "Central Ankara location"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Ankara, not the hotel (resized and labelled). Wikimedia Commons: Diego Delso, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798560218727-0.jpg": "img/1798560218727-0-t.jpg",
+    "img/1798560223175-1.jpg": "img/1798560223175-1-t.jpg",
+    "img/1798560228085-2.jpg": "img/1798560228085-2-t.jpg",
+    "img/1798560232268-3.jpg": "img/1798560232268-3-t.jpg",
+    "img/1798560238155-4.jpg": "img/1798560238155-4-t.jpg",
+    "img/1798560242452-5.jpg": "img/1798560242452-5-t.jpg",
+    "img/1798560247123-6.jpg": "img/1798560247123-6-t.jpg"
+   }
   },
   {
    "id": "the-green-park-hotel-ankara",
@@ -2939,13 +4236,22 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#e3d9f7",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560238155-4.jpg",
+   "imgs": ["img/1798560238155-4.jpg", "img/1798560242452-5.jpg", "img/1798560247123-6.jpg", "img/1798560218727-0.jpg", "img/1798560223175-1.jpg", "img/1798560228085-2.jpg", "img/1798560232268-3.jpg"],
    "price": 0,
    "d": "A comfortable, full-service 4-star hotel located in Ankara's Çankaya district.",
    "amen": ["Indoor pool", "Spa", "Fitness center", "Business facilities"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Ankara, not the hotel (resized and labelled). Wikimedia Commons: Diego Delso, CC BY-SA 4.0",
+   "thumbs": {
+    "img/1798560218727-0.jpg": "img/1798560218727-0-t.jpg",
+    "img/1798560223175-1.jpg": "img/1798560223175-1-t.jpg",
+    "img/1798560228085-2.jpg": "img/1798560228085-2-t.jpg",
+    "img/1798560232268-3.jpg": "img/1798560232268-3-t.jpg",
+    "img/1798560238155-4.jpg": "img/1798560238155-4-t.jpg",
+    "img/1798560242452-5.jpg": "img/1798560242452-5-t.jpg",
+    "img/1798560247123-6.jpg": "img/1798560247123-6-t.jpg"
+   }
   },
   {
    "id": "kitap-evi-hotel",
@@ -2977,13 +4283,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#e3d9f7",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560257637-1.jpg",
+   "imgs": ["img/1798560257637-1.jpg", "img/1798560261940-2.jpg", "img/1798560267590-3.jpg", "img/1798560272048-4.jpg", "img/1798560276213-5.jpg", "img/1798560251487-0.jpg"],
    "price": 0,
    "d": "A well-rated 4-star wellness hotel in Bursa's Çekirge thermal district offering mineral spring baths.",
    "amen": ["Natural thermal pools", "Turkish hammam", "Spa"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Bursa, not the hotel (resized, labelled, some cropped). Wikimedia Commons: Derbrauni, CC BY 4.0; Dosseman, CC BY-SA 4.0; Canercangul, CC BY-SA 4.0; Karelj, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798560251487-0.jpg": "img/1798560251487-0-t.jpg",
+    "img/1798560257637-1.jpg": "img/1798560257637-1-t.jpg",
+    "img/1798560261940-2.jpg": "img/1798560261940-2-t.jpg",
+    "img/1798560267590-3.jpg": "img/1798560267590-3-t.jpg",
+    "img/1798560272048-4.jpg": "img/1798560272048-4-t.jpg",
+    "img/1798560276213-5.jpg": "img/1798560276213-5-t.jpg"
+   }
   },
   {
    "id": "hierapark-thermal-spa-hotel",
@@ -2992,13 +4306,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#e3d9f7",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560318754-2.jpg",
+   "imgs": ["img/1798560318754-2.jpg", "img/1798560323292-3.jpg", "img/1798560328308-4.jpg", "img/1798560333112-5.jpg", "img/1798560307966-0.jpg", "img/1798560312649-1.jpg"],
    "price": 0,
    "d": "Located in Karahayıt near Pamukkale, offering mid-range access to therapeutic mineral waters.",
    "amen": ["Red thermal water pools", "Indoor/outdoor pools", "Spa"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Pamukkale, not the hotel (resized, labelled, some cropped). Wikimedia Commons: Biologg, CC BY-SA 4.0; Antoine Taveneaux, CC BY-SA 3.0; Bernard Gagnon, CC BY-SA 3.0; Carole Raddato from FRANKFURT, Germany, CC BY-SA 2.0",
+   "thumbs": {
+    "img/1798560307966-0.jpg": "img/1798560307966-0-t.jpg",
+    "img/1798560312649-1.jpg": "img/1798560312649-1-t.jpg",
+    "img/1798560318754-2.jpg": "img/1798560318754-2-t.jpg",
+    "img/1798560323292-3.jpg": "img/1798560323292-3-t.jpg",
+    "img/1798560328308-4.jpg": "img/1798560328308-4-t.jpg",
+    "img/1798560333112-5.jpg": "img/1798560333112-5-t.jpg"
+   }
   },
   {
    "id": "reyhani-kasri-hotel",
@@ -3007,13 +4329,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#e3d9f7",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560349230-2.jpg",
+   "imgs": ["img/1798560349230-2.jpg", "img/1798560353251-3.jpg", "img/1798560358057-4.jpg", "img/1798560362039-5.jpg", "img/1798560338659-0.jpg", "img/1798560344895-1.jpg"],
    "price": 0,
    "d": "A traditional yellow-stone 4-star boutique hotel situated along Old Mardin's historic main street.",
    "amen": ["Mesopotamian plains terrace", "Historic stone building"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Mardin, not the hotel (resized and labelled). Wikimedia Commons: MSinjari, CC BY-SA 4.0; Nevit Dilmen, CC BY-SA 3.0; Kaya Elifnur 72, CC BY-SA 4.0; Florian Koch French translation by Yolan Chériaux, CC BY-SA 2.0; Ben Bender, CC BY-SA 3.0; Abdullah Alzowiny, CC BY 4.0",
+   "thumbs": {
+    "img/1798560338659-0.jpg": "img/1798560338659-0-t.jpg",
+    "img/1798560344895-1.jpg": "img/1798560344895-1-t.jpg",
+    "img/1798560349230-2.jpg": "img/1798560349230-2-t.jpg",
+    "img/1798560353251-3.jpg": "img/1798560353251-3-t.jpg",
+    "img/1798560358057-4.jpg": "img/1798560358057-4-t.jpg",
+    "img/1798560362039-5.jpg": "img/1798560362039-5-t.jpg"
+   }
   },
   {
    "id": "artuklu-kervansarayi",
@@ -3022,13 +4352,21 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#e3d9f7",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560353251-3.jpg",
+   "imgs": ["img/1798560353251-3.jpg", "img/1798560358057-4.jpg", "img/1798560362039-5.jpg", "img/1798560338659-0.jpg", "img/1798560344895-1.jpg", "img/1798560349230-2.jpg"],
    "price": 0,
    "d": "Set inside a genuine medieval stone inn in Old Mardin, offering deep historical character.",
    "amen": ["13th-century caravanserai", "Vaulted stone rooms", "Courtyard"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Mardin, not the hotel (resized and labelled). Wikimedia Commons: MSinjari, CC BY-SA 4.0; Nevit Dilmen, CC BY-SA 3.0; Kaya Elifnur 72, CC BY-SA 4.0; Florian Koch French translation by Yolan Chériaux, CC BY-SA 2.0; Ben Bender, CC BY-SA 3.0; Abdullah Alzowiny, CC BY 4.0",
+   "thumbs": {
+    "img/1798560338659-0.jpg": "img/1798560338659-0-t.jpg",
+    "img/1798560344895-1.jpg": "img/1798560344895-1-t.jpg",
+    "img/1798560349230-2.jpg": "img/1798560349230-2-t.jpg",
+    "img/1798560353251-3.jpg": "img/1798560353251-3-t.jpg",
+    "img/1798560358057-4.jpg": "img/1798560358057-4-t.jpg",
+    "img/1798560362039-5.jpg": "img/1798560362039-5-t.jpg"
+   }
   },
   {
    "id": "zorlu-grand-hotel-trabzon",
@@ -3037,13 +4375,20 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#e3d9f7",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560366242-0.jpg",
+   "imgs": ["img/1798560366242-0.jpg", "img/1798560371851-1.jpg", "img/1798560376269-2.jpg", "img/1798560380781-3.jpg", "img/1798560384883-4.jpg"],
    "price": 0,
    "d": "A landmark 4-star city hotel in central Trabzon combining traditional Black Sea motifs with modern comfort.",
    "amen": ["Indoor pool", "Spa", "Central Meydan square location"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Trabzon, not the hotel (resized and labelled). Wikimedia Commons: BSRF, CC BY-SA 4.0; Dosseman, CC BY-SA 4.0; Francesco Bini, CC BY-SA 4.0; Radosław Botev, CC BY 3.0 pl; İhsan Deniz Kılıçoğlu, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798560366242-0.jpg": "img/1798560366242-0-t.jpg",
+    "img/1798560371851-1.jpg": "img/1798560371851-1-t.jpg",
+    "img/1798560376269-2.jpg": "img/1798560376269-2-t.jpg",
+    "img/1798560380781-3.jpg": "img/1798560380781-3-t.jpg",
+    "img/1798560384883-4.jpg": "img/1798560384883-4-t.jpg"
+   }
   },
   {
    "id": "foleya-mountain-resort-4-star",
@@ -3052,13 +4397,20 @@ Object.assign(CONTENT, {
    "stars": 4,
    "e": "🏨",
    "c": "#e3d9f7",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560371851-1.jpg",
+   "imgs": ["img/1798560371851-1.jpg", "img/1798560376269-2.jpg", "img/1798560380781-3.jpg", "img/1798560384883-4.jpg", "img/1798560366242-0.jpg"],
    "price": 0,
    "d": "A scenic 4-star mountain retreat in Trabzon's Tonya highlands, ideal for exploring the Black Sea region.",
    "amen": ["Alpine highland setting", "Spa", "Valley views"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Trabzon, not the hotel (resized and labelled). Wikimedia Commons: BSRF, CC BY-SA 4.0; Dosseman, CC BY-SA 4.0; Francesco Bini, CC BY-SA 4.0; Radosław Botev, CC BY 3.0 pl; İhsan Deniz Kılıçoğlu, CC BY-SA 3.0",
+   "thumbs": {
+    "img/1798560366242-0.jpg": "img/1798560366242-0-t.jpg",
+    "img/1798560371851-1.jpg": "img/1798560371851-1-t.jpg",
+    "img/1798560376269-2.jpg": "img/1798560376269-2-t.jpg",
+    "img/1798560380781-3.jpg": "img/1798560380781-3-t.jpg",
+    "img/1798560384883-4.jpg": "img/1798560384883-4-t.jpg"
+   }
   },
   {
    "id": "venus-suite-hotel",
@@ -3067,13 +4419,21 @@ Object.assign(CONTENT, {
    "stars": 3,
    "e": "🏨",
    "c": "#e3d9f7",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560323292-3.jpg",
+   "imgs": ["img/1798560323292-3.jpg", "img/1798560328308-4.jpg", "img/1798560333112-5.jpg", "img/1798560307966-0.jpg", "img/1798560312649-1.jpg", "img/1798560318754-2.jpg"],
    "price": 0,
    "d": "A clean, friendly 3-star boutique hotel in Pamukkale within walking distance of the white travertines.",
    "amen": ["Outdoor pool", "Travertine views", "Family-run"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Pamukkale, not the hotel (resized, labelled, some cropped). Wikimedia Commons: Biologg, CC BY-SA 4.0; Antoine Taveneaux, CC BY-SA 3.0; Bernard Gagnon, CC BY-SA 3.0; Carole Raddato from FRANKFURT, Germany, CC BY-SA 2.0",
+   "thumbs": {
+    "img/1798560307966-0.jpg": "img/1798560307966-0-t.jpg",
+    "img/1798560312649-1.jpg": "img/1798560312649-1-t.jpg",
+    "img/1798560318754-2.jpg": "img/1798560318754-2-t.jpg",
+    "img/1798560323292-3.jpg": "img/1798560323292-3-t.jpg",
+    "img/1798560328308-4.jpg": "img/1798560328308-4-t.jpg",
+    "img/1798560333112-5.jpg": "img/1798560333112-5-t.jpg"
+   }
   },
   {
    "id": "melrose-viewpoint-hotel",
@@ -3082,13 +4442,21 @@ Object.assign(CONTENT, {
    "stars": 3,
    "e": "🏨",
    "c": "#e3d9f7",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560328308-4.jpg",
+   "imgs": ["img/1798560328308-4.jpg", "img/1798560333112-5.jpg", "img/1798560307966-0.jpg", "img/1798560312649-1.jpg", "img/1798560318754-2.jpg", "img/1798560323292-3.jpg"],
    "price": 0,
    "d": "A budget-friendly 3-star stay in Pamukkale known for its hospitable staff and sunset terrace.",
    "amen": ["Travertine terrace views", "Outdoor pool", "Organic garden"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Pamukkale, not the hotel (resized, labelled, some cropped). Wikimedia Commons: Biologg, CC BY-SA 4.0; Antoine Taveneaux, CC BY-SA 3.0; Bernard Gagnon, CC BY-SA 3.0; Carole Raddato from FRANKFURT, Germany, CC BY-SA 2.0",
+   "thumbs": {
+    "img/1798560307966-0.jpg": "img/1798560307966-0-t.jpg",
+    "img/1798560312649-1.jpg": "img/1798560312649-1-t.jpg",
+    "img/1798560318754-2.jpg": "img/1798560318754-2-t.jpg",
+    "img/1798560323292-3.jpg": "img/1798560323292-3-t.jpg",
+    "img/1798560328308-4.jpg": "img/1798560328308-4-t.jpg",
+    "img/1798560333112-5.jpg": "img/1798560333112-5-t.jpg"
+   }
   },
   {
    "id": "zinciriye-hotel",
@@ -3097,13 +4465,21 @@ Object.assign(CONTENT, {
    "stars": 3,
    "e": "🏨",
    "c": "#e3d9f7",
-   "img": "",
-   "imgs": [],
+   "img": "img/1798560358057-4.jpg",
+   "imgs": ["img/1798560358057-4.jpg", "img/1798560362039-5.jpg", "img/1798560338659-0.jpg", "img/1798560344895-1.jpg", "img/1798560349230-2.jpg", "img/1798560353251-3.jpg"],
    "price": 0,
    "d": "An atmospheric 3-star heritage hotel set right below the historic Zinciriye Madrasa in Mardin.",
    "amen": ["Panoramic terrace", "Historic stone architecture", "Old Mardin"],
    "rooms": [],
-   "credit": ""
+   "credit": "Area photos of Mardin, not the hotel (resized and labelled). Wikimedia Commons: MSinjari, CC BY-SA 4.0; Nevit Dilmen, CC BY-SA 3.0; Kaya Elifnur 72, CC BY-SA 4.0; Florian Koch French translation by Yolan Chériaux, CC BY-SA 2.0; Ben Bender, CC BY-SA 3.0; Abdullah Alzowiny, CC BY 4.0",
+   "thumbs": {
+    "img/1798560338659-0.jpg": "img/1798560338659-0-t.jpg",
+    "img/1798560344895-1.jpg": "img/1798560344895-1-t.jpg",
+    "img/1798560349230-2.jpg": "img/1798560349230-2-t.jpg",
+    "img/1798560353251-3.jpg": "img/1798560353251-3-t.jpg",
+    "img/1798560358057-4.jpg": "img/1798560358057-4-t.jpg",
+    "img/1798560362039-5.jpg": "img/1798560362039-5-t.jpg"
+   }
   }
  ],
  "hotelInfo": {
