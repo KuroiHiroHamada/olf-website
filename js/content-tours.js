@@ -71,6 +71,36 @@ Object.assign(CONTENT, {
    "d": "Turquoise coast, old town harbour and waterfalls.",
    "hl": ["Kaleici old town", "Duden waterfalls", "Boat trip along the coast"],
    "img": "img/1795123734530.jpg"
+  },
+  {
+   "id": "fatih-mosques",
+   "n": "Mosques and Monuments of Fatih",
+   "region": "xmxauyvh9",
+   "e": "🕌",
+   "c": "linear-gradient(160deg,#f6d365,#fda085)",
+   "img": "img/1798563536340-9.jpg",
+   "days": "",
+   "price": "",
+   "d": "See the great Ottoman mosques of old Istanbul and the Roman Valens Aqueduct.",
+   "hl": ["Süleymaniye Mosque", "Laleli Mosque", "Valens Aqueduct"],
+   "thumbs": {
+    "img/1798563536340-9.jpg": "img/1798563536340-9-t.jpg"
+   }
+  },
+  {
+   "id": "laleli-shopping",
+   "n": "Laleli and Grand Bazaar Shopping",
+   "region": "xmxauyvh9",
+   "e": "🛍️",
+   "c": "linear-gradient(160deg,#fbc2eb,#a6c1ee)",
+   "img": "img/1798563540542-10.jpg",
+   "days": "",
+   "price": "",
+   "d": "Browse the clothing shops of Laleli, then walk to the historic Grand Bazaar.",
+   "hl": ["Laleli fashion streets", "Grand Bazaar", "Beyazıt Square"],
+   "thumbs": {
+    "img/1798563540542-10.jpg": "img/1798563540542-10-t.jpg"
+   }
   }
  ],
  "tourInfo": {
