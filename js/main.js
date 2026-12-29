@@ -136,10 +136,12 @@ function esc2(s){return String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&l
 
 // ===== Share button on houses, hotels, tours and shop items =====
 // uses the item's preview page (p/...) when there is one, otherwise a direct link that also opens the item
+// the name on a card is also a link to the item's own page (for search engines and "open in new tab"); a normal click opens the item here
+const itemLink=(key,name)=>`<a class="nl" href="p/${esc2(String(key).replace(/[^a-z0-9_-]/gi,"_"))}.html" onclick="if(!event.ctrlKey&&!event.metaKey&&!event.shiftKey)event.preventDefault();else event.stopPropagation()">${esc2(name)}</a>`;
 let SHP=null;const shLoad=()=>SHP||(SHP=fetch("p/list.json"+(window.__V?"?v="+encodeURIComponent(window.__V):"")).then(r=>r.ok?r.json():[]).then(a=>window.__SHL=new Set(a)).catch(()=>{SHP=null}));
 function shareBtn(key,name,to){shLoad();return `<span class="shw"><button type="button" class="btn shb" aria-expanded="false" data-key="${esc2(String(key).replace(/[^a-z0-9_-]/gi,"_"))}" data-name="${esc2(name)}" data-to="${esc2(to)}" onclick="shareIt(this)"><svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="M8.6 10.5l6.8-4M8.6 13.5l6.8 4"/></svg>Share</button></span>`}
 async function shareIt(b){const w=b.parentElement,old=w.querySelector(".shm");if(old){old.remove();b.setAttribute("aria-expanded","false");return}
- const d=b.dataset,url=new URL(window.__SHL&&window.__SHL.has(d.key)?"p/"+d.key+".html":d.to,location.href.split("#")[0]).href,title=d.name+" | OLF";
+ const d=b.dataset,url=new URL(window.__SHL&&window.__SHL.has(d.key)?"p/"+d.key+".html":d.to,document.baseURI.split("#")[0]).href,title=d.name+" | OLF";
  if(navigator.share&&matchMedia("(pointer:coarse)").matches){try{await navigator.share({title,url});return}catch(e){if(e.name=="AbortError")return}}
  b.setAttribute("aria-expanded","true");w.insertAdjacentHTML("beforeend",`<span class="shm"><a href="https://wa.me/?text=${encodeURIComponent(title+"\n"+url)}" target="_blank" rel="noopener">WhatsApp</a><button type="button">Copy link</button></span>`);
  const c=w.querySelector(".shm button");c.onclick=async()=>{let ok=false;try{await navigator.clipboard.writeText(url);ok=true}catch(e){}if(ok){c.textContent="Copied ✓";setTimeout(()=>{c.textContent="Copy link"},2500)}else prompt("Copy this link:",url)}}

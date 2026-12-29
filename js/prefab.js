@@ -2,7 +2,7 @@ const HOUSES=CONTENT.houses,FH=2.8,WH=2.7,T=.12,$=i=>document.getElementById(i);
 const DEF=[[["l",0,0,5,4],["h",5,0,1.5,7.5],["k",6.5,0,3,3.5],["t",6.5,3.5,3,1.5],["b",0,4,5,3.5],["b",6.5,5,3,2.5]]];
 const pl=h=>h.plan&&h.plan.length?h.plan:DEF;
 const NAMES={l:"Living room",k:"Kitchen",b:"Bedroom",t:"Bathroom",h:"Hall",s:"Stairs",o:"Terrace",n:"Balcony"};
-$("houses").innerHTML=HOUSES.map((h,i)=>`<div class="house" onclick="openHouse(${i})"><div class="pic" style="background:${h.c}">${h.img?`<img src="${h.img}" alt="">`:h.e}</div><div class="in"><h3 style="text-align:left;margin:0">${h.n}</h3><span class="tag">${h.size||""}</span>${h.type?`<span class="tag">${h.type}</span>`:""}<span class="tag">${pl(h).length} floor${pl(h).length>1?"s":""}</span><p style="margin-top:8px">${h.price||""}</p><p style="color:var(--blue);margin-top:6px">Click to explore in 3D →</p><button class="btn pbtn" onclick="event.stopPropagation();showPlan(${i})">📐 Floor plan</button><label class="cmpl" onclick="event.stopPropagation()"><input type="checkbox" aria-label="Compare ${h.n}" onchange="pickCmp(${i},this)"> Compare</label></div></div>`).join("");
+$("houses").innerHTML=HOUSES.map((h,i)=>`<div class="house" onclick="openHouse(${i})"><div class="pic" style="background:${h.c}">${h.img?`<img src="${h.img}" alt="">`:h.e}</div><div class="in"><h3 style="text-align:left;margin:0">${itemLink("house-"+hSlug(h.n),h.n)}</h3><span class="tag">${h.size||""}</span>${h.type?`<span class="tag">${h.type}</span>`:""}<span class="tag">${pl(h).length} floor${pl(h).length>1?"s":""}</span><p style="margin-top:8px">${h.price||""}</p><p style="color:var(--blue);margin-top:6px">Click to explore in 3D →</p><button class="btn pbtn" onclick="event.stopPropagation();showPlan(${i})">📐 Floor plan</button><label class="cmpl" onclick="event.stopPropagation()"><input type="checkbox" aria-label="Compare ${h.n}" onchange="pickCmp(${i},this)"> Compare</label></div></div>`).join("");
 let R,S,C,G,HL,DL,PL,M=null,Q={},COL=[],ST=[],H0,ctr={x:0,z:0},topH=3,mode="out",fl=0,cur=0,P={x:0,z:0},py=0,cy=0,ry=0,rx=0,az=.7,oe=.3,dist=16,fov=75,drag=0,mv={f:0,s:0,t:0};
 const TRIM="#f6f6f2",GY=-.35;
 const inr=(r,x,z)=>x>r[1]&&x<r[1]+r[3]&&z>r[2]&&z<r[2]+r[4],isO=r=>r[0]=="o"||r[0]=="n",cond=(rs,x,z)=>rs.some(r=>!isO(r)&&inr(r,x,z));
@@ -322,7 +322,7 @@ function showPlan(i){const h=HOUSES[i],ph=(h.plans||[]).filter(Boolean),im=docum
  c.innerHTML=b;im.querySelector(".imb").classList.add("big");im.classList.add("open")}
 
 // links to one house: #h/rh-210 (older links with a position number, #h/3, still work)
-const hSlug=s=>String(s??"").trim().toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"");
+function hSlug(s){return String(s??"").trim().toLowerCase().replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"")}
 function hashHouse(){const m=location.hash.match(/^#h\/([a-z0-9-]+)/i);if(!m)return;let i=HOUSES.findIndex(h=>hSlug(h.n)==m[1].toLowerCase());if(i<0&&/^\d+$/.test(m[1])&&HOUSES[+m[1]])i=+m[1];if(i>=0)setTimeout(()=>openHouse(i),300)}
 addEventListener("hashchange",hashHouse);hashHouse();
 

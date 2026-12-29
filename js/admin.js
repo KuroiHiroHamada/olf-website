@@ -273,7 +273,7 @@ async function shareSync(){if(!ready())return;const base=location.origin+locatio
  try{msg("Preparing share pages...");const keep=SHA,S=await fetchRemote();SHA=keep;const head=(await g("ref/heads/"+G.b+"?_="+Date.now())).object.sha,tree=(await g("commits/"+head)).tree.sha,root=await g("trees/"+tree),pt=root.tree.find(x=>x.path=="p"&&x.type=="tree"),have=new Set(pt?(await g("trees/"+pt.sha)).tree.map(x=>"p/"+x.path):[]);
   const it=shareItems(S,have);if(!it.length){msg("Nothing to share yet");return}
   if(!confirm("Create or refresh "+it.length+" share pages for your published houses, hotels, tours and shop items?")){msg("Share pages not changed");return}
-  const files=it.map(x=>["p/"+x.k+".html",sharePage(x,base)]);files.push(["p/list.json",shareList(it)]);
+  const files=it.map(x=>["p/"+x.k+".html",sharePage(x,base,S)]);files.push(["p/list.json",shareList(it)]);
   const sm=await ghGet("sitemap.xml");if(sm)files.push(["sitemap.xml",shareSitemap(sm.text,it,base,new Date().toISOString().slice(0,10))]);
   msg("Saving "+it.length+" share pages...");const nt=await g("trees",{base_tree:tree,tree:files.map(([path,content])=>({path,mode:"100644",type:"blob",content}))});
   if(nt.sha==tree){msg("Share pages are already up to date");return}
