@@ -180,9 +180,12 @@ const CONTENT = {
    "d": "One partner for shipping, housing, travel and sourcing.",
    "more": "Instead of juggling several companies, you deal with one team that can handle your cargo, your property and your trip to Turkey.",
    "pts": ["Six services under one roof", "One point of contact", "Less paperwork and fewer delays"],
-   "img": "",
+   "img": "img/1798686645724.jpg",
    "href": "index.html#services",
-   "cta": "See our services"
+   "cta": "See our services",
+   "thumbs": {
+    "img/1798686645724.jpg": "img/1798686645724-t.jpg"
+   }
   },
   {
    "ic": "🌍",
@@ -190,9 +193,12 @@ const CONTENT = {
    "d": "Door-to-door cargo between Turkey and Ghana.",
    "more": "We operate with offices in Istanbul and Accra, so we understand both ends of the journey your goods or plans take.",
    "pts": ["Presence in Turkey and Ghana", "Knowledge of both markets", "Guidance you can ask for in person"],
-   "img": "",
+   "img": "img/1798686660903.jpg",
    "href": "faq.html",
-   "cta": "Read our FAQ"
+   "cta": "Read our FAQ",
+   "thumbs": {
+    "img/1798686660903.jpg": "img/1798686660903-t.jpg"
+   }
   },
   {
    "ic": "⚡",
@@ -200,9 +206,12 @@ const CONTENT = {
    "d": "Book online in a minute through WhatsApp or email.",
    "more": "Fill in a short form and your booking arrives straight on WhatsApp or email, so you can chat with us right away.",
    "pts": ["Quick online booking", "Talk to us on WhatsApp", "Pick the services you need in one go"],
-   "img": "",
+   "img": "img/1798686669899.jpg",
    "href": "book.html",
-   "cta": "Book now"
+   "cta": "Book now",
+   "thumbs": {
+    "img/1798686669899.jpg": "img/1798686669899-t.jpg"
+   }
   }
  ],
  "faq": [
@@ -364,7 +373,7 @@ const CONTENT = {
   }
  ],
  "meta": {
-  "at": "2026-12-29T19:51:51.444Z",
-  "by": "a computer"
+  "at": "2026-12-31T03:11:31.438Z",
+  "by": "a phone"
  }
 };
