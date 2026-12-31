@@ -22,16 +22,16 @@ Object.assign(CONTENT, {
    "e": "👗",
    "c": "#f9d5ec",
    "price": 0,
-   "sizes": ["S", "M", "L", "XL", "XXL"],
+   "sizes": ["44", "46", "48", "50"],
    "d": "Dresses and matching sets for church, weddings and parties.",
-   "specs": ["Styles: Tiered, printed midi, long plain, pleated skirt, and tunic with trousers", "Length: Knee, midi and full length", "Sleeves: Short, puff, long and cape styles", "Colours: Plain and printed, as shown in the photos", "Sizes: S to XXL", "Care: Hand wash or gentle machine wash", "Good for: Church, weddings, parties and work events"],
+   "specs": ["Styles: Tiered, printed midi, long plain, pleated skirt, and tunic with trousers", "Length: Knee, midi and full length", "Sleeves: Short, puff, long and cape styles", "Colours: Plain and printed, as shown in the photos", "Sizes: 44 to 50", "Care: Hand wash or gentle machine wash", "Good for: Church, weddings, parties and work events"],
    "more": "A collection of elegant dresses and matching sets, made with fuller figures in mind. Choose from tiered ruffle dresses, plain dresses with flowing sleeves, printed belted midi dresses, pleated skirt outfits, and tunics with wide trousers. Swipe through the photos, pick the ones you like and choose your size. Add it to the cart, then tell us the colour or style you want when you send your order on WhatsApp.",
-   "imgs": ["img/1795854900518-0.jpg", "img/1795854904447-1.jpg", "img/1795854907178-2.jpg", "img/1795854910092-3.jpg", "img/1795854912790-4.jpg", "img/1795854915919-5.jpg", "img/1795854919272-6.jpg", "img/1795854922104-7.jpg", "img/1795854925012-8.jpg", "img/1795854927772-9.jpg", "img/1795854931204-10.jpg", "img/1795854935006-11.jpg", "img/1795854937615-12.jpg", "img/1795854940933-13.jpg", "img/1795854944670-14.jpg", "img/1795854947483-15.jpg", "img/1795854950493-16.jpg", "img/1795854953409-17.jpg", "img/1795854956012-18.jpg", "img/1795854958751-19.jpg", "img/1795854961658-20.jpg", "img/1796159288670-0.jpg", "img/1796159294242-1.jpg"],
+   "imgs": ["img/1795854900518-0.jpg", "img/1795854904447-1.jpg", "img/1795854907178-2.jpg", "img/1795854910092-3.jpg", "img/1795854912790-4.jpg", "img/1795854915919-5.jpg", "img/1795854919272-6.jpg", "img/1795854922104-7.jpg", "img/1795854925012-8.jpg", "img/1795854927772-9.jpg", "img/1795854931204-10.jpg", "img/1795854935006-11.jpg", "img/1795854937615-12.jpg", "img/1795854940933-13.jpg", "img/1795854944670-14.jpg", "img/1795854947483-15.jpg", "img/1795854950493-16.jpg", "img/1795854953409-17.jpg", "img/1795854956012-18.jpg", "img/1795854958751-19.jpg", "img/1795854961658-20.jpg", "img/1796159288671-0.jpg", "img/1796159294243-1.jpg"],
    "img": "img/1795854900518-0.jpg",
    "videos": [],
    "thumbs": {
-    "img/1796159288670-0.jpg": "img/1796159288670-0-t.jpg",
-    "img/1796159294242-1.jpg": "img/1796159294242-1-t.jpg"
+    "img/1796159288671-0.jpg": "img/1796159288671-0-t.jpg",
+    "img/1796159294243-1.jpg": "img/1796159294243-1-t.jpg"
    }
   },
   {
@@ -48,6 +48,37 @@ Object.assign(CONTENT, {
    "imgs": ["img/1795470335902-0.jpg", "img/1795470340137-0.jpg", "img/1795470341491-1.jpg", "img/1795470352194-2.jpg", "img/1795470355475-3.jpg", "img/1795470358506-4.jpg", "img/1795470361599-5.jpg", "img/1795470364624-6.jpg", "img/1795470367999-7.jpg", "img/1795470371122-8.jpg", "img/1795470374244-9.jpg", "img/1795470377229-10.jpg", "img/1795470380447-11.jpg", "img/1795470383496-12.jpg", "img/1795470386761-13.jpg", "img/1795470389683-14.jpg", "img/1795470392635-15.jpg"],
    "img": "img/1795470335902-0.jpg",
    "videos": []
+  },
+  {
+   "id": "p9",
+   "n": "Men's Printed Short-Sleeve Shirts",
+   "cat": "mens",
+   "e": "👕",
+   "c": "#d0d7e5",
+   "price": 0,
+   "sizes": [],
+   "d": "Printed shirts with an open collar, in 14 designs.",
+   "specs": ["Style: Short-sleeved, open collar, button front", "Designs shown: 14", "Patterns: Palm trees, leaves, paisley, leopard print, stripes, line art and abstract", "Colours shown: Brown, black, navy, blue, beige, red and olive", "Sizes: Tell us your size on WhatsApp and we will check it", "Good for: Holidays, parties, weekends and warm weather", "Pairs well with: Chinos, jeans or shorts"],
+   "more": "Easy shirts for warm weather, holidays and weekends. Each one has short sleeves, a relaxed open collar and buttons down the front, so you can wear it closed or open over a plain T-shirt. There are 14 designs, from palm trees and leaves to paisley, leopard print, bold red and black stripes and abstract shapes. Swipe through the photos and pick the ones you like. Add the shirt to the cart, then tell us the design and your size when you send your order on WhatsApp.",
+   "imgs": ["img/1798592518949-0.jpg", "img/1798592533801-1.jpg", "img/1798592541719-2.jpg", "img/1798592546403-3.jpg", "img/1798592558963-4.jpg", "img/1798592569519-5.jpg", "img/1798592575476-6.jpg", "img/1798592588422-7.jpg", "img/1798592593936-8.jpg", "img/1798592603309-10.jpg", "img/1798592611536-11.jpg", "img/1798592617972-12.jpg", "img/1798592627119-14.jpg", "img/1798592632370-15.jpg"],
+   "img": "img/1798592518949-0.jpg",
+   "videos": [],
+   "thumbs": {
+    "img/1798592518949-0.jpg": "img/1798592518949-0-t.jpg",
+    "img/1798592533801-1.jpg": "img/1798592533801-1-t.jpg",
+    "img/1798592541719-2.jpg": "img/1798592541719-2-t.jpg",
+    "img/1798592546403-3.jpg": "img/1798592546403-3-t.jpg",
+    "img/1798592558963-4.jpg": "img/1798592558963-4-t.jpg",
+    "img/1798592569519-5.jpg": "img/1798592569519-5-t.jpg",
+    "img/1798592575476-6.jpg": "img/1798592575476-6-t.jpg",
+    "img/1798592588422-7.jpg": "img/1798592588422-7-t.jpg",
+    "img/1798592593936-8.jpg": "img/1798592593936-8-t.jpg",
+    "img/1798592603309-10.jpg": "img/1798592603309-10-t.jpg",
+    "img/1798592611536-11.jpg": "img/1798592611536-11-t.jpg",
+    "img/1798592617972-12.jpg": "img/1798592617972-12-t.jpg",
+    "img/1798592627119-14.jpg": "img/1798592627119-14-t.jpg",
+    "img/1798592632370-15.jpg": "img/1798592632370-15-t.jpg"
+   }
   },
   {
    "id": "p7",
