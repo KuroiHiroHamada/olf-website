@@ -179,7 +179,7 @@ const CONTENT = {
    "n": "Solution",
    "d": "One partner for shipping, housing, travel and sourcing.",
    "more": "Instead of juggling several companies, you deal with one team that can handle your cargo, your property and your trip to Turkey.",
-   "pts": ["Six services under one roof", "One point of contact", "Less paperwork and fewer delays"],
+   "pts": ["Seven services under one roof", "One point of contact", "Less paperwork and fewer delays"],
    "img": "img/1798686645724.jpg",
    "href": "index.html#services",
    "cta": "See our services",
@@ -373,7 +373,7 @@ const CONTENT = {
   }
  ],
  "meta": {
-  "at": "2026-12-31T03:11:31.438Z",
+  "at": "2026-12-31T03:15:34.047Z",
   "by": "a phone"
  }
 };
