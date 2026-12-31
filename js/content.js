@@ -314,7 +314,8 @@ const CONTENT = {
    "e": "🕌",
    "c": "#f6d365",
    "img": "img/1795123325094.jpg",
-   "d": "Palaces, mosques, bazaars and the Bosphorus"
+   "d": "Palaces, mosques, bazaars and the Bosphorus",
+   "more": "Istanbul stands on two continents, with the Bosphorus running between its European and Asian sides. Most first-time visitors start in Sultanahmet, where Hagia Sophia, the Blue Mosque and Topkapi Palace are close together. Across the Golden Horn, Karaköy and Beyoğlu have Galata Tower, cafes and shopping streets, and Beşiktaş has palaces by the water. Trams, metro lines and ferries connect the main districts. The city has two airports: Istanbul Airport on the European side and Sabiha Gökçen on the Asian side."
   },
   {
    "id": "cappadocia",
@@ -322,7 +323,8 @@ const CONTENT = {
    "e": "🎈",
    "c": "#fbc2eb",
    "img": "img/1795123351017.jpg",
-   "d": "Fairy chimneys and balloon flights"
+   "d": "Fairy chimneys and balloon flights",
+   "more": "Cappadocia is a region of valleys, stone chimneys and cave homes in central Turkey. Most visitors stay in or near Göreme, Uçhisar, Ürgüp or Avanos, which are a short drive apart. Balloon flights leave around sunrise and only go up when the weather is safe. Summers are hot and dry, and winters are cold, often with snow. The nearest airports are Nevşehir and Kayseri."
   },
   {
    "id": "aegean",
@@ -330,7 +332,8 @@ const CONTENT = {
    "e": "🏛️",
    "c": "#96e6a1",
    "img": "img/1795123341957.jpg",
-   "d": "Ancient cities and thermal pools"
+   "d": "Ancient cities and thermal pools",
+   "more": "The Aegean coast is known for clear water, olive groves and ancient cities. Izmir is the largest city and the usual base for Ephesus. Further south, Bodrum and Marmaris have beaches, marinas and nightlife. Distances along the coast are long, so check which town your hotel is in before you book flights. The main airports are Izmir, Bodrum and Dalaman."
   },
   {
    "id": "mediterranean",
@@ -338,7 +341,8 @@ const CONTENT = {
    "e": "🏖️",
    "c": "#7be8d6",
    "img": "img/1795123332931.jpg",
-   "d": "Turquoise coast and old harbours"
+   "d": "Turquoise coast and old harbours",
+   "more": "Turkey's Mediterranean coast is the place for beaches and warm sea. Antalya has an old harbour town, while Lara, Belek, Side and Kemer are lined with large beach resorts, many of them all-inclusive. The sea is usually warm enough for swimming from May to October, and July and August are the hottest and busiest months. The main airport is Antalya."
   },
   {
    "id": "cultural",
@@ -349,7 +353,8 @@ const CONTENT = {
    "d": "Ankara, Bursa, Pamukkale, Mardin, Antakya and Trabzon",
    "thumbs": {
     "img/1796158801251.jpg": "img/1796158801251-t.jpg"
-   }
+   },
+   "more": "This group brings together places known for history, food and thermal water rather than beaches: Ankara, Bursa, Pamukkale, Mardin, Antakya and Trabzon. They are in very different parts of the country, from the Black Sea to the south-east, so check the city of each hotel when you plan your trip. We can help you plan the route."
   },
   {
    "n": "Aksaray ",
@@ -369,7 +374,8 @@ const CONTENT = {
    "id": "xmxauyvh9",
    "thumbs": {
     "img/1798563532024-8.jpg": "img/1798563532024-8-t.jpg"
-   }
+   },
+   "more": "Fatih covers the old walled city of Istanbul. Aksaray and Laleli are its busy, practical side, with clothing shops, restaurants and tram and metro stops. The Grand Bazaar is nearby, and Sultanahmet, with Hagia Sophia and the Blue Mosque, is a short tram ride away. It suits people who come to shop, trade or see the old city without paying for a waterfront view. Our Istanbul office is in Aksaray too."
   }
  ],
  "meta": {

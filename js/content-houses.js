@@ -7,7 +7,7 @@ Object.assign(CONTENT, {
    "img": "img/1798570000001-107.jpg",
    "type": "2+1+K",
    "size": "69 m²",
-   "price": "Request a quote",
+   "price": "",
    "wall": "#c8935a",
    "roof": "#c0272d",
    "plan": [
@@ -29,7 +29,7 @@ Object.assign(CONTENT, {
    "img": "img/1798570000002-108.jpg",
    "type": "2+1+K",
    "size": "72 m²",
-   "price": "Request a quote",
+   "price": "",
    "wall": "#b7df7b",
    "roof": "#c0272d",
    "plan": [
@@ -51,7 +51,7 @@ Object.assign(CONTENT, {
    "img": "img/1798570000003-109.jpg",
    "type": "2+1",
    "size": "73 m²",
-   "price": "Request a quote",
+   "price": "",
    "wall": "#f0e58a",
    "roof": "#c0272d",
    "plan": [
@@ -72,7 +72,7 @@ Object.assign(CONTENT, {
    "img": "img/1798570000004-110.jpg",
    "type": "2+1+K",
    "size": "74 m²",
-   "price": "Request a quote",
+   "price": "",
    "wall": "#d9955f",
    "roof": "#c0272d",
    "plan": [
@@ -96,7 +96,7 @@ Object.assign(CONTENT, {
    "img": "img/1798570000008-200.jpg",
    "type": "2+1+K",
    "size": "82 m²",
-   "price": "Request a quote",
+   "price": "",
    "wall": "#c9a227",
    "roof": "#c0272d",
    "plan": [
@@ -125,7 +125,7 @@ Object.assign(CONTENT, {
    "img": "img/1798570000009-201.jpg",
    "type": "2+1+K",
    "size": "92 m²",
-   "price": "Request a quote",
+   "price": "",
    "wall": "#e0c78f",
    "roof": "#c0272d",
    "plan": [
@@ -155,7 +155,7 @@ Object.assign(CONTENT, {
    "img": "img/1798570000005-125.jpg",
    "type": "3+1+K",
    "size": "98 m²",
-   "price": "Request a quote",
+   "price": "",
    "wall": "#8c1c1c",
    "roof": "#2e8b57",
    "plan": [
@@ -179,7 +179,7 @@ Object.assign(CONTENT, {
    "img": "img/1798570000006-126.jpg",
    "type": "3+1+K",
    "size": "100 m²",
-   "price": "Request a quote",
+   "price": "",
    "wall": "#e5c99a",
    "roof": "#c0272d",
    "plan": [
@@ -204,7 +204,7 @@ Object.assign(CONTENT, {
    "img": "img/1798570000010-202.jpg",
    "type": "2+1",
    "size": "100 m²",
-   "price": "Request a quote",
+   "price": "",
    "wall": "#f1efe8",
    "roof": "#c0272d",
    "plan": [
@@ -235,7 +235,7 @@ Object.assign(CONTENT, {
    "img": "img/1798570000011-203.jpg",
    "type": "3+1+K",
    "size": "101 m²",
-   "price": "Request a quote",
+   "price": "",
    "wall": "#9a9f97",
    "roof": "#c0272d",
    "plan": [
@@ -264,7 +264,7 @@ Object.assign(CONTENT, {
    "img": "img/1798570000012-204.jpg",
    "type": "3+1+K",
    "size": "105 m²",
-   "price": "Request a quote",
+   "price": "",
    "wall": "#f0dc82",
    "roof": "#c0272d",
    "plan": [
@@ -295,7 +295,7 @@ Object.assign(CONTENT, {
    "img": "img/1798570000007-132.jpg",
    "type": "3+1+K",
    "size": "123 m²",
-   "price": "Request a quote",
+   "price": "",
    "wall": "#f2c58f",
    "roof": "#c0272d",
    "plan": [
@@ -326,7 +326,7 @@ Object.assign(CONTENT, {
    "img": "img/1798570000013-209.jpg",
    "type": "3+1+K",
    "size": "131 m²",
-   "price": "Request a quote",
+   "price": "",
    "wall": "#d08a2c",
    "roof": "#c0272d",
    "plan": [
@@ -361,7 +361,7 @@ Object.assign(CONTENT, {
    "img": "img/1798570000014-210.jpg",
    "type": "3+1",
    "size": "134 m²",
-   "price": "Request a quote",
+   "price": "",
    "wall": "#8c1c1c",
    "roof": "#c0272d",
    "plan": [
@@ -393,7 +393,7 @@ Object.assign(CONTENT, {
    "img": "img/1798570000015-212.jpg",
    "type": "4+1",
    "size": "149 m²",
-   "price": "Request a quote",
+   "price": "",
    "wall": "#8c1c1c",
    "roof": "#2e8b57",
    "plan": [
@@ -424,7 +424,7 @@ Object.assign(CONTENT, {
    "img": "img/1798570000016-213.jpg",
    "type": "4+1",
    "size": "150 m²",
-   "price": "Request a quote",
+   "price": "",
    "wall": "#9bc656",
    "roof": "#c0272d",
    "plan": [
@@ -454,7 +454,7 @@ Object.assign(CONTENT, {
    "img": "img/1798568500001-106.jpg",
    "type": "2+1+K",
    "size": "61 m²",
-   "price": "Request a quote",
+   "price": "",
    "wall": "#d6c08c",
    "roof": "#2e8b57",
    "plan": [
@@ -477,7 +477,7 @@ Object.assign(CONTENT, {
    "img": "img/1798568500002-123.jpg",
    "type": "3+1+K",
    "size": "95 m²",
-   "price": "Request a quote",
+   "price": "",
    "wall": "#a9cb5f",
    "roof": "#c0272d",
    "plan": [
@@ -503,7 +503,7 @@ Object.assign(CONTENT, {
    "img": "img/1798568500003-124.jpg",
    "type": "3+1+K",
    "size": "95 m²",
-   "price": "Request a quote",
+   "price": "",
    "wall": "#ee9a3a",
    "roof": "#c0272d",
    "plan": [
@@ -530,7 +530,7 @@ Object.assign(CONTENT, {
    "img": "img/1798568500004-133.jpg",
    "type": "4+1+K",
    "size": "125 m²",
-   "price": "Request a quote",
+   "price": "",
    "wall": "#ecbf3f",
    "roof": "#c0272d",
    "plan": [
@@ -557,7 +557,7 @@ Object.assign(CONTENT, {
    "img": "img/1798568500005-134.jpg",
    "type": "4+1+K",
    "size": "129 m²",
-   "price": "Request a quote",
+   "price": "",
    "wall": "#f2b84b",
    "roof": "#c0272d",
    "plan": [

@@ -2,9 +2,11 @@ const HOUSES=CONTENT.houses,FH=2.8,WH=2.7,T=.12,$=i=>document.getElementById(i);
 const DEF=[[["l",0,0,5,4],["h",5,0,1.5,7.5],["k",6.5,0,3,3.5],["t",6.5,3.5,3,1.5],["b",0,4,5,3.5],["b",6.5,5,3,2.5]]];
 const pl=h=>h.plan&&h.plan.length?h.plan:DEF;
 const NAMES={l:"Living room",k:"Kitchen",b:"Bedroom",t:"Bathroom",h:"Hall",s:"Stairs",o:"Terrace",n:"Balcony"};
-$("houses").innerHTML=HOUSES.map((h,i)=>`<div class="house" onclick="openHouse(${i})"><div class="pic" style="background:${h.c}">${h.img?`<img src="${h.img}" alt="">`:h.e}</div><div class="in"><h3 style="text-align:left;margin:0">${itemLink("house-"+hSlug(h.n),h.n)}</h3><span class="tag">${h.size||""}</span>${h.type?`<span class="tag">${h.type}</span>`:""}<span class="tag">${pl(h).length} floor${pl(h).length>1?"s":""}</span><p style="margin-top:8px">${h.price||""}</p><p style="color:var(--blue);margin-top:6px">Click to explore in 3D →</p><button class="btn pbtn" onclick="event.stopPropagation();showPlan(${i})">📐 Floor plan</button><label class="cmpl" onclick="event.stopPropagation()"><input type="checkbox" aria-label="Compare ${h.n}" onchange="pickCmp(${i},this)"> Compare</label></div></div>`).join("");
+$("houses").innerHTML=HOUSES.map((h,i)=>`<div class="house" onclick="openHouse(${i})"><div class="pic" style="background:${h.c}">${h.img?`<img src="${h.img}" alt="">`:h.e}</div><div class="in"><h3 style="text-align:left;margin:0">${itemLink("house-"+hSlug(h.n),h.n)}</h3><span class="tag">${h.size||""}</span>${h.type?`<span class="tag">${h.type}</span>`:""}<span class="tag">${pl(h).length} floor${pl(h).length>1?"s":""}</span>${hPrice(h)?`<p style="margin-top:8px">${hPrice(h)}</p>`:""}<p style="color:var(--blue);margin-top:6px">Click to explore in 3D →</p><button class="btn pbtn" onclick="event.stopPropagation();showPlan(${i})">📐 Floor plan</button><a class="btn pbtn fpl" hidden data-key="house-${hSlug(h.n)}" href="p/house-${hSlug(h.n)}.html" onclick="event.stopPropagation()">See full page</a><label class="cmpl" onclick="event.stopPropagation()"><input type="checkbox" aria-label="Compare ${h.n}" onchange="pickCmp(${i},this)"> Compare</label></div></div>`).join("");shLoad().then(fpShow);
 let R,S,C,G,HL,DL,PL,M=null,Q={},COL=[],ST=[],H0,ctr={x:0,z:0},topH=3,mode="out",fl=0,cur=0,P={x:0,z:0},py=0,cy=0,ry=0,rx=0,az=.7,oe=.3,dist=16,fov=75,drag=0,mv={f:0,s:0,t:0};
 const TRIM="#f6f6f2",GY=-.35;
+// only a real price is shown
+function hPrice(h){return/\d/.test(h.price||"")?h.price:""}
 const inr=(r,x,z)=>x>r[1]&&x<r[1]+r[3]&&z>r[2]&&z<r[2]+r[4],isO=r=>r[0]=="o"||r[0]=="n",cond=(rs,x,z)=>rs.some(r=>!isO(r)&&inr(r,x,z));
 
 // ---- roofs, one line per catalogue house. b: size check, so an edited plan falls back to the automatic roof.
@@ -247,7 +249,7 @@ function porch(q,rs,trim){const[x,z,w,d,k,lo=2.32,hi=2.72]=q,t=.07,ns=k=="s"||k=
 
 const byHand=(N,f,W)=>{(N||[]).filter(n=>n[0]==f).forEach(([,o,c,L])=>{W=W.filter(w=>!(w.o==o&&Math.abs(w.c-c)<.1&&(!L.length||f||L.some(l=>Math.abs(l[0]-w.a)<1.2)))).concat(L.map(l=>({o,c,a:l[0],w:l[1],y0:l[2],y1:l[3],glass:1,low:l[4]})))});return W};
 function build(h){if(G){S.remove(G);G.traverse(o=>{if(o.geometry)o.geometry.dispose()})}G=new THREE.Group();COL=[];Q={};
- const p=pl(h);topH=p.length*FH;const bb=bbox([].concat(...p).filter(r=>!isO(r)));ctr={x:(bb[0]+bb[2])/2,z:(bb[1]+bb[3])/2};const size=Math.max(bb[2]-bb[0],bb[3]-bb[1]);{const v=$("view"),a=v.clientWidth/(v.clientHeight||1)||1.5;dist=(size*1.2+6.5)*Math.max(1,Math.min(1.7,1.2/a))}
+ const p=pl(h);topH=p.length*FH;const bb=bbox([].concat(...p).filter(r=>!isO(r)));ctr={x:(bb[0]+bb[2])/2,z:(bb[1]+bb[3])/2};const size=Math.max(bb[2]-bb[0],bb[3]-bb[1]);{const v=$("view"),a=v.clientWidth/(v.clientHeight||1)||1.5;vA=a;dist=(size*1.2+6.5)*far(a)}
  const ro=roofOf(h,p),trim=ro.trim;OPEN=ro.open||0;RFA=ro.a||null;RFC=ro.a&&ro.a.c;CAM={};planStairs(p);M.ext.color.set(h.wall||"#e8d9b0");M.seam.color.set(h.wall||"#e8d9b0").multiplyScalar(.72);M.roof.color.set(h.roof||"#c0272d");
  let D0=[];
  p.forEach((rooms,f)=>{const y=f*FH,D=doors(rooms,h,f),LN=lines(rooms).filter(l=>!(l.a&&l.b&&opn(rooms,l.o,l.c,(l.s+l.e)/2))),W=byHand(ro.n,f,wins(rooms,D,LN)),OP=D.filter(d=>!opn(rooms,d.o,d.c,d.a)).concat(W),nx=p[f+1];if(!f)D0=D;
@@ -273,8 +275,8 @@ function ui(){const p=pl(H0),cnt={},tot={};p[fl].forEach(r=>{if(r[5]!="+")tot[r[
  $("modes").innerHTML=`<button class="${mode=="out"?"on":""}" onclick="setMode('out')">🏠 Outside</button>`+p.map((_,f)=>`<button class="${mode=="in"&&fl==f?"on":""}" onclick="goto(${f})">🚶 ${f?"Upper":"Ground"} floor</button>`).join("")+`<button onclick="showPlan(${cur})">📐 Floor plan</button>`;
  $("rooms").innerHTML=mode=="in"?p[fl].map((r,j)=>{if(r[5]=="+")return"";cnt[r[0]]=(cnt[r[0]]||0)+1;return r[0]=="s"?"":`<button onclick="jump(${j})">${NAMES[r[0]]}${tot[r[0]]>1?" "+cnt[r[0]]:""}</button>`}).join(""):"";
  $("pad").style.display=mode=="in"?"grid":"none";
- $("hint").textContent=mode=="in"?"Drag to look around. Walk with W A S D or the arrow keys, or use the buttons."+(ST.length?" You can walk up and down the stairs.":"")+" Furniture and colours are examples.":"Drag to rotate, scroll to zoom. Choose a floor to walk inside."}
-function setMode(m){mode=m;HL.intensity=m=="out"?.62:.84;PL.intensity=m=="out"?0:.4;M.glass.roughness=m=="out"?.08:.7;HL.groundColor.set(m=="out"?"#a9b08f":"#d8d0c4");DL.intensity=m=="out"?.95:.6;C.fov=m=="out"?45:fov;C.updateProjectionMatrix();ui()}
+ const tc=matchMedia("(pointer:coarse)").matches,ht=mode=="in"?(tc?"Drag to look around. Use the buttons to walk.":"Drag to look around. Walk with W A S D or the arrow keys, or use the buttons.")+(ST.length?" You can walk up and down the stairs.":"")+" Furniture and colours are examples.":(tc?"Drag to turn the house. Choose a floor to walk inside.":"Drag to rotate, scroll to zoom. Choose a floor to walk inside."),hn=$("hint");if(hn.textContent!=ht){hn.textContent=ht;hn.style.animation="none";hn.offsetWidth;hn.style.animation=""}}
+function setMode(m){mode=m;HL.intensity=m=="out"?.62:.84;PL.intensity=m=="out"?0:.4;M.glass.roughness=m=="out"?.08:.7;HL.groundColor.set(m=="out"?"#a9b08f":"#d8d0c4");DL.intensity=m=="out"?.95:.6;setF();ui()}
 function goto(f){fl=f;const p=pl(H0)[f],r=(f?0:p.filter(r=>r[0]=="l").sort((a,b)=>b[3]*b[4]-a[3]*a[4])[0])||p.find(r=>r[0]=="h")||p.find(r=>r[0]!="s");look(p.indexOf(r));setMode("in")}
 function look(j){const r=pl(H0)[fl][j],c=CAM[fl+"_"+j]||{x:r[1]+r[3]/2,z:r[2]+r[4]/2,ry:0};P={x:c.x,z:c.z};py=cy=fl*FH;ry=c.ry;rx=-.16}
 function jump(j){look(j);ui()}
@@ -285,24 +287,44 @@ function init(){const el=$("view");const CM=THREE.ColorManagement;if(CM){if("leg
  el.addEventListener("touchstart",e=>e.preventDefault(),{passive:false});el.oncontextmenu=e=>e.preventDefault();let lx,ly;el.onpointerdown=e=>{drag=1;lx=e.clientX;ly=e.clientY;el.setPointerCapture(e.pointerId)};el.onpointerup=el.onpointercancel=()=>drag=0;
  el.onpointermove=e=>{if(!drag)return;const dx=e.clientX-lx,dy=e.clientY-ly;lx=e.clientX;ly=e.clientY;
   if(mode=="in"){ry-=dx*.005;rx=Math.max(-1.2,Math.min(1.2,rx-dy*.005))}else{az-=dx*.008;oe=Math.max(.05,Math.min(1.4,oe+dy*.006))}};
- el.onwheel=e=>{e.preventDefault();if(mode=="out")dist=Math.max(5,Math.min(70,dist+e.deltaY*.03));else{fov=Math.max(40,Math.min(95,fov+e.deltaY*.05));C.fov=fov;C.updateProjectionMatrix()}};
+ el.onwheel=e=>{e.preventDefault();if(mode=="out")dist=Math.max(5,Math.min(70,dist+e.deltaY*.03));else{fov=Math.max(40,Math.min(95,fov+e.deltaY*.05));setF()}};
  const K={w:["f",1],arrowup:["f",1],s:["f",-1],arrowdown:["f",-1],d:["s",1],a:["s",-1],arrowleft:["t",1],arrowright:["t",-1]};
  addEventListener("keydown",e=>{const k=K[e.key.toLowerCase()];if(k&&$("modal").classList.contains("open")){mv[k[0]]=k[1];e.preventDefault()}});
  addEventListener("keyup",e=>{const k=K[e.key.toLowerCase()];if(k)mv[k[0]]=0});
  document.querySelectorAll("#pad button").forEach(b=>{const k=b.dataset.k,set=v=>{if(k=="f")mv.f=v;if(k=="b")mv.f=-v;if(k=="l")mv.t=v;if(k=="r")mv.t=-v};
   b.addEventListener("touchstart",e=>e.preventDefault(),{passive:false});b.oncontextmenu=e=>e.preventDefault();b.onpointerdown=e=>{e.preventDefault();set(1)};b.onpointerup=b.onpointerleave=b.onpointercancel=()=>set(0)});
- new ResizeObserver(()=>{R.setSize(el.clientWidth,el.clientHeight);C.aspect=el.clientWidth/el.clientHeight;C.updateProjectionMatrix()}).observe(el);
- (function loop(){requestAnimationFrame(loop);if(!$("modal").classList.contains("open")||!G)return;
+ new ResizeObserver(fit).observe(el);PR0=R.getPixelRatio();
+ (function loop(){requestAnimationFrame(loop);if(!$("modal").classList.contains("open")||!G){tL=0;return}
+  pace();
   if(mode=="in"){ry+=mv.t*.03;const nx=P.x+(-Math.sin(ry)*mv.f+Math.cos(ry)*mv.s)*.06,nz=P.z+(-Math.cos(ry)*mv.f-Math.sin(ry)*mv.s)*.06;
    if(nx!=P.x||nz!=P.z)step(nx,nz)||step(nx,P.z)||step(P.x,nz);cy+=(py-cy)*.2;C.position.set(P.x,cy+1.6,P.z);{const q=pl(H0)[fl].find(r=>inr(r,P.x,P.z));if(q)PL.intensity=q[0]=="t"?.22:.4,PL.position.set(q[1]+q[3]/2,cy+2.1,q[2]+q[4]/2)}C.rotation.set(rx,ry,0,"YXZ")}
   else{if(!drag)az+=.003;C.position.set(ctr.x+Math.sin(az)*Math.cos(oe)*dist,topH*.5+Math.sin(oe)*dist,ctr.z+Math.cos(az)*Math.cos(oe)*dist);C.lookAt(ctr.x,topH*.4,ctr.z)}
   R.render(S,C)})()}
-function openHouse(i){if(typeof THREE=="undefined"){$("modal").classList.add("open");$("rn").textContent="Loading the 3D viewer...";const s=document.createElement("script");s.src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js";s.onload=()=>openHouse(i);s.onerror=()=>{$("rn").textContent="The 3D viewer could not load. Please check your internet connection and try again."};document.head.appendChild(s);return}
+// ---- full screen. FUL: 0 window, 1 chosen with the button, 2 automatic on phones
+let FUL=0,HP=0,vA=1.5,PR0=1,PQ=1,tL=0,tN=0,tS=0;
+const phone=()=>matchMedia("(max-width:760px),(max-height:500px) and (pointer:coarse)").matches;
+// camera further back and a wider view when the picture is narrow, so the house still fits
+function far(a){return Math.max(1,Math.min(1.7,1.2/a))}
+function setF(){const a=C.aspect,k=mode=="out"?Math.max(1,.7/a):Math.max(1,Math.min(1.3,.75/a));C.fov=Math.atan(Math.tan((mode=="out"?45:fov)*Math.PI/360)*k)*360/Math.PI;C.updateProjectionMatrix()}
+function sharp(w,h){return Math.max(Math.min(.75,PR0),Math.min(PR0,Math.sqrt(6e6/(w*h||1)))*(FUL?PQ:1))}
+function fit(){const el=$("view"),w=el.clientWidth,h=el.clientHeight;if(!w||!h)return;R.setPixelRatio(sharp(w,h));R.setSize(w,h);const a=w/h;dist*=far(a)/far(vA);vA=a;C.aspect=a;setF();if(G)R.render(S,C)}
+// a slow device gets a slightly less sharp picture instead of a jerky one
+function pace(){const t=performance.now(),d=t-tL;tL=t;if(!FUL||d>400)return;tS+=d;if(++tN<45)return;const m=tS/tN;tN=tS=0;if(m>38&&PQ>.5){PQ*=.8;fit()}}
+function fsOn(k){FUL=k;tN=tS=0;$("modal").classList.add("fs");const d=document.documentElement,x=document.querySelector("#modal .x");d.classList.add("fsl");x.setAttribute("aria-label",k==1?"Exit full screen":"Close");x.title=k==1?"Exit full screen":"Close";
+ if(k==1)x.focus({preventScroll:true});else{HP=1;history.pushState({house:1},"")}
+ if(d.requestFullscreen&&(k==1||matchMedia("(pointer:coarse)").matches)&&!(navigator.userActivation&&!navigator.userActivation.isActive))try{const q=d.requestFullscreen({navigationUI:"hide"});if(q)q.catch(()=>{})}catch(e){}}
+function fsOff(){if(!FUL)return;const k=FUL;FUL=0;$("modal").classList.remove("fs");document.documentElement.classList.remove("fsl");const x=document.querySelector("#modal .x");x.setAttribute("aria-label","Close");x.title="Close";if(document.fullscreenElement)document.exitFullscreen().catch(()=>{});if(k==1)$("fsb").focus({preventScroll:true})}
+function xM(){if(FUL==1)fsOff();else closeM()}
+document.addEventListener("fullscreenchange",()=>{if(!document.fullscreenElement&&FUL==1)fsOff()});
+addEventListener("keydown",e=>{if(e.key=="Escape"&&FUL==1&&!document.querySelector("#im.open"))fsOff()},true);
+// the phone's Back button closes the house instead of leaving the page
+addEventListener("popstate",()=>{if(HP){HP=0;if($("modal").classList.contains("open"))closeM()}});
+function openHouse(i){if(!FUL&&phone())fsOn(2);if(typeof THREE=="undefined"){$("modal").classList.add("open");$("rn").textContent="Loading the 3D viewer...";const s=document.createElement("script");s.src="https://cdn.jsdelivr.net/npm/three@0.149.0/build/three.min.js";s.onload=()=>openHouse(i);s.onerror=()=>{$("rn").textContent="The 3D viewer could not load. Please check your internet connection and try again."};document.head.appendChild(s);return}
  $("modal").classList.add("open");if(!R)init();cur=i;H0=HOUSES[i];build(H0);fl=0;py=cy=0;az=.7;oe=.24;
  $("rn").textContent=`${H0.n}${H0.size?" · "+H0.size:""}${H0.type?" · "+H0.type:""}`;
- $("shr").innerHTML=shareBtn("house-"+hSlug(H0.n),"Prefab house "+H0.n,"prefab.html#h/"+hSlug(H0.n));$("info").textContent=H0.price||"";$("book").href="book.html?s=prefab&note="+encodeURIComponent(`Interested in ${H0.n}${H0.size?" ("+H0.size+")":""}`);
+ $("shr").innerHTML=shareBtn("house-"+hSlug(H0.n),"Prefab house "+H0.n,"prefab.html#h/"+hSlug(H0.n));$("info").textContent=hPrice(H0);$("book").href="book.html?s=prefab&note="+encodeURIComponent(`Interested in ${H0.n}${H0.size?" ("+H0.size+")":""}`);
  $("modal").classList.add("open");setMode("out")}
-function closeM(){$("modal").classList.remove("open");mv.f=mv.s=mv.t=0}
+function closeM(){$("modal").classList.remove("open");mv.f=mv.s=mv.t=0;fsOff();if(HP){HP=0;history.back()}}
 
 // ---- floor plan: owner's photos if uploaded, otherwise a drawn plan ----
 function planSVG(h,f){const rs=pl(h)[f];let x0=1e9,z0=1e9,x1=-1e9,z1=-1e9;rs.forEach(r=>{x0=Math.min(x0,r[1]);z0=Math.min(z0,r[2]);x1=Math.max(x1,r[1]+r[3]);z1=Math.max(z1,r[2]+r[4])});
@@ -317,7 +339,7 @@ function planSVG(h,f){const rs=pl(h)[f];let x0=1e9,z0=1e9,x1=-1e9,z1=-1e9;rs.for
 function showPlan(i){const h=HOUSES[i],ph=(h.plans||[]).filter(Boolean),im=document.getElementById("im"),c=document.getElementById("imc");if(!im)return;
  let b=`<h2>${h.n} floor plan</h2><p style="font-size:13px">${h.size||""} ${h.type?" · "+h.type:""}</p>`;
  if(ph.length&&typeof galleryHTML=="function")b+=galleryHTML(mediaItems({imgs:ph,thumbs:h.thumbs}),h.n+" floor plan","");
- else{b+=pl(h).map((_,f)=>`<h3 style="margin:14px 0 6px">${f?"Upper":"Ground"} floor</h3>${planSVG(h,f)}`).join("")+`<p style="font-size:12px;color:#667">Approximate layout drawn from the 3D model. Ask us for the detailed plan.</p>`}
+ else{b+=`<div class="fplan">${pl(h).map((_,f)=>`<h3 style="margin:14px 0 6px">${f?"Upper":"Ground"} floor</h3>${planSVG(h,f)}`).join("")}</div><p class="ghint">Tap a plan or picture to see it full screen.</p>${h.img?`<h3 style="margin:14px 0 6px">Catalogue page</h3><img class="mimg" style="height:auto;object-fit:contain" src="${esc2(h.img)}" alt="Catalogue page for ${esc2(h.n)}">`:""}`+`<p style="font-size:12px;color:#667">Approximate layout drawn from the 3D model. Ask us for the detailed plan.</p>`}
  b+=`<a class="btn" style="margin-top:12px;display:inline-block" href="${waNum("houses")?"https://wa.me/"+waNum("houses")+"?text="+encodeURIComponent("Hello, I would like the floor plan and a quote for "+h.n):"book.html"}">Ask about this house</a>`;
  c.innerHTML=b;im.querySelector(".imb").classList.add("big");im.classList.add("open")}
 
@@ -364,7 +386,7 @@ function clearCmp(){CMP.length=0;drawCmp()}
 function dropCmp(i){pickCmp(i);CMP.length>1?showCmp():closeInfo()}
 function showCmp(){if(CMP.length<2)return;const H=CMP.map(i=>HOUSES[i]),n=H.length,rs=h=>pl(h).flat().filter(r=>r[5]!="+"),cnt=(h,t)=>rs(h).filter(r=>r[0]==t).length;
  const out=h=>cnt(h,"o")?cnt(h,"n")?"Terrace and balcony":"Terrace":cnt(h,"n")?"Balcony":"None";
- const rows=[["Size",h=>h.size||"-"],["Bedrooms",h=>hBed(h)||"-"],["Layout",h=>h.type||"-"],["Floors",h=>pl(h).length],["Bathrooms",h=>cnt(h,"t")||"-"],["Outdoor space",out],["Price",h=>h.price||"Request a quote"]];
+ const rows=[["Size",h=>h.size||"-"],["Bedrooms",h=>hBed(h)||"-"],["Layout",h=>h.type||"-"],["Floors",h=>pl(h).length],["Bathrooms",h=>cnt(h,"t")||"-"],["Outdoor space",out],...(H.some(hPrice)?[["Price",h=>hPrice(h)||"Ask us"]]:[])];
  $("imc").innerHTML=`<h2>Compare houses</h2><table class="cmpt"><thead><tr>${H.map((h,k)=>`<th scope="col">${h.img?`<img src="${h.img}" alt="">`:""}<span>${h.n}</span><button type="button" class="cclr" aria-label="Remove ${h.n}" onclick="dropCmp(${CMP[k]})">Remove</button></th>`).join("")}</tr></thead><tbody>${rows.map(([t,f])=>{const v=H.map(f),d=new Set(v.map(String)).size>1;return `<tr class="cl"><th colspan="${n}" scope="rowgroup">${t}</th></tr><tr class="${d?"df":""}">${v.map(x=>`<td>${x}</td>`).join("")}</tr>`}).join("")}<tr class="ca">${CMP.map(i=>`<td><button class="btn" type="button" onclick="closeInfo();openHouse(${i})">View in 3D</button><button class="cclr" type="button" onclick="showPlan(${i})">Floor plan</button></td>`).join("")}</tr></tbody></table><p class="fnote">Differences are in bold. Bathrooms and outdoor space are counted from our 3D plans, so please confirm them with us when you ask for a quote.</p><a class="btn btn-accent" style="margin-top:12px" href="book.html?s=prefab&note=${encodeURIComponent("I am comparing these houses: "+H.map(h=>h.n+(h.size?" ("+h.size+")":"")).join(", "))}">Ask about these houses</a>`;
  const b=im.querySelector(".imb");b.classList.add("big");b.scrollTop=0;im.classList.add("open");const x=b.querySelector(".x");if(x)x.focus({preventScroll:true})}
 drawFil();drawCmp();
